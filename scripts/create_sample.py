@@ -1,86 +1,104 @@
-
-import json
+import csv
+import io
+import zlib
 from pathlib import Path
 
 RAW = Path("datasets/raw")
 OUT = Path("datasets/sample")
-
-REVIEW_FILE = RAW / "yelp_academic_dataset_review.json"
-USER_FILE = RAW / "yelp_academic_dataset_user.json"
-BUSINESS_FILE = RAW / "yelp_academic_dataset_business.json"
-
-MAX_REVIEWS = 300
-MAX_SIZE = 10 * 1024 * 1024  # 10 MB
-
 OUT.mkdir(parents=True, exist_ok=True)
 
-# 1. Legge un campione di recensioni
-reviews = []
+MAX_BYTES = int(9.5 * 1024 * 1024)  # margine di sicurezza sotto i 10 MB
+BUCKETS = 10_000  # granularità del campionamento
+START = 100  # parto dall'1% degli utenti (100/10000)
+STEP = 0.95  # se sforo, riduco il campione del 5%
 
-with REVIEW_FILE.open("r", encoding="utf-8") as f:
-    for line in f:
-        reviews.append(json.loads(line))
-        if len(reviews) >= MAX_REVIEWS:
-            break
 
-user_ids = {r["user_id"] for r in reviews}
-business_ids = {r["business_id"] for r in reviews}
+def bucket(user_id: str) -> int:
+    # hash deterministico (hash() di Python cambia a ogni esecuzione)
+    return zlib.crc32(user_id.encode("utf-8")) % BUCKETS
 
-print(f"Recensioni selezionate: {len(reviews)}")
-print(f"Utenti da cercare: {len(user_ids)}")
-print(f"Business da cercare: {len(business_ids)}")
 
-# 2. Cerca gli utenti corrispondenti
-users = {}
+def to_line(row) -> str:
+    buf = io.StringIO()
+    csv.writer(buf, lineterminator="\n").writerow(row)
+    return buf.getvalue()
 
-with USER_FILE.open("r", encoding="utf-8") as f:
-    for line in f:
-        obj = json.loads(line)
-        if obj["user_id"] in user_ids:
-            users[obj["user_id"]] = obj
 
-# 3. Cerca i business corrispondenti
-businesses = {}
+def load(name, keep):
+    """Legge un CSV e tiene solo le righe per cui keep(row) è True."""
+    with (RAW / f"{name}.csv").open(encoding="utf-8", newline="") as f:
+        r = csv.reader(f)
+        header = next(r)
+        rows = [row for row in r if keep(row)]
+    return header, rows
 
-with BUSINESS_FILE.open("r", encoding="utf-8") as f:
-    for line in f:
-        obj = json.loads(line)
-        if obj["business_id"] in business_ids:
-            businesses[obj["business_id"]] = obj
 
-# 4. Mantiene solo recensioni con entrambi i riferimenti validi
-valid_reviews = [
-    r for r in reviews
-    if r["user_id"] in users
-    and r["business_id"] in businesses
-]
+# 1) review degli utenti campionati (user_id = colonna 1)
+rev_h, rev_rows = load("review", lambda r: bucket(r[1]) < START)
+cand_users = {r[1] for r in rev_rows}
+cand_biz = {r[2] for r in rev_rows}
+print(f"Review candidate: {len(rev_rows)}")
 
-# 5. Scrive i tre file JSONL
+# 2) user e business referenziati (chiave = colonna 0)
+usr_h, usr_rows = load("user", lambda r: r[0] in cand_users)
+bus_h, bus_rows = load("business", lambda r: r[0] in cand_biz)
+users = {r[0]: r for r in usr_rows}
+biz = {r[0]: r for r in bus_rows}
+
+# 3) tengo solo review con entrambi i riferimenti validi
+reviews = [(bucket(r[1]), r) for r in rev_rows if r[1] in users and r[2] in biz]
+
+# 4) dimensioni in byte di ogni riga, calcolate una volta sola
+size_rev = [len(to_line(r).encode()) for _, r in reviews]
+size_usr = {k: len(to_line(r).encode()) for k, r in users.items()}
+size_bus = {k: len(to_line(r).encode()) for k, r in biz.items()}
+header_bytes = sum(len(to_line(h).encode()) for h in (rev_h, usr_h, bus_h))
+
+# 5) riduco la soglia finché il totale sta nel limite
+threshold = START
+while True:
+    idx = [i for i, (b, _) in enumerate(reviews) if b < threshold]
+    uids = {reviews[i][1][1] for i in idx}
+    bids = {reviews[i][1][2] for i in idx}
+    total = (
+        header_bytes
+        + sum(size_rev[i] for i in idx)
+        + sum(size_usr[u] for u in uids)
+        + sum(size_bus[b] for b in bids)
+    )
+    if total <= MAX_BYTES or threshold <= 1:
+        break
+    threshold = max(1, int(threshold * STEP))
+
+# 6) scrittura
+sel_reviews = [reviews[i][1] for i in idx]
 outputs = {
-    "review_sample.json": valid_reviews,
-    "user_sample.json": list(users.values()),
-    "business_sample.json": list(businesses.values())
+    "review_sample.csv": (rev_h, sel_reviews),
+    "user_sample.csv": (usr_h, [users[u] for u in sorted(uids)]),
+    "business_sample.csv": (bus_h, [biz[b] for b in sorted(bids)]),
 }
+for fname, (header, rows) in outputs.items():
+    with (OUT / fname).open("w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(header)
+        w.writerows(rows)
 
-for filename, records in outputs.items():
-    path = OUT / filename
-    with path.open("w", encoding="utf-8") as f:
-        for record in records:
-            f.write(json.dumps(record, ensure_ascii=False) + "\n")
-
-# 6. Verifica dimensione complessiva
-total_size = sum(
-    (OUT / filename).stat().st_size
-    for filename in outputs
-)
+# 7) statistiche per capire se il campione è utile
+per_user = {}
+for r in sel_reviews:
+    per_user[r[1]] = per_user.get(r[1], 0) + 1
+state_idx = bus_h.index("state")
+states = {biz[b][state_idx] for b in bids}
 
 print("\n--- RISULTATO ---")
-print(f"Review valide: {len(valid_reviews)}")
-print(f"User trovati: {len(users)}")
-print(f"Business trovati: {len(businesses)}")
-print(f"Dimensione totale: {total_size / 1024 / 1024:.2f} MB")
-
-if total_size > MAX_SIZE:
-    print("ATTENZIONE: il campione supera 10 MB.")
-else:
-    print("OK: campione entro il limite di 10 MB.")
+print(f"Review:   {len(sel_reviews)}")
+print(
+    f"User:     {len(uids)}  (review/utente: media "
+    f"{len(sel_reviews)/len(uids):.1f}, max {max(per_user.values())})"
+)
+print(f"Business: {len(bids)}  (stati distinti: {len(states)})")
+real = sum((OUT / f).stat().st_size for f in outputs)
+print(
+    f"Dimensione totale: {real/1024/1024:.2f} MB "
+    f"({'OK' if real <= 10*1024*1024 else 'SOPRA IL LIMITE'})"
+)
