@@ -10,8 +10,7 @@ object JobUnoptimized {
   val path_sample = "/datasets/sample/"
   val path_full   = "/datasets/raw/"
 
-  val path_output_geo      = "/output/base/geo"
-  val path_output_category = "/output/base/category"
+  val path_output = "/output/unoptimized/"
 
   def main(args: Array[String]): Unit = {
     // Baseline NON ottimizzata: AQE e broadcast automatico disattivati,
@@ -49,7 +48,7 @@ object JobUnoptimized {
 
     val reviews = read("review")
     val users   = read("user")
-    val business = read("business")
+    val businesses = read("business")
 
     // 1) Quante recensioni ha scritto ogni utente? (shuffle su user_id)
     val userActivity = reviews.
@@ -62,12 +61,12 @@ object JobUnoptimized {
       withColumn("band",
         when(col("user_reviews") <= 5, "occasional").
         when(col("user_reviews") <= 20, "regular").
-        otherwise("power")).
+        otherwise("power"))
 
     // 3) Ogni recensione con la fascia dell'autore e il luogo dell'attivita'.
     val enriched = reviews.
       join(userBands, "user_id").
-      join(businesses, "business_id").
+      join(businesses, "business_id")
 
     // 4) Aggregazione finale per area geografica e fascia (shuffle)
     val result = enriched.
@@ -82,7 +81,7 @@ object JobUnoptimized {
     result.write.
       mode(SaveMode.Overwrite).
       option("header", "true").
-      csv(Commons.getDatasetPath(deploymentMode, "output/yelp/nonopt"))
+      csv(Commons.getDatasetPath(writeMode, path_output))
 
     spark.stop()
   }
