@@ -1,0 +1,29 @@
+state,city,band,elite_status,num_reviews,avg_stars
+DE,Newark,occasional,elite,2820,3.7482
+NJ,Mullica Hill,power,non_elite,3210,3.7009
+PA,Conshohocken,occasional,non_elite,51790,3.4323
+PA,Montgomeryville,regular,non_elite,7140,3.2451
+PA,Richboro,power,non_elite,4220,3.6848
+MO,St Louis,occasional,non_elite,95930,3.6968
+PA,Limerick,occasional,non_elite,8350,3.0862
+FL,Wimauma,power,elite,610,3.8689
+AZ,Catalina,regular,elite,140,3.9286
+TN,Bellevue,occasional,non_elite,3140,3.2643
+PA,Merion Station,occasional,non_elite,2720,3.8235
+LA,NEW ORLEANS AP,occasional,non_elite,420,1.5
+IL,Troy,occasional,elite,80,3.25
+FL,Thonotosassa,power,non_elite,500,4.04
+PA,Pineville,occasional,non_elite,1200,2.8083
+MO,St.  Charles,regular,elite,30,5.0
+TN,MADISON,power,non_elite,30,2.0
+NJ,Berlin Township,power,elite,270,3.6667
+AB,Saint Albert,regular,elite,30,3.6667
+PA,Washington Crossing,occasional,elite,100,3.7
+HI,Tucson,occasional,non_elite,140,5.0
+NJ,Franklin,occasional,elite,10,5.0
+IL,Lebanon,occasional,elite,20,4.5
+MO,Edmundson,occasional,non_elite,20,1.0
+PA,West Rockhill,power,non_elite,10,2.0
+PA,Bucks County,regular,non_elite,90,3.5556
+NJ,Hamiltion,power,non_elite,20,1.0
+FL,Redington Shore,power,elite,10,2.0

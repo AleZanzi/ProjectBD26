@@ -1,0 +1,14 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AB,Edmonton,power,elite,252,4.1944
+IN,Wanamaker,regular,elite,1,5.0
+PA,Chalfont,occasional,non_elite,12,3.5833
+PA,Doylestown,regular,non_elite,38,3.5263
+NJ,Hamilton,occasional,non_elite,12,3.8333
+PA,Bensalem,regular,non_elite,20,3.45
+PA,Abington,regular,non_elite,5,3.2
+FL,Trinity,regular,non_elite,4,3.0
+FL,Saint Pete Beach,power,non_elite,4,4.0
+PA,Hilltown,occasional,non_elite,1,4.0
+PA,Radnor,power,elite,5,3.6
+FL,St. Leo,occasional,non_elite,1,4.0
+PA,Abington Township,occasional,non_elite,1,1.0

@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Brownsburg,power,non_elite,15,3.9333
+FL,Safety Harbor,regular,non_elite,18,3.6111
+PA,Bensalem,power,non_elite,19,3.0526
+PA,Royersford,occasional,non_elite,14,3.7143
+PA,Haverford,power,elite,4,4.75
+TN,La Vergne,regular,non_elite,2,5.0
+LA,Harvey,regular,elite,3,4.3333
+PA,Churchville,occasional,non_elite,1,4.0
+FL,NEW PORT RICHEY,power,elite,1,2.0
+PA,Plumsteadville,regular,non_elite,1,1.0
+NJ,Berlin Township,occasional,non_elite,2,4.5

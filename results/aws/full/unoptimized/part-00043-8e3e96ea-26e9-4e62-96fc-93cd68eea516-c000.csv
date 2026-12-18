@@ -1,0 +1,29 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Tarpon Springs,power,elite,27170,4.0651
+PA,Aston,regular,non_elite,6620,3.6344
+DE,Newark,power,non_elite,15070,3.5534
+NJ,Marlton,power,elite,26360,3.8847
+DE,New Castle,power,non_elite,5840,3.3767
+NJ,Woodbury,occasional,non_elite,15260,3.1907
+LA,River Ridge,regular,non_elite,1770,3.774
+PA,Morton,regular,non_elite,2400,3.4708
+NJ,Mt Laurel,regular,non_elite,820,3.1951
+LA,Avondale,power,elite,300,3.5667
+PA,Prospect Park,occasional,non_elite,4730,3.6342
+MO,Saint Ann,power,non_elite,1790,3.4413
+PA,Gladwyne,regular,non_elite,400,3.65
+IN,Castleton,regular,non_elite,640,3.2188
+FL,Pinellas park,occasional,non_elite,260,4.4231
+PA,Cornwells Hts,regular,non_elite,50,1.0
+MT,Kalispell,regular,non_elite,20,5.0
+PA,Fairview Village,power,non_elite,400,3.775
+TX,Nashville,regular,non_elite,10,1.0
+TN,Fairview,occasional,non_elite,310,3.1613
+LA,New orleans,power,elite,10,5.0
+PA,Ridley,regular,non_elite,60,2.8333
+NJ,Westampton Township,regular,non_elite,40,3.25
+AZ,Tuson,occasional,non_elite,60,4.3333
+PA,Feasterville,occasional,elite,60,3.8333
+FL,South Tampa,occasional,elite,10,5.0
+FL,Land O'lakes,power,non_elite,130,1.0
+FL,Thonosassa,occasional,non_elite,20,3.0

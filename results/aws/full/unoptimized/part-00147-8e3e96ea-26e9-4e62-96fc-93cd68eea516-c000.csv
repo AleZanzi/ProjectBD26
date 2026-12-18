@@ -1,0 +1,34 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Glassboro,power,non_elite,6210,3.4638
+NJ,Haddon Township,regular,non_elite,8620,3.8411
+IL,Alton,power,elite,6790,3.9912
+CA,Isla Vista,regular,non_elite,15390,3.7862
+AZ,Catalina,regular,non_elite,1760,3.7557
+NJ,Haddonfield,power,non_elite,10090,3.8365
+AZ,Green Valley,regular,non_elite,6370,3.2889
+NJ,Mt. Laurel,occasional,non_elite,5280,2.6989
+MO,Ballwin,occasional,elite,340,3.7059
+PA,Spring City,power,non_elite,1560,3.7179
+PA,Tinicum Township,regular,elite,50,3.6
+NJ,Pennsauken Township,regular,non_elite,2270,3.9559
+NJ,Laurel Springs,power,non_elite,770,4.013
+IL,St Louis,regular,non_elite,160,3.375
+PA,Manayunk,occasional,non_elite,4250,4.1082
+LA,Belle Chasse,power,non_elite,1410,3.6809
+IL,Lebanon,power,elite,410,4.1951
+NJ,Tabernacle,power,non_elite,640,3.4375
+ID,Bosie,regular,non_elite,30,2.6667
+PA,Huntingdon Valley,regular,elite,350,4.2857
+PA,Line Lexington,regular,elite,20,3.0
+PA,gilbertsville,regular,elite,10,5.0
+PA,Boyertown,regular,elite,140,4.2857
+AZ,Maran,power,elite,130,2.7692
+PA,Huntington Valley,regular,non_elite,30,4.6667
+PA,"Feasterville-Trevose, PA",regular,non_elite,190,4.7895
+PA,Woodbourne,power,elite,20,3.5
+PA,Philiidelphia,occasional,non_elite,60,4.5
+NJ,Moorestown-Lenola,occasional,non_elite,20,2.5
+NJ,Alloway,regular,non_elite,60,3.1667
+PA,New Britain,regular,elite,10,4.0
+ID,"Eagle,",regular,elite,10,4.0
+DE,Edgemoor,occasional,non_elite,50,5.0

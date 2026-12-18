@@ -1,0 +1,39 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,St. Petersburg,power,elite,110770,4.067
+NV,Spanish Springs,occasional,non_elite,2720,3.2169
+ID,Nampa,regular,non_elite,60,3.8333
+PA,Media,regular,non_elite,42620,3.7794
+DE,New Castle,regular,elite,1260,3.9841
+FL,St. Pete Beach,regular,non_elite,36810,3.8788
+IL,Ofallon,power,non_elite,10,2.0
+LA,Saint Rose,power,non_elite,350,3.7143
+PA,Fairless Hills,power,elite,3840,3.6849
+PA,Kng Of Prusia,power,non_elite,40,1.5
+PA,Limerick,regular,elite,140,3.9286
+FL,South Pasadena,occasional,non_elite,8240,3.6893
+MO,St Charles,regular,elite,1130,3.9027
+PA,Havertown,occasional,elite,240,4.0
+IL,Granite City,occasional,elite,200,3.7
+NJ,Penns Grove,regular,non_elite,760,3.8289
+MO,Afton,power,non_elite,90,3.3333
+AZ,Cortaro,regular,non_elite,130,4.0
+FL,TEMPLE TERR,power,elite,20,4.5
+PA,Penndel,regular,elite,100,3.9
+DE,NEWARK,power,non_elite,10,5.0
+NJ,Pine HIll,power,non_elite,140,3.7857
+MO,Winchester,occasional,non_elite,990,4.4242
+NJ,Gibbsboro,power,non_elite,980,3.6939
+PA,Andalusia,occasional,non_elite,190,4.0
+PA,Douglassville,power,elite,80,4.75
+NJ,Delran Township,power,elite,70,3.2857
+PA,Rockledge,occasional,elite,20,4.5
+FL,Apollo beach,regular,non_elite,30,3.6667
+FL,S.Pasadena,occasional,non_elite,160,1.0625
+PA,Haverton,occasional,non_elite,110,3.1818
+LA,Riveridge,power,elite,30,3.6667
+MO,ST LOUIS,regular,non_elite,850,3.6706
+AZ,Corona De Tucson,regular,elite,30,3.0
+MO,MANCHESTER,power,elite,10,1.0
+PA,kop,power,elite,40,1.75
+AB,Old Strathcona,regular,non_elite,10,1.0
+NJ,West Deptford Townsh,regular,non_elite,10,2.0

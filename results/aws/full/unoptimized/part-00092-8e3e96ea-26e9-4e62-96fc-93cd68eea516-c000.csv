@@ -1,0 +1,29 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NV,Reno,occasional,non_elite,1443430,3.6229
+PA,Pottstown,occasional,non_elite,33510,3.3536
+PA,Newtown,power,elite,15430,3.9365
+PA,Aston,occasional,non_elite,10180,3.4332
+NJ,Woodbury,power,non_elite,7020,3.4288
+FL,Indian Rocks Beach,occasional,elite,1760,4.1932
+PA,Holland,power,non_elite,1150,3.7913
+FL,Saint Pete Beach,power,elite,4920,3.9939
+NJ,Mt. Laurel,regular,non_elite,3080,3.0455
+FL,lutz,power,elite,70,3.5714
+AZ,Vail,occasional,non_elite,6870,3.7234
+PA,Feasterville Trevose,power,elite,3160,3.6962
+PA,West Conshohocken,occasional,non_elite,1710,3.269
+PA,Pipersville,regular,non_elite,2000,3.63
+MO,Green Park,occasional,non_elite,290,2.7931
+IL,Caseyville,power,non_elite,750,3.6533
+NJ,Clementon,occasional,elite,30,5.0
+PA,Phila,occasional,non_elite,570,2.807
+PA,Eagleville,regular,elite,60,4.3333
+CA,Ventura,regular,non_elite,20,1.0
+IN,Clermont,power,elite,370,3.5676
+FL,South Pasadena,occasional,elite,310,4.5161
+AB,Spruce Grove,occasional,non_elite,20,3.0
+PA,Fox Street,power,non_elite,140,2.4286
+FL,Belleair Beach,occasional,non_elite,270,3.5185
+PA,Franconia,regular,non_elite,140,3.1429
+ID,meridian,power,elite,30,3.6667
+PA,Fallsington,occasional,non_elite,60,3.5

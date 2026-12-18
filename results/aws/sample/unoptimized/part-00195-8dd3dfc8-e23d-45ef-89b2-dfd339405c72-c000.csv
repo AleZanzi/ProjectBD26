@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Madeira Beach,power,non_elite,19,3.4737
+PA,Tinicum Township,occasional,non_elite,2,1.0
+PA,Bala Cynwyd,occasional,non_elite,12,3.9167
+PA,Glenside,occasional,non_elite,11,3.6364
+PA,Abington,power,elite,2,2.5
+PA,Solebury,occasional,non_elite,1,3.0
+FL,Ruskin,regular,non_elite,2,3.5
+LA,Harvey,power,non_elite,2,5.0
+NJ,Atco,regular,non_elite,1,2.0
+MO,Olivette,occasional,non_elite,2,3.0
+MO,Saint Charles,regular,elite,1,4.0

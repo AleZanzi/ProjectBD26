@@ -1,0 +1,30 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,St Petersburg,regular,elite,5870,4.0954
+MO,Fenton,power,non_elite,9290,3.4381
+PA,Bristol,power,non_elite,5960,3.693
+PA,Bensalem,occasional,elite,1190,3.5378
+PA,Langhorne,occasional,elite,1530,3.634
+PA,Toughkenamon,power,elite,150,4.2667
+FL,Port Richey,regular,elite,990,3.9899
+IL,East Saint Louis,occasional,non_elite,1080,2.7407
+NJ,Franklinville,power,non_elite,790,3.7342
+FL,Wyndlake Condominium,occasional,non_elite,30,3.6667
+PA,Landsdale,regular,non_elite,20,3.0
+IL,East St. Louis,power,non_elite,150,3.6667
+PA,Bensalem. Pa,occasional,non_elite,270,3.0741
+MO,Marlborough,power,elite,90,4.0
+PA,Newtown Sq,power,elite,10,5.0
+NJ,Woodstown,occasional,elite,10,3.0
+IL,East Alton,power,elite,410,3.6829
+MO,Kimmswick,regular,elite,90,4.2222
+PA,Andalusia,power,elite,80,4.625
+TN,Clarksville,power,elite,10,4.0
+PA,Glenn Mills,regular,non_elite,20,3.0
+NJ,Moorestown-Lenola,power,elite,60,3.1667
+PA,Bryn Athyn,occasional,elite,20,3.0
+PA,Fairless,regular,non_elite,20,3.0
+FL,St. Pete,power,elite,60,4.6667
+NV,South Reno,occasional,non_elite,110,2.8182
+PA,Philadelphia (Northeast Philly),occasional,non_elite,160,2.9375
+MO,Woodson Terrace,regular,non_elite,170,3.3529
+PA,Fallsington,regular,non_elite,30,5.0

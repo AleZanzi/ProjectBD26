@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Land O Lakes,regular,non_elite,6,4.5
+PA,Glenside,regular,non_elite,25,3.72
+PA,Exton,occasional,non_elite,40,3.4
+NJ,Marlton,regular,non_elite,30,3.5333
+FL,Port Richey,occasional,elite,1,5.0
+FL,South Tampa,power,elite,3,4.6667
+PA,Woodlyn,occasional,non_elite,3,5.0
+NJ,Burlington Township,power,elite,1,5.0
+NJ,Lindenwold,regular,non_elite,1,1.0
+NV,Verdi,occasional,elite,1,3.0

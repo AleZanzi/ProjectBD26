@@ -1,0 +1,35 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Pinellas Park,occasional,non_elite,67150,3.4894
+PA,Willow Grove,power,non_elite,24230,3.3793
+FL,Odessa,occasional,non_elite,11870,3.7287
+LA,River Ridge,occasional,non_elite,3070,3.5635
+LA,Metairie,occasional,elite,6170,4.0519
+FL,Plant City,occasional,elite,1170,4.0855
+NJ,Voorhees,regular,non_elite,21680,3.6038
+PA,Newtown Square,regular,elite,730,3.8767
+CA,Summerland,occasional,elite,1160,4.0776
+MO,St. Charles,regular,non_elite,14140,3.6075
+LA,Arabi,power,non_elite,940,3.9894
+NJ,Palmyra,occasional,non_elite,2670,3.794
+NJ,Westville,occasional,non_elite,3200,3.8313
+NV,McCarran,regular,non_elite,40,2.75
+CA,Port Hueneme,occasional,non_elite,60,2.5
+PA,Manayunk,occasional,elite,30,4.3333
+IL,Rosewood Heights,power,non_elite,20,4.5
+PA,Saint Davids,regular,non_elite,470,2.5532
+PA,Upper Gwynedd,regular,non_elite,30,3.0
+AB,West Edmonton,occasional,non_elite,160,2.625
+FL,"Land o' Lakes,",power,non_elite,20,4.0
+FL,Balm,occasional,elite,20,5.0
+TN,HENDERSONVILLE,power,non_elite,10,5.0
+NJ,Burlington Township,regular,elite,10,5.0
+FL,St Petersberg,power,elite,10,4.0
+NJ,sewell,regular,non_elite,110,3.9091
+PA,Toughkenamon,occasional,elite,10,4.0
+PA,Haverton,regular,non_elite,70,4.1429
+PA,Roxborough,power,non_elite,200,2.65
+IL,Scott Afb,occasional,elite,10,4.0
+IL,Scott Afb,regular,elite,10,5.0
+PA,MEDIA,occasional,non_elite,440,3.2955
+NJ,pennsauken,regular,non_elite,10,1.0
+LA,Bucktown,occasional,non_elite,1030,4.5437

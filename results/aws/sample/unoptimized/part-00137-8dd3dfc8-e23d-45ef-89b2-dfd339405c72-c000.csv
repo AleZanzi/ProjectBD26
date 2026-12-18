@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+CA,Goleta,power,non_elite,35,4.2857
+IN,Indianapolis,regular,elite,151,3.9934
+LA,Metairie,occasional,non_elite,174,3.3448
+TN,Brentwood,power,non_elite,26,4.0385
+PA,Bryn Mawr,power,elite,35,3.9714
+IL,Fairview Heights,occasional,non_elite,22,3.1818
+PA,Ardmore,occasional,non_elite,41,3.5854
+FL,Land O' Lakes,occasional,non_elite,13,4.0769
+FL,Apollo Beach,regular,non_elite,6,3.1667
+LA,Bucktown,power,elite,1,4.0
+NJ,Pennsauken Township,power,non_elite,4,2.75

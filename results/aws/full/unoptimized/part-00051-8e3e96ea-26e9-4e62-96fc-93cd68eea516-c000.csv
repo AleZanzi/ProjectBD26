@@ -1,0 +1,32 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Norristown,power,elite,15620,3.9097
+FL,Tarpon Springs,regular,non_elite,38600,3.9187
+IL,O'Fallon,occasional,non_elite,25140,3.3087
+PA,Lansdowne,regular,elite,120,4.6667
+FL,Dunedin,regular,elite,5090,4.1277
+PA,Harleysville,occasional,non_elite,10820,3.4649
+FL,Lithia,regular,non_elite,4380,3.5822
+PA,Sumneytown,regular,non_elite,160,4.6875
+PA,Hatfield,occasional,non_elite,9480,3.3787
+FL,Wimauma,occasional,non_elite,1100,3.6455
+NJ,Hamilton,regular,non_elite,4310,4.0719
+PA,Rutledge,regular,non_elite,20,5.0
+MO,Hazelwood,regular,elite,340,3.3235
+NJ,Barrington,occasional,elite,20,4.0
+IL,Fairview Hts.,power,non_elite,60,2.1667
+NJ,Mt.Laurel,occasional,non_elite,160,1.75
+DE,Bear,occasional,elite,20,1.0
+FL,"Palm Harbor, FL",occasional,non_elite,20,3.0
+FL,Key Largo,regular,non_elite,10,5.0
+MO,St. Ann,regular,non_elite,480,2.3125
+AB,East Edmonton,power,elite,120,3.0833
+PA,Colmar,occasional,elite,60,4.5
+FL,NEW PRT RCHY,power,elite,10,5.0
+NJ,Winslow Township,power,elite,60,3.8333
+NJ,West Trenton,regular,non_elite,560,3.5536
+PA,West Bradford Township,power,non_elite,60,3.1667
+IN,Delray Beach,occasional,non_elite,80,5.0
+PA,Lionville,power,non_elite,170,3.0
+IL,St. Louis,regular,non_elite,20,5.0
+NJ,West Deptford Townsh,power,non_elite,40,2.75
+PA,Tinicum Township,occasional,elite,10,4.0

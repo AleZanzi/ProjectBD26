@@ -1,0 +1,43 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Camby,occasional,non_elite,3140,2.6465
+TN,Nashville,power,non_elite,416810,3.7784
+MO,Des Peres,regular,non_elite,10470,3.4222
+PA,Washington Crossing,occasional,non_elite,2640,3.6629
+PA,Feasterville,regular,non_elite,6610,3.4735
+FL,St. Petersburg,regular,elite,13170,4.1397
+FL,Oldsmar,regular,non_elite,31460,3.7966
+NJ,Woodbury Heights,occasional,non_elite,2710,3.262
+NJ,Lambertville,regular,non_elite,16920,3.8741
+PA,Ardmore,regular,elite,1700,4.0412
+NJ,Woodbury,regular,elite,400,3.95
+NJ,Mt. Laurel,power,elite,1830,3.3934
+IN,Whitestown,regular,non_elite,3800,3.8842
+NJ,Mansfield,regular,non_elite,370,3.3784
+PA,Wyndmoor,regular,non_elite,1650,4.2303
+AZ,Sahuarita,regular,elite,540,3.8148
+TN,Hendersonville,occasional,elite,1070,3.8879
+PA,Chesterbrook,regular,elite,70,4.0
+NJ,Westville,regular,elite,130,3.9231
+AB,Beaumont,power,elite,540,4.3704
+PA,Devon,power,elite,2390,3.7113
+NV,McCarran,power,elite,10,5.0
+PA,Norwood,power,non_elite,590,3.9153
+PA,"Havertown, PA",power,non_elite,20,1.0
+LA,French Quarter,regular,elite,30,5.0
+FL,North Redington Beach,occasional,elite,370,4.1892
+MO,Twin Oaks,power,elite,60,2.5
+NJ,Bordentown Township,occasional,non_elite,30,3.6667
+ID,St Boise,power,non_elite,10,1.0
+PA,Southwest Philadelphia,occasional,elite,80,2.5
+PA,Earlington,power,non_elite,130,4.0
+NJ,Mercerville,occasional,non_elite,420,3.381
+FL,ClearWater,power,elite,70,4.7143
+NJ,Woolwich Township,power,non_elite,190,3.3684
+PA,Valley Forge,power,elite,60,4.1667
+NJ,DELRAN,occasional,non_elite,420,4.619
+MO,Bellefontaine,occasional,non_elite,10,1.0
+IL,St. Louis,occasional,elite,10,5.0
+CA,Santa Maria,occasional,non_elite,350,4.8571
+NJ,maple shade nj,occasional,non_elite,90,2.3333
+FL,Clearwater/ Countryside,power,non_elite,700,3.8857
+MO,Town & County,occasional,non_elite,50,3.4

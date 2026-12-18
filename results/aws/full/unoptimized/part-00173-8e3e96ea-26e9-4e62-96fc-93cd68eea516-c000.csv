@@ -1,0 +1,33 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Bala Cynwyd,power,non_elite,11430,3.315
+NJ,Moorestown,occasional,non_elite,26840,3.4467
+NJ,Burlington Township,regular,non_elite,380,1.7632
+PA,Gilbertsville,occasional,elite,60,4.0
+CA,Santa Barbra,occasional,non_elite,260,3.5
+LA,Elmwood,power,non_elite,650,4.0
+IL,O' Fallon,regular,elite,40,3.75
+LA,Arabi,occasional,elite,130,4.4615
+PA,Manayunk,regular,non_elite,3780,3.9312
+IL,Rosewood Heights,regular,non_elite,70,5.0
+IL,Freeburg,power,elite,230,3.8261
+CA,Santa Clara,occasional,non_elite,100,1.6
+AZ,Mount Lemmon,power,elite,1520,3.5329
+MO,Barnhart,regular,non_elite,80,1.875
+FL,Balm,power,non_elite,170,4.7059
+PA,West Conshohocken,regular,elite,120,3.75
+PA,CONSHOHOCKEN,occasional,non_elite,40,4.75
+AZ,Rillito,power,non_elite,20,5.0
+PA,Bensalem Township,occasional,elite,10,5.0
+FL,St Petersurg,power,non_elite,10,2.0
+ID,boise,power,elite,100,4.6
+FL,Palm harbor,power,elite,290,4.1724
+PA,King of Prussi,occasional,non_elite,10,5.0
+CA,Truckee,power,elite,20,5.0
+NJ,Pennington,regular,elite,110,4.1818
+IN,INDIANAPOLIS,power,non_elite,20,4.5
+MO,Town & Country,occasional,elite,20,4.5
+NJ,DELRAN,regular,elite,30,4.6667
+PA,Ridley,occasional,elite,10,1.0
+NJ,Woodbury Hts.,power,elite,20,2.5
+FL,Twn N Cntry,power,non_elite,10,1.0
+NJ,North Marlton,power,elite,30,4.0

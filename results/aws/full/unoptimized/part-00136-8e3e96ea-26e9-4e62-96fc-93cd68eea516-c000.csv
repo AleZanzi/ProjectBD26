@@ -1,0 +1,41 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Brookhaven,power,non_elite,2520,3.1548
+NJ,Woodbury,regular,non_elite,10080,3.4196
+IN,Brownsburg,occasional,non_elite,20620,3.4879
+IN,McCordsville,power,elite,2750,4.2545
+MO,Ballwin,occasional,non_elite,41230,3.0235
+PA,Montgomeryville,power,non_elite,5250,3.4076
+FL,Belleair Bluffs,regular,non_elite,5630,3.7726
+NJ,Voorhees Township,power,non_elite,3970,3.4761
+PA,Tylersport,power,non_elite,20,4.5
+PA,Limerick,regular,non_elite,5490,3.2568
+LA,Bridge City,power,non_elite,80,4.375
+MO,Manchester,power,elite,6100,3.8459
+LA,Gretna,power,elite,25660,3.9334
+LA,Chalmette,power,non_elite,2750,3.6036
+NV,Carson City,regular,non_elite,50,1.8
+LA,NEW ORLEANS AP,occasional,elite,10,3.0
+PA,Pipersville,power,elite,700,3.9714
+MO,Peerless Park,occasional,non_elite,50,1.0
+PA,Rockledge,regular,non_elite,1100,3.9182
+IL,Mascoutah,power,non_elite,660,3.697
+PA,Line Lexington,occasional,elite,10,4.0
+PA,Warwick,power,non_elite,10,5.0
+IN,Mc Cordsville,occasional,non_elite,220,2.9545
+PA,Upper Southampton,power,non_elite,20,4.0
+PA,Rose Valley,occasional,non_elite,190,2.2632
+PA,horsham,power,elite,10,1.0
+FL,St. Leo,power,non_elite,190,3.5789
+AB,Eaux Claires,occasional,non_elite,40,1.0
+PA,Honey Brook,power,non_elite,10,4.0
+MO,South County,power,elite,10,3.0
+NJ,Atco,occasional,elite,20,3.0
+PA,Drexel,power,non_elite,20,1.0
+NV,VC Highlands,occasional,non_elite,160,4.4375
+PA,North Coventry Township,regular,non_elite,30,4.6667
+NJ,"Mt Laurel Twp, NJ",regular,non_elite,140,4.0714
+PA,"Downingtown,",occasional,non_elite,50,1.0
+FL,VALRICO,power,non_elite,30,5.0
+FL,Springhill,power,elite,50,4.2
+LA,Mississauga,power,elite,30,3.3333
+NJ,Alloway,power,elite,10,4.0

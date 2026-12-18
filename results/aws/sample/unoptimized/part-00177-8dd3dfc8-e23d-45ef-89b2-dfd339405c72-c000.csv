@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Saint Louis,power,non_elite,186,3.8172
+FL,Tierra Verde,power,non_elite,3,4.6667
+FL,St Petersburg,occasional,non_elite,59,3.8475
+NJ,West Deptford,regular,non_elite,1,5.0
+PA,Gulph Mills,occasional,non_elite,1,5.0
+ID,Kuna,occasional,non_elite,2,5.0
+PA,Berwyn,regular,elite,1,5.0
+NJ,Glendora,power,non_elite,1,4.0
+MO,Ladue,occasional,non_elite,4,2.75
+FL,New Orleans,occasional,non_elite,1,5.0

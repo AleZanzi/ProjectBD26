@@ -1,0 +1,32 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Gulfport,occasional,non_elite,18710,4.0331
+PA,Audubon,power,elite,2800,3.8321
+IL,Fairview Heights,regular,non_elite,15450,3.4608
+PA,Buckingham,regular,non_elite,2170,3.8848
+ID,Eagle,occasional,elite,740,4.4459
+FL,Wimauma,power,non_elite,580,3.5517
+NJ,Monroeville,power,non_elite,200,3.85
+FL,Land O' Lakes,power,non_elite,6520,3.658
+AZ,Green Valley,regular,elite,360,4.1389
+PA,Spring City,power,elite,1010,3.9109
+PA,Sellersville,regular,elite,90,4.5556
+PA,Perkiomenville,occasional,non_elite,1320,2.7652
+PA,Darby,occasional,non_elite,1310,3.0305
+PA,Avondale,power,elite,840,4.0833
+PA,Cornwells Heights,regular,non_elite,40,2.0
+IL,Mascoutah,occasional,elite,50,3.4
+PA,Southwest Philadelphia,occasional,non_elite,400,1.85
+DE,Montchanin,regular,elite,100,4.1
+PA,Bensalem Township,power,non_elite,210,3.3333
+PA,Edgemont,power,non_elite,50,1.8
+AZ,Corona De Tucson,power,elite,340,4.2647
+PA,Cynwyd,power,non_elite,20,1.0
+FL,ST. PETE BEACH,regular,non_elite,140,3.6429
+NJ,National Park,power,elite,170,3.8824
+FL,land o lakes,regular,non_elite,20,5.0
+NC,Boone,power,non_elite,10,3.0
+PA,ARDMORE,power,elite,20,3.5
+TN,West Nashville,power,elite,10,5.0
+NJ,Hamiltion,regular,non_elite,30,4.6667
+FL,Twn N Cntry,power,elite,50,4.4
+MO,Breckenridge Hills,occasional,elite,20,3.5

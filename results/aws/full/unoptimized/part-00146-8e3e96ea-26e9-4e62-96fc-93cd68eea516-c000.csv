@@ -1,0 +1,39 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Wayne,power,elite,25350,3.9325
+AB,St Albert,regular,non_elite,2640,3.6364
+PA,Holland,regular,non_elite,2130,3.6761
+PA,Fort Washington,power,non_elite,5530,3.5642
+NJ,Somerdale,occasional,non_elite,4300,3.3
+PA,Buckingham,power,non_elite,1710,3.6316
+PA,Langhorne,regular,elite,2440,3.6721
+FL,Saint Pete Beach,occasional,non_elite,22140,3.8771
+CA,Carpinteria,regular,non_elite,31240,3.952
+FL,Kenneth City,regular,non_elite,3260,3.8926
+NJ,Evesham,regular,non_elite,630,3.4444
+PA,Limerick,power,elite,1830,3.6557
+NJ,Glassboro,regular,elite,660,3.8333
+NJ,Tabernacle,power,elite,210,4.4286
+PA,Lester,power,non_elite,150,3.0
+NJ,Voorhees Township,occasional,elite,60,4.0
+IL,Smithton,occasional,non_elite,330,2.9697
+NJ,Harrison Township,occasional,elite,30,3.3333
+MO,Mehlville,occasional,non_elite,350,3.2571
+FL,Tampa Palms,occasional,elite,50,4.2
+IN,Cumberland,power,non_elite,40,4.0
+FL,NEW PORT RICHEY,occasional,non_elite,80,1.875
+AB,Enoch,occasional,elite,30,4.0
+MO,Oakville,regular,elite,10,5.0
+NJ,Berlin Township,regular,non_elite,510,4.0784
+FL,Brooksville,occasional,non_elite,70,3.7143
+PA,Ridley,power,elite,60,3.8333
+PA,LOWER MERION,regular,non_elite,150,3.5333
+PA,Upland,regular,non_elite,200,3.2
+NJ,Mt Ephraim,power,non_elite,60,3.0
+PA,frazer,power,non_elite,60,2.3333
+NJ,Oldmans,occasional,non_elite,250,2.04
+NV,VC Highlands,power,non_elite,30,5.0
+NJ,"Mt Laurel Twp, NJ",power,elite,120,3.5
+IL,St. Louis,regular,elite,10,5.0
+FL,Greater Carrollwood,occasional,non_elite,70,4.8571
+PA,Mt. Airy,regular,non_elite,70,5.0
+PA,Plymouth Township,regular,non_elite,100,3.6

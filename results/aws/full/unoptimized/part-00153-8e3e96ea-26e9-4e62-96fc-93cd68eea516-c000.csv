@@ -1,0 +1,43 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Cherry Hill,power,elite,77150,3.8026
+PA,Doylestown,power,elite,18560,3.9332
+FL,Clearwater Beach,regular,non_elite,41700,3.8597
+PA,Collingdale,power,elite,710,3.8592
+PA,Chalfont,regular,non_elite,9560,3.8661
+NJ,Evesham Township,regular,non_elite,2860,3.8147
+NJ,Berlin,power,elite,3410,3.8886
+PA,Glenmoore,regular,non_elite,660,3.6212
+NV,Verdi,regular,non_elite,3870,3.8165
+FL,Carrollwood,regular,non_elite,580,3.2069
+NJ,Palmyra,regular,non_elite,1850,3.9568
+FL,Land O' Lakes,regular,elite,420,4.2857
+PA,Worcester,regular,non_elite,500,3.76
+IL,Mascoutah,regular,non_elite,1000,3.5
+NJ,Gibbsboro,occasional,non_elite,1780,3.6067
+LA,Luling,power,non_elite,110,3.4545
+NV,Washoe Valley,regular,elite,70,4.2857
+PA,PHILADELPHIA,regular,non_elite,90,1.8889
+NJ,Woolwich Township,regular,non_elite,510,3.5098
+PA,Holicong,power,non_elite,290,4.1724
+FL,Thonotosassa,regular,elite,110,4.6364
+PA,Huntington Valley,occasional,non_elite,80,4.625
+PA,E. Norristown,power,elite,110,2.5455
+FL,Town 'N' Country,power,elite,50,4.2
+PA,Pine Forge,power,non_elite,30,4.0
+AZ,TUCSON AP,regular,elite,20,1.5
+MO,Lemay,power,non_elite,50,1.6
+PA,Woodbourne,occasional,non_elite,50,4.2
+AZ,Corona De Tucson,power,non_elite,220,3.6818
+NJ,West Trenton,occasional,non_elite,1610,2.9938
+NJ,Quinton,occasional,non_elite,20,4.0
+PA,West Point,power,elite,330,4.0
+LA,St.Rose,occasional,elite,10,4.0
+FL,Apollo beach,occasional,non_elite,30,4.3333
+PA,West Chester PA,power,elite,10,5.0
+FL,S.Pasadena,occasional,elite,10,1.0
+NV,Reno City,regular,non_elite,30,3.0
+PA,Fairview Village,power,elite,170,4.0
+PA,Newtown Sqaure,regular,non_elite,20,4.0
+LA,metairie,power,elite,10,5.0
+PA,Claymont,occasional,non_elite,100,1.4
+PA,PLYMOUTH MTNG,regular,non_elite,10,1.0

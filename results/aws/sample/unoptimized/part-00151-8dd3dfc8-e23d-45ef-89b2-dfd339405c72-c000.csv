@@ -1,0 +1,7 @@
+state,city,band,elite_status,num_reviews,avg_stars
+CA,Santa Barbara,power,non_elite,206,4.233
+PA,Warrington,regular,non_elite,14,2.7143
+PA,Chadds Ford,power,non_elite,5,3.6
+NJ,Berlin,power,non_elite,7,3.2857
+LA,Jefferson,occasional,non_elite,6,3.1667
+PA,Hatboro,power,elite,1,4.0

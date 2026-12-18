@@ -1,0 +1,39 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Maplewood,power,non_elite,12960,3.6343
+PA,Malvern,power,non_elite,21450,3.7697
+MO,Maplewood,regular,elite,1230,4.2114
+NJ,Trenton,power,non_elite,6020,3.6163
+NJ,Swedesboro,power,non_elite,3880,3.7139
+PA,Phoenixville,power,elite,16650,3.8601
+NJ,Salem,occasional,non_elite,1010,3.396
+NJ,Marlton,occasional,elite,950,3.9368
+NJ,TRENTON,occasional,non_elite,40,4.0
+MO,Frontenac,power,non_elite,2490,3.5984
+PA,Stowe,regular,non_elite,420,2.2143
+PA,Bucks,occasional,non_elite,260,4.5385
+MO,Saint John,power,elite,40,3.5
+IL,St Louis,occasional,non_elite,130,3.9231
+IL,Fairview Heights,occasional,elite,550,3.7818
+TN,Cane Ridge,regular,non_elite,200,3.35
+NV,Cold Springs,regular,elite,10,1.0
+PA,Melrose Park,power,non_elite,220,4.2273
+ID,Kuna,regular,elite,20,4.5
+FL,Saint Petersburg Beach,power,elite,30,3.0
+MO,St Ann,power,non_elite,130,2.8462
+PA,Gwynedd Valley,occasional,non_elite,410,4.2195
+PA,Gwynedd Valley,power,non_elite,270,4.1852
+MO,Jennings,regular,elite,10,1.0
+PA,Line Lexington,power,elite,240,3.375
+PA,Mendenhall,occasional,non_elite,870,3.1724
+FL,Elfers,regular,non_elite,30,2.3333
+PA,Southwest Philadelphia,power,elite,200,3.15
+FL,Pinellas,occasional,non_elite,110,4.9091
+PA,Abington Township,regular,non_elite,790,3.6962
+MO,St. Peters,power,non_elite,130,5.0
+FL,"Tampa,Fl",power,non_elite,10,5.0
+FL,Mango,power,elite,10,3.0
+ID,Meridan,regular,elite,30,1.0
+AZ,Drexel Heights,occasional,non_elite,50,5.0
+PA,Blooming Glen,power,elite,40,4.75
+MO,Lake Saint Louis,regular,non_elite,200,1.5
+PA,PLYMOUTH MTNG,power,elite,40,4.5

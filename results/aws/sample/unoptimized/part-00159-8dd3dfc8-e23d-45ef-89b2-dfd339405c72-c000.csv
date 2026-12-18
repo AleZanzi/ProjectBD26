@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+DE,Wilmington,power,elite,35,3.6571
+FL,Brandon,regular,non_elite,78,3.7308
+FL,Land O' Lakes,power,elite,4,3.75
+PA,Merion Station,power,elite,6,4.5
+NJ,Southampton,regular,non_elite,1,5.0
+IL,Swansea,power,elite,2,4.0
+MO,Valley Park,power,non_elite,2,4.0
+NJ,Lindenwold,power,elite,1,5.0
+FL,Saint Pete Beach,regular,elite,2,3.5
+TN,Kingston Springs,power,non_elite,1,5.0
+IN,Camby,regular,elite,1,2.0

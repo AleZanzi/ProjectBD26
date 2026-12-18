@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Lutz,power,non_elite,18,4.1667
+NJ,Marlton,occasional,non_elite,38,3.1053
+FL,Wesley Chapel,regular,non_elite,50,3.76
+NJ,Turnersville,regular,non_elite,7,2.1429
+FL,Thonotosassa,regular,non_elite,2,4.5
+PA,Fort Washington,regular,non_elite,6,4.6667
+IN,Whitestown,occasional,non_elite,8,4.25
+MO,Saint Ann,regular,non_elite,1,1.0
+PA,Pennsburg,regular,non_elite,2,2.0
+DE,Pike Creek,regular,non_elite,1,4.0
+NJ,Delran,power,non_elite,1,2.0

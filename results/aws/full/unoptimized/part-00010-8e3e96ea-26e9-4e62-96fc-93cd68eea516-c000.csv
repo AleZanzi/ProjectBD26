@@ -1,0 +1,31 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,New Hope,occasional,non_elite,63120,3.637
+LA,Kenner,regular,non_elite,39510,3.3586
+PA,Ardmore,power,non_elite,29900,3.5957
+NJ,Laurel Springs,regular,non_elite,1520,4.0
+LA,Slidell,regular,non_elite,20,3.0
+PA,Gilbertsville,power,non_elite,1270,3.0472
+MO,Saint Louis,power,elite,60,2.5
+NJ,Westmont,power,non_elite,4050,3.5654
+IN,Clermont,power,non_elite,90,3.8889
+NJ,Clarksboro,occasional,elite,60,3.6667
+IL,Fairview Hts.,power,elite,90,2.7778
+CA,Eagle,occasional,non_elite,300,3.8667
+CA,Santa  Barbara,power,elite,160,4.125
+NJ,Shade,power,non_elite,70,3.7143
+DE,wilmington,occasional,elite,20,5.0
+DE,Wilmington Manor,regular,elite,10,4.0
+FL,tampa,occasional,non_elite,170,4.2353
+FL,spring hill,power,non_elite,20,5.0
+PA,Stowe,regular,elite,40,3.0
+CA,Reno,occasional,non_elite,460,5.0
+PA,Warrington Township,power,non_elite,230,3.0435
+PA,King of Prussi,power,non_elite,40,5.0
+NJ,Lawrence,regular,non_elite,140,3.9286
+FL,Zephryhills,power,elite,10,4.0
+DE,Media,occasional,non_elite,30,3.6667
+NJ,Hadden,power,elite,10,4.0
+PA,Concord Township,occasional,non_elite,290,3.0
+LA,Saint Bernard,regular,elite,20,4.0
+NJ,Elk Township,regular,non_elite,20,4.0
+PA,Philadelphila,power,elite,10,5.0

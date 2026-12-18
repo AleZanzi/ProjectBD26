@@ -1,0 +1,6 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,St Petersburg,regular,elite,2,2.0
+NJ,Franklinville,power,non_elite,1,3.0
+FL,St. Pete,power,elite,1,5.0
+NV,South Reno,occasional,non_elite,1,1.0
+PA,Bensalem,occasional,elite,1,2.0

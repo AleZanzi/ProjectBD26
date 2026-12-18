@@ -1,0 +1,15 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Horsham,power,elite,9,3.6667
+FL,Safety Harbor,occasional,non_elite,17,4.1765
+ID,Boise,occasional,elite,24,4.375
+PA,Bensalem,occasional,non_elite,31,2.871
+NJ,Washington Township,occasional,non_elite,1,5.0
+NJ,Voorhees Township,power,elite,3,4.0
+PA,Pennsburg,occasional,non_elite,2,3.0
+PA,Pottsgrove,regular,non_elite,1,2.0
+NJ,Gloucester Township,regular,non_elite,3,4.0
+NJ,Magnolia,occasional,non_elite,3,4.0
+DE,Newark,regular,elite,5,3.8
+NJ,Eastampton,regular,non_elite,2,4.0
+PA,Merion Station,regular,non_elite,1,4.0
+IL,Fairview Heights,power,non_elite,1,5.0

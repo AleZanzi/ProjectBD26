@@ -1,0 +1,15 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Clearwater,occasional,non_elite,323,3.7523
+CA,Santa Barbara,occasional,non_elite,1234,4.0073
+LA,Marrero,occasional,non_elite,17,3.9412
+NJ,Mt Laurel,occasional,non_elite,2,4.5
+PA,Wayne,occasional,non_elite,36,3.4722
+PA,Folsom,power,non_elite,2,2.5
+MO,Maplewood,occasional,non_elite,20,3.35
+TN,Antioch,regular,elite,1,5.0
+PA,Dresher,regular,non_elite,2,3.5
+MO,Imperial,occasional,non_elite,3,3.6667
+TN,Springfield,power,elite,1,4.0
+PA,Concordville,regular,non_elite,1,4.0
+FL,Tampa Bay,power,non_elite,1,5.0
+IL,Edwardsville,power,elite,1,3.0

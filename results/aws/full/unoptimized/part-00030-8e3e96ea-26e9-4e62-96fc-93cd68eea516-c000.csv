@@ -1,0 +1,45 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Philadelphia,occasional,elite,171380,3.9961
+CA,Isla Vista,occasional,non_elite,36300,3.6915
+PA,Malvern,regular,non_elite,30140,3.847
+ID,Boise,power,elite,157630,3.9847
+PA,Bridgeport,regular,non_elite,4330,3.7921
+NJ,Glassboro,regular,non_elite,10940,3.3583
+MO,Crestwood,power,non_elite,1320,3.6136
+NJ,Eastampton,power,non_elite,670,3.9104
+PA,Clifton Heights,occasional,non_elite,5830,3.2041
+MO,Maryland Heights,occasional,non_elite,32730,3.0043
+FL,Largo,regular,elite,4100,4.0341
+PA,Levittown,regular,non_elite,18780,3.6257
+PA,Kennett Square,power,non_elite,9370,3.8933
+IN,Fishers,regular,elite,6180,4.1424
+PA,Silverdale,power,elite,70,4.7143
+NJ,Lindenwold,power,non_elite,2320,3.7802
+NJ,Bellmawr,regular,non_elite,2830,3.4947
+MO,Earth City,regular,non_elite,690,3.2174
+IL,Godfrey,occasional,elite,30,4.3333
+NJ,West Berlin,occasional,elite,240,3.7083
+AB,Beaumont,regular,elite,30,4.6667
+IL,Bethalto,occasional,non_elite,360,3.25
+PA,Hatboro,regular,elite,200,4.1
+PA,LOWER PROVIDENCE,regular,non_elite,70,5.0
+LA,Harahan,occasional,elite,280,4.5
+PA,Bryn Athyn,power,elite,200,4.45
+AZ,Mount Lemmon,occasional,non_elite,2240,3.0223
+FL,Pasadena,power,elite,60,3.1667
+NJ,Pilesgrove,power,non_elite,470,3.6596
+PA,East Lansdowne,power,elite,100,3.3
+AZ,Casa Adobes,occasional,non_elite,50,1.8
+NJ,Mount Royal,power,elite,30,4.3333
+NJ,Westmont - Haddon Towsship,regular,non_elite,30,3.6667
+FL,CLEARWATER BEACH,power,non_elite,20,2.0
+FL,Petersburg,occasional,non_elite,280,4.4286
+PA,Warrington Township,regular,non_elite,250,2.76
+CO,Dumont,occasional,non_elite,30,4.0
+NV,SPARKS,power,non_elite,10,5.0
+PA,Gulph Mills,occasional,elite,10,3.0
+DE,Winterthur,power,non_elite,210,4.0
+CA,SANTA BARBARA,power,non_elite,20,3.0
+CA,Cerritos,regular,non_elite,20,2.5
+MO,Lake Saint Louis,power,elite,70,2.5714
+MO,Concord Village,regular,non_elite,50,4.2

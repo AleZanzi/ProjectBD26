@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Treasure Island,power,non_elite,27,3.8148
+FL,Madeira Beach,regular,non_elite,22,3.9545
+NJ,Westmont,regular,non_elite,3,4.0
+PA,Flourtown,power,non_elite,2,3.0
+PA,Chadds Ford,power,elite,1,5.0
+MO,University City,regular,elite,4,3.0
+PA,Wyncote,power,elite,1,4.0
+MO,Imperial,regular,non_elite,1,5.0
+ID,meridian,power,non_elite,1,5.0
+NJ,Glendora,occasional,non_elite,1,5.0

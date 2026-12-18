@@ -1,0 +1,14 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Philadelphia,regular,elite,292,3.8322
+PA,Conshohocken,power,elite,26,3.9615
+PA,Oaks,occasional,non_elite,5,3.8
+FL,Palm Harbor,occasional,non_elite,75,3.8533
+PA,Bristol,regular,non_elite,6,4.6667
+MO,Des Peres,power,non_elite,4,3.75
+CA,Montecito,occasional,non_elite,21,3.9048
+FL,Riverview,power,non_elite,42,3.619
+PA,Havertown,occasional,non_elite,20,4.05
+DE,Christiana,power,elite,1,3.0
+NJ,Mount Laurel,regular,non_elite,14,3.8571
+MO,Valley Park,power,elite,7,3.5714
+NJ,Haddon Township,regular,elite,1,4.0

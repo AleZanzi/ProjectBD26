@@ -1,0 +1,10 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Tampa,occasional,non_elite,1395,3.6552
+LA,Metairie,regular,non_elite,133,3.5714
+PA,Feasterville,occasional,non_elite,8,2.75
+PA,Lansdowne,occasional,non_elite,4,2.0
+NJ,Gibbsboro,power,elite,1,2.0
+NJ,Evshm Twp,regular,non_elite,1,5.0
+PA,Boyertown,occasional,non_elite,2,4.0
+MO,Richmond Heights,power,non_elite,2,2.0
+FL,East Tampa,occasional,non_elite,1,5.0

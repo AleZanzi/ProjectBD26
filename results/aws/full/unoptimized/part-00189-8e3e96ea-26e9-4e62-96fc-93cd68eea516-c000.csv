@@ -1,0 +1,41 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Wesley Chapel,power,elite,38940,3.9294
+PA,Paoli,power,non_elite,8330,3.5702
+MO,Des Peres,power,elite,9910,3.8315
+PA,Downingtown,regular,elite,910,3.967
+PA,Jamison,occasional,non_elite,3620,3.3702
+LA,Arabi,power,elite,1670,4.2575
+NV,Verdi,power,elite,3120,4.0032
+MO,Twin Oaks,occasional,non_elite,440,2.9318
+IN,Whiteland,power,elite,700,3.9571
+IL,O'fallon,power,non_elite,850,3.4471
+MO,St Louis Downtown,power,elite,270,4.2593
+PA,Red Hill,power,elite,90,4.2222
+PA,Bethel,occasional,non_elite,20,5.0
+IN,Greenfield,regular,non_elite,460,3.4348
+NJ,Bridgeport,power,non_elite,30,2.0
+FL,Tampa Palms,occasional,non_elite,870,3.7471
+MO,Kimmswick,occasional,non_elite,1230,3.748
+TN,Lebanon,regular,elite,90,3.2222
+FL,NEW PORT RICHEY,regular,elite,10,5.0
+PA,Pottsgrove,occasional,elite,10,5.0
+AZ,Los Ranchitos,occasional,non_elite,40,1.0
+PA,PHILADELPHIA,regular,elite,40,3.5
+NJ,Hi Nella,occasional,non_elite,50,1.4
+FL,St Petersurg,regular,non_elite,10,5.0
+PA,NORTH WALES,power,non_elite,130,4.2308
+NV,Stead,power,non_elite,40,4.0
+PA,NORTH WALES,regular,non_elite,130,4.1538
+FL,saint petersburg,power,elite,30,4.0
+NV,RENO AP,occasional,non_elite,10,5.0
+FL,Belleair Beach,regular,elite,40,4.5
+DE,Winterthur,regular,non_elite,140,4.1429
+MO,St louis,occasional,non_elite,70,3.2857
+CA,SANTA BARBARA,occasional,non_elite,120,4.0
+NJ,W Cherry Hill,occasional,non_elite,320,2.7188
+PA,Kirklyn,power,non_elite,50,3.6
+PA,Merion Park,occasional,non_elite,40,3.75
+NJ,North Marlton,occasional,non_elite,50,3.4
+PA,Chester Heights,power,elite,20,4.0
+MO,Concord Village,power,non_elite,20,5.0
+TN,"Old Hickory, TN",power,elite,10,5.0

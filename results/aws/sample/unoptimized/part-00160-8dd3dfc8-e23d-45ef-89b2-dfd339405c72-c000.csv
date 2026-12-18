@@ -1,0 +1,15 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Dunedin,occasional,non_elite,71,4.0423
+TN,Mount Juliet,power,elite,7,3.5714
+PA,Prospect Park,power,non_elite,10,3.2
+IN,Noblesville,occasional,non_elite,4,2.75
+FL,Madeira Beach,power,elite,11,3.5455
+PA,Pottstown,power,elite,3,4.6667
+TN,Belle Meade,regular,non_elite,1,5.0
+PA,Wyncote,occasional,non_elite,4,4.0
+NJ,Maple Shade,occasional,non_elite,16,3.375
+DE,New Castle,regular,non_elite,10,2.8
+NJ,Trenton,occasional,non_elite,18,3.9444
+IN,Southport,power,elite,2,4.5
+MO,Warson Woods,occasional,non_elite,1,1.0
+NJ,Evesham,power,elite,1,5.0

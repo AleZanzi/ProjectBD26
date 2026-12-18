@@ -1,0 +1,27 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Willingboro,occasional,non_elite,4900,3.1939
+FL,Palm Harbor,power,non_elite,36450,3.6719
+IN,Fishers,power,elite,75030,4.0874
+AZ,Catalina,power,non_elite,1140,3.7982
+FL,N Redngtn Bch,occasional,non_elite,180,3.0
+FL,Oldsmar,power,non_elite,19520,3.7285
+FL,Oldsmar,regular,elite,1410,4.1135
+PA,Essington,occasional,non_elite,11750,3.1277
+FL,Largo (Walsingham),power,non_elite,30,4.3333
+PA,Chester,occasional,elite,360,3.0556
+NJ,Burlington,occasional,elite,270,3.8148
+NJ,Hainesport,regular,non_elite,2360,3.3983
+NJ,Malaga,regular,non_elite,530,3.6415
+TN,White House,regular,elite,390,3.2564
+TN,Nashville-Davidson metropolitan government (balance),occasional,non_elite,100,3.2
+PA,Pineville,power,elite,370,3.6757
+PA,St. Davids,occasional,non_elite,800,2.9875
+DE,Elsmere,power,non_elite,150,3.2667
+CA,Mission Canyon,power,elite,60,4.6667
+PA,West Norriton,occasional,non_elite,190,4.6842
+TN,Fairview,power,elite,30,4.0
+DE,Yorklyn,power,non_elite,80,4.625
+IN,Downtown Indianapolis,power,elite,100,4.6
+NV,New Washoe City,occasional,elite,10,5.0
+AZ,Santa Rita,occasional,non_elite,50,4.0
+FL,Pinecrest West Park,occasional,non_elite,20,4.0

@@ -1,0 +1,35 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Temple Terrace,occasional,non_elite,20510,3.5241
+PA,Wayne,regular,elite,2500,3.816
+IL,Cahokia,power,elite,320,3.6563
+MO,Maryland Heights,power,non_elite,8350,3.4299
+AB,Sherwood Park,occasional,non_elite,13930,3.1737
+IL,Glen Carbon,power,non_elite,1320,2.8636
+NJ,Mount Holly,regular,non_elite,9040,3.802
+NJ,Camden,regular,non_elite,5280,3.7689
+AZ,Vail,power,non_elite,2050,3.5366
+ID,Boise City,occasional,non_elite,1120,4.0357
+NJ,Pennsville,regular,elite,390,3.6923
+DE,Arden,power,non_elite,10,3.0
+FL,Westchase,regular,elite,20,3.5
+PA,abington,occasional,non_elite,50,2.6
+FL,Masaryktown,occasional,non_elite,650,4.3077
+NJ,Franklin,regular,non_elite,210,3.4762
+MO,SAINT LOUIS,power,elite,50,2.6
+NJ,Riverside,power,non_elite,970,4.0309
+IN,Clermont,regular,non_elite,300,3.5333
+PA,Upper Southampton Township,occasional,non_elite,30,3.6667
+PA,Unionville,occasional,elite,20,3.0
+PA,Chestnut Hill,regular,non_elite,330,4.5758
+NV,Carson City,power,elite,10,4.0
+MO,CREVE COEUR,power,elite,10,4.0
+NJ,Mickleton,regular,non_elite,100,4.1
+NJ,Westampton Township,occasional,non_elite,40,3.25
+FL,ST. PETE BEACH,power,elite,30,3.6667
+PA,Creamery,occasional,elite,10,4.0
+PA,Roxborough,power,elite,120,3.4167
+MO,South County,occasional,elite,10,5.0
+DE,Media,power,elite,10,1.0
+FL,Shady Hills,regular,non_elite,20,3.0
+FL,Lakeland,regular,non_elite,130,2.8462
+FL,Springhill,regular,non_elite,50,2.8

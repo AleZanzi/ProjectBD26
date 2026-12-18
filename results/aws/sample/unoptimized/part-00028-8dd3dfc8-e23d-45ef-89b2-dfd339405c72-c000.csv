@@ -1,0 +1,14 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Southampton,occasional,non_elite,21,3.5238
+NJ,Turnersville,occasional,non_elite,15,3.6667
+NJ,Bellmawr,power,non_elite,1,5.0
+PA,Ridley Park,power,non_elite,6,3.1667
+PA,Abington,occasional,non_elite,18,3.5
+NJ,Mullica Hill,regular,non_elite,1,4.0
+FL,St. Pete Beach,power,elite,13,4.0
+FL,Saint Petersburg,occasional,elite,6,3.5
+PA,Harleysville,regular,non_elite,12,3.1667
+MO,Town And Country,occasional,non_elite,1,3.0
+PA,Chadds Ford,occasional,non_elite,17,3.1765
+MO,Kirkwood,power,non_elite,5,3.2
+IN,Castleton,power,elite,1,5.0

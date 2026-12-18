@@ -1,0 +1,46 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IL,Alton,regular,non_elite,9250,3.6389
+PA,Warminster,power,non_elite,14560,3.5982
+PA,Wynnewood,occasional,non_elite,13620,3.2841
+NJ,Philadelphia,occasional,non_elite,110,2.0
+FL,Redington Shores,regular,non_elite,7080,4.1412
+FL,Redington Shores,regular,elite,570,4.1754
+NJ,Haddon Heights,regular,elite,190,4.3158
+NJ,Bellmawr,occasional,non_elite,5260,3.3783
+NJ,Mount Holly,power,elite,4320,3.8287
+TN,Bellevue,regular,non_elite,2310,3.5065
+PA,Haverford,regular,non_elite,3270,3.7064
+PA,Chester,regular,elite,390,3.5641
+TN,Berry Hill,occasional,non_elite,1610,4.4348
+NJ,Thorofare,power,non_elite,450,3.5333
+NJ,Penns Grove,occasional,non_elite,2090,3.311
+PA,Swarthmore,regular,non_elite,2920,3.8562
+IN,Plainfiled,power,elite,80,3.625
+PA,Paoli,occasional,elite,110,4.4545
+TN,Joelton,regular,non_elite,890,3.6517
+PA,West Philadelphia,power,non_elite,20,5.0
+IL,East St Louis,regular,non_elite,70,4.1429
+FL,Wyndlake Condominium,regular,non_elite,40,3.75
+NV,Mount Laurel,power,elite,10,5.0
+PA,Lester,regular,non_elite,280,3.7143
+PA,Lester,regular,elite,50,3.6
+NJ,Franklin,regular,elite,10,3.0
+PA,Solebury,power,elite,30,2.6667
+FL,Pinellas park,regular,non_elite,60,4.0
+MO,Breckenridge Hills,power,non_elite,350,2.9429
+IL,Fairmont City,regular,elite,20,4.0
+NJ,Vincentown,power,non_elite,750,3.3467
+AZ,tucson,power,elite,380,3.3684
+FL,VALRICO,occasional,non_elite,130,3.7692
+FL,Hernando Bch,power,non_elite,10,5.0
+PA,Gulph Mills,power,non_elite,290,3.6897
+PA,Wayne/Radnor,occasional,non_elite,100,3.2
+MO,Dellwood,power,elite,10,3.0
+NJ,West  Deptford,occasional,non_elite,30,1.6667
+IN,Oaklandon,occasional,non_elite,80,4.5
+PA,"Downingtown,",power,non_elite,10,1.0
+IL,Cottage Hills,power,elite,20,3.0
+DE,Bellefonte,occasional,non_elite,30,5.0
+PA,Newtown Sq.,regular,non_elite,70,5.0
+NJ,Fieldsboro,power,non_elite,20,3.5
+PA,Gardenville,occasional,non_elite,160,4.0625

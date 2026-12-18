@@ -1,0 +1,9 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Temple Terrace,occasional,non_elite,14,3.2143
+MO,Maryland Heights,power,non_elite,11,3.0909
+AB,Sherwood Park,occasional,non_elite,13,3.6923
+NJ,Pennsville,regular,elite,5,4.2
+PA,Wayne,regular,elite,1,4.0
+NJ,Camden,regular,non_elite,5,3.0
+NJ,Mount Holly,regular,non_elite,4,2.5
+AZ,Vail,power,non_elite,2,3.0

@@ -1,0 +1,9 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Spring Hill,power,elite,5,3.4
+IN,Indianapolis,power,non_elite,373,3.6783
+DE,Wilmington,regular,non_elite,97,3.6186
+TN,Brentwood,power,elite,23,3.8261
+NJ,Voorhees Township,occasional,non_elite,8,2.5
+PA,Langhorne,occasional,non_elite,37,3.2703
+PA,King Of Prussia,power,elite,17,4.4118
+PA,Brookhaven,occasional,non_elite,4,3.75

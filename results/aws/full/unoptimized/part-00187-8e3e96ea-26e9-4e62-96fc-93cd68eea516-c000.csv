@@ -1,0 +1,25 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Perkasie,power,non_elite,3100,3.8516
+NJ,Woolwich Twp,power,elite,140,3.5
+TN,La Vergne,power,elite,1500,4.06
+MO,Webster Groves,regular,non_elite,14560,3.9313
+FL,Redington Shores,occasional,non_elite,14220,4.2187
+FL,Largo (Walsingham),occasional,non_elite,40,3.5
+FL,Riverview,occasional,elite,1080,4.1481
+MO,Saint Louis,power,non_elite,50,2.2
+DE,Claymont,regular,elite,320,4.0
+IN,Whitestown,power,elite,3930,4.112
+CA,Truckee,power,non_elite,50,5.0
+IN,Martinsville,regular,non_elite,240,3.375
+IL,Swansea,regular,elite,170,3.8235
+NJ,Vineland,occasional,non_elite,20,4.0
+PA,West Chester PA,occasional,non_elite,20,5.0
+FL,TWN N CNTRY,power,elite,30,4.0
+FL,Tampa Terrace,occasional,non_elite,70,4.4286
+NJ,Bridgeton,regular,non_elite,50,4.2
+TN,Lavergne,power,non_elite,30,5.0
+NJ,Elk Township,power,elite,10,3.0
+DE,Bear,regular,elite,10,5.0
+AZ,Green Valle,power,non_elite,10,5.0
+FL,Belleair Blf,regular,elite,30,3.6667
+PA,Fallsington,regular,elite,20,4.0

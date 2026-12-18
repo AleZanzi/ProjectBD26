@@ -1,0 +1,37 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Indianapolis,regular,non_elite,705440,3.8212
+IN,Carmel,regular,elite,10170,4.1396
+PA,Ridley Park,regular,non_elite,3530,3.8924
+FL,Gibsonton,occasional,elite,50,3.8
+PA,Collegeville,regular,elite,680,3.8382
+PA,Sumneytown,power,elite,30,3.0
+IN,Noblesville,power,elite,2560,3.7969
+PA,Downingtown,power,elite,6650,3.8331
+NJ,Hi-Nella,regular,non_elite,60,2.3333
+NJ,Glendora,power,elite,1350,4.1111
+PA,Fairless Hills,occasional,non_elite,16730,3.0831
+LA,Terrytown,power,non_elite,2070,3.7488
+MO,"Saint Louis,",power,non_elite,80,3.75
+NJ,Pitman,occasional,non_elite,7260,3.6309
+FL,Temple Terrace,regular,elite,1170,4.1111
+TN,Old Hickory,occasional,non_elite,8780,3.5467
+ID,Boise City,power,elite,770,3.7662
+PA,Ivyland,occasional,non_elite,1970,3.4518
+TN,Kingston Springs,occasional,non_elite,2200,3.9182
+AZ,"Tucson, Arizona",regular,non_elite,60,3.0
+IL,Waterloo,occasional,elite,80,4.5
+PA,Haverford,regular,elite,230,4.0
+IL,Sauget,regular,elite,60,3.1667
+PA,Pineville,regular,elite,30,3.6667
+PA,Saint Peters,regular,elite,30,4.6667
+IL,Fairmont City,regular,non_elite,400,4.1
+PA,Earlington,occasional,non_elite,170,3.8824
+FL,Town 'N' Country,regular,non_elite,110,4.8182
+TN,Murfreesboro,regular,non_elite,30,5.0
+PA,Conshohoeken,power,elite,180,3.7222
+FL,Land o Lakes,occasional,non_elite,180,4.1667
+PA,Fox Street,occasional,non_elite,140,2.3571
+NV,sparks,power,non_elite,30,2.3333
+DE,Bellefonte,regular,non_elite,30,4.6667
+WA,College Place,regular,non_elite,20,5.0
+FL,Redington Shore,regular,non_elite,30,2.3333

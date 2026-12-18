@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+LA,New Orleans,occasional,non_elite,2018,3.8553
+PA,Warminster,power,elite,9,4.2222
+FL,Valrico,power,non_elite,24,3.7917
+MO,Bridgeton,occasional,non_elite,12,2.9167
+FL,South Pasadena,power,non_elite,10,4.3
+TN,Lebanon,regular,non_elite,2,5.0
+FL,Pinellas Park,regular,elite,6,3.5
+FL,Valrico,power,elite,1,5.0
+FL,Indian Rocks Beach,regular,elite,4,3.25
+PA,Collingdale,occasional,non_elite,1,1.0
+PA,Buckingham,occasional,non_elite,2,3.5

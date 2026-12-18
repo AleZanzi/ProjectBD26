@@ -1,0 +1,5 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Jenkintown,regular,non_elite,13,2.7692
+NJ,Cinnaminson,regular,non_elite,4,3.25
+PA,Warminster,regular,elite,1,3.0
+MO,Town and Country,power,elite,4,3.75

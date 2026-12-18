@@ -1,0 +1,41 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Fort Washington,occasional,non_elite,20720,2.9604
+ID,Meridian,occasional,non_elite,172950,3.5544
+IL,Belleville,regular,non_elite,19910,3.6193
+PA,Bridgeport,occasional,non_elite,6120,3.585
+TN,Smyrna,power,elite,13220,3.8033
+NJ,Lambertville,occasional,non_elite,34320,3.8435
+FL,Seffner,occasional,non_elite,16420,3.3015
+FL,Seffner,regular,elite,660,3.5909
+NJ,Runnemede,regular,non_elite,4170,3.2278
+IN,New Whiteland,power,elite,170,3.8824
+PA,Feasterville Trevose,power,non_elite,3860,3.5984
+IN,Nashville,occasional,non_elite,420,4.5
+FL,Trinity,occasional,non_elite,13960,3.7299
+PA,Dublin,power,non_elite,1050,3.8762
+PA,Abington,occasional,elite,200,4.2
+AZ,Green Valley,occasional,elite,130,3.2308
+NJ,Monroe Township,regular,elite,20,4.0
+AB,Beaumont,regular,non_elite,610,4.0328
+MO,St Louis Downtown,occasional,non_elite,130,2.6923
+NJ,Lawrenceville,power,elite,240,3.4167
+NJ,Washington Township,power,elite,250,4.52
+TN,La Vergne,regular,elite,240,4.2917
+PA,Merion Station,regular,elite,110,4.0909
+FL,Saint Petersburg Beach,regular,non_elite,50,3.4
+PA,Boothwyn,regular,elite,40,5.0
+PA,Linfield,occasional,non_elite,1460,3.8082
+DE,Marshallton,regular,elite,10,5.0
+TN,Joelton,occasional,elite,30,3.0
+NJ,Haddon Twp,regular,non_elite,190,2.2105
+DE,Stanton,power,non_elite,10,3.0
+NV,Sparks NV,occasional,non_elite,410,4.3902
+PA,Newtown Sqaure,power,non_elite,10,4.0
+FL,Tampa Terrace,regular,non_elite,10,5.0
+FL,Indian Rocks Beach.,occasional,elite,10,5.0
+FL,Riverview Fl,occasional,non_elite,40,4.0
+NJ,Almonesson,power,non_elite,50,4.0
+PA,Aldan,occasional,elite,10,5.0
+LA,French Quarter - CBD,regular,elite,10,4.0
+PA,Bethel Township,power,elite,50,3.8
+NJ,Crosswicks,regular,non_elite,20,1.5

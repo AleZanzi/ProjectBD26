@@ -1,0 +1,13 @@
+state,city,band,elite_status,num_reviews,avg_stars
+TN,Madison,occasional,non_elite,31,3.1935
+LA,Westwego,occasional,non_elite,2,5.0
+NJ,Maple Shade,power,non_elite,23,3.3478
+PA,Line Lexington,occasional,non_elite,1,1.0
+MO,Creve Coeur,occasional,elite,1,5.0
+PA,Lafayette Hill,power,non_elite,5,4.4
+PA,Bridgeport,power,non_elite,3,4.3333
+PA,Trappe,power,non_elite,1,1.0
+MO,Rock Hill,occasional,non_elite,1,4.0
+NJ,Pennsauken,regular,non_elite,1,1.0
+PA,Coatesville,occasional,non_elite,1,1.0
+FL,Safety Harbor,regular,elite,2,3.0

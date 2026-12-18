@@ -1,0 +1,13 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Zionsville,regular,elite,3,4.0
+PA,Cedars,regular,elite,1,4.0
+FL,Clearwater Beach,regular,elite,9,4.0
+NJ,Edgewater Park,power,non_elite,1,1.0
+NJ,Paulsboro,occasional,non_elite,2,1.0
+NJ,West Deptford,power,non_elite,3,3.0
+PA,Devon,occasional,non_elite,5,5.0
+PA,Haverford,occasional,non_elite,3,2.3333
+IN,Mooresville,power,non_elite,4,3.25
+IL,Troy,occasional,non_elite,2,5.0
+DE,Dover,occasional,non_elite,1,1.0
+IN,Lawrence,occasional,non_elite,1,1.0

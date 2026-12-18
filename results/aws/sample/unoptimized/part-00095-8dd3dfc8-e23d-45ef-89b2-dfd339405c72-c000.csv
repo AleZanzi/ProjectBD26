@@ -1,0 +1,14 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Pinellas Park,regular,non_elite,43,3.3023
+PA,Rosemont,power,elite,1,3.0
+PA,Plymouth Meeting,power,elite,14,3.5
+PA,Warminster,occasional,non_elite,20,3.35
+PA,Chester Springs,occasional,non_elite,10,4.3
+PA,Garnet Valley,occasional,elite,1,4.0
+MO,St Charles,power,elite,6,3.5
+IN,McCordsville,occasional,non_elite,2,1.5
+NJ,Mt Laurel,regular,elite,1,3.0
+PA,Paoli,power,elite,1,5.0
+MO,Hazelwood,power,non_elite,1,1.0
+FL,Dover,occasional,non_elite,1,5.0
+PA,Souderton,power,elite,1,4.0

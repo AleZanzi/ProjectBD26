@@ -1,0 +1,34 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Maplewood,regular,non_elite,19330,3.8484
+PA,Oaks,power,non_elite,3240,3.0093
+NJ,Merchantville,occasional,non_elite,5370,3.7896
+NJ,Hi-Nella,power,non_elite,40,5.0
+IL,Ofallon,occasional,non_elite,160,2.0
+PA,Parker Ford,regular,non_elite,70,4.4286
+FL,New Prt Rchy,regular,non_elite,30,5.0
+MO,Arnold,power,elite,6510,3.7588
+MO,St. Charles,power,elite,8450,3.8485
+TN,Mt Juliet,occasional,non_elite,5830,3.072
+PA,Bryn Mawr,occasional,elite,510,4.3137
+IL,O'Fallon,regular,elite,1010,3.802
+PA,Cheltenham,regular,non_elite,1930,3.6839
+IN,Mccordsville,power,elite,510,4.1961
+IL,O'fallon,power,elite,830,4.0482
+AB,Southeast Edmonton,occasional,non_elite,110,3.5455
+NJ,Laurel Springs,power,elite,950,3.8737
+PA,Aldan,power,non_elite,440,3.5682
+PA,Rockledge,occasional,non_elite,1260,3.7619
+PA,Lower Gwynedd Township,power,non_elite,60,4.8333
+NJ,Lindenwold,regular,elite,90,4.5556
+PA,Radnor Township,occasional,non_elite,80,3.375
+MO,Town and Country,occasional,elite,100,4.1
+LA,NEW ORLEANS,occasional,elite,10,2.0
+CO,Dumont,occasional,elite,40,3.75
+DE,Yorklyn,regular,non_elite,220,4.8182
+ID,Meridan,power,non_elite,60,4.0
+IL,Fairview Hts,occasional,elite,10,2.0
+CA,Santa Maria,power,elite,10,5.0
+MO,SAINT LOUIS AP,regular,non_elite,90,1.5556
+IN,Franklin,power,elite,30,3.3333
+AB,Edmonton City Centre,power,elite,80,3.625
+PA,Norritown,occasional,non_elite,50,3.4

@@ -1,0 +1,36 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AZ,Tucson,power,elite,865460,3.9512
+PA,Warrington,occasional,non_elite,25070,3.0299
+PA,Feasterville,power,elite,4280,3.785
+PA,Lansdale,power,non_elite,21170,3.6453
+PA,Paoli,occasional,non_elite,15050,3.6027
+NJ,Brooklawn,power,non_elite,1090,3.2752
+NJ,Merchantville,power,elite,2760,4.0362
+PA,Media,occasional,non_elite,48560,3.5618
+CA,Isla Vista,occasional,elite,3350,4.0955
+PA,Secane,power,non_elite,720,3.8889
+PA,Wyndmoor,power,non_elite,960,4.0521
+PA,Schwenksville,regular,non_elite,3120,3.9263
+PA,Sellersville,regular,non_elite,2410,3.7884
+NJ,Westville,power,elite,1140,4.0
+NJ,Elmer,regular,elite,60,4.1667
+PA,Phila,power,non_elite,410,2.5366
+IL,Granite City,regular,elite,170,3.4118
+NJ,Medford Lakes,power,non_elite,410,4.4634
+MO,Hampton,occasional,non_elite,180,1.5556
+NJ,Franklin,occasional,non_elite,440,3.0
+PA,Berwyn,occasional,elite,220,3.5455
+NJ,Eastampton,regular,elite,100,4.3
+NJ,Upper Pittsgrove,power,non_elite,20,5.0
+PA,Cherry Hill,power,elite,20,2.5
+NJ,Carney's Point,occasional,elite,10,5.0
+PA,St. Davids,power,elite,630,3.7143
+FL,S.Pasadena,power,non_elite,120,2.3333
+PA,Virtual,occasional,non_elite,60,5.0
+IL,Washington Park,power,non_elite,20,5.0
+PA,Williamsport,regular,non_elite,10,5.0
+PA,Fairmount Park,power,elite,40,1.0
+PA,Milmont Park,regular,elite,10,3.0
+FL,St. Petersberg,power,non_elite,20,5.0
+PA,Wilmington,power,non_elite,40,3.5
+DE,Bellefonte,regular,elite,20,4.5

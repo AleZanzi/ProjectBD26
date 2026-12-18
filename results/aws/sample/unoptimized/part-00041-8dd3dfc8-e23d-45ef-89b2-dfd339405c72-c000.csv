@@ -1,0 +1,10 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Manchester,occasional,non_elite,10,3.2
+PA,Upper Chichester,power,non_elite,1,5.0
+NJ,Maple Shade,regular,non_elite,8,4.0
+CA,Santa  Barbara,regular,non_elite,2,4.5
+PA,Schwenksville,occasional,non_elite,4,4.75
+PA,Kulpsville,regular,non_elite,2,5.0
+NJ,Clarksboro,power,non_elite,1,5.0
+FL,St.Petersburg,regular,non_elite,1,2.0
+PA,Warrington Township,occasional,non_elite,1,1.0

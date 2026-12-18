@@ -1,0 +1,37 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Indian Rocks Beach,occasional,non_elite,51880,3.9871
+NJ,Hopewell Township,regular,non_elite,60,5.0
+IL,Cahokia,regular,non_elite,450,3.2444
+FL,Dover,power,elite,500,3.5
+IL,Glen Carbon,regular,non_elite,2840,3.2148
+NJ,Collingswood,occasional,non_elite,30120,3.8071
+PA,Downingtown,occasional,elite,400,4.225
+MO,Richmond Heights,occasional,elite,200,3.65
+LA,St Rose,power,elite,40,4.0
+PA,Chester Springs,power,elite,1970,4.0863
+FL,St. Pete Beach,regular,elite,8000,3.8913
+FL,Tierra Verde,regular,elite,880,4.1591
+PA,Quakertown,regular,elite,230,4.3043
+NJ,Mt. Ephraim,occasional,non_elite,380,2.3421
+PA,Telford,power,elite,810,4.2346
+TN,Whites Creek,regular,elite,130,3.7692
+PA,Rockledge,power,elite,890,4.1685
+IN,Wanamaker,occasional,non_elite,110,3.9091
+IL,Columbia,regular,elite,70,3.7143
+NJ,Shamong,power,non_elite,1140,3.886
+IN,Mooresville,occasional,elite,180,3.4444
+FL,Elfers,occasional,non_elite,40,2.0
+PA,Glenoldan,regular,non_elite,170,4.7059
+FL,Petersburg,power,non_elite,120,3.25
+NJ,Jobstown,regular,elite,20,5.0
+FL,Dunnellon,power,non_elite,10,5.0
+PA,Zieglerville,regular,non_elite,170,2.5882
+IN,Zionsville In,power,elite,30,2.3333
+FL,Hernando Bch,regular,non_elite,40,4.75
+PA,Lima,occasional,non_elite,490,2.9184
+PA,Concord Township,power,elite,130,3.3846
+FL,Lakeland,occasional,elite,10,5.0
+FL,South Tampa,regular,non_elite,1140,4.0965
+FL,N Redington Bch,regular,elite,10,3.0
+PA,Philadelphia PA,occasional,elite,10,5.0
+MO,Bel Ridge,occasional,non_elite,30,4.6667

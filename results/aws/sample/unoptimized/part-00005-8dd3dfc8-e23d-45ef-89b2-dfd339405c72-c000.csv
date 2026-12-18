@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Cherry Hill,regular,non_elite,72,3.3056
+PA,Radnor,occasional,non_elite,7,3.7143
+NJ,Ewing Township,power,elite,1,1.0
+PA,Crum Lynne,occasional,non_elite,2,3.0
+NJ,Pitman,regular,non_elite,5,3.8
+FL,San Antonio,occasional,non_elite,1,5.0
+CA,Real Goleta,occasional,non_elite,1,2.0
+NJ,Bridgeton,occasional,non_elite,1,5.0
+IN,Whitestown,regular,elite,1,3.0
+PA,Wyncote,regular,non_elite,1,3.0

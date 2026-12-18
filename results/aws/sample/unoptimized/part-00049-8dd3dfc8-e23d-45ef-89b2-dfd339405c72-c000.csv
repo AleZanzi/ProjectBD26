@@ -1,0 +1,10 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Clayton,occasional,elite,4,4.25
+NJ,Cinnaminson,power,non_elite,5,3.8
+IL,Edwardsville,power,non_elite,5,4.0
+PA,Narberth,power,elite,14,3.3571
+MO,Fenton,power,elite,7,4.2857
+NJ,Lindenwold,occasional,non_elite,2,1.0
+NJ,West Deptford,occasional,non_elite,5,3.0
+LA,Elmwood,occasional,non_elite,1,2.0
+PA,Plymouth Meeting,regular,elite,1,3.0

@@ -1,0 +1,39 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Saint Louis,occasional,non_elite,881380,3.6522
+PA,Malvern,power,elite,14690,3.9523
+MO,Florissant,regular,non_elite,18170,3.6263
+NJ,Moorestown,regular,non_elite,20190,3.7023
+PA,Morton,occasional,non_elite,3500,3.1429
+MO,Bridgeton,regular,elite,940,3.3404
+MO,Manchester,power,non_elite,4080,3.3701
+PA,Flourtown,occasional,non_elite,6980,2.851
+TN,Ashland City,power,non_elite,810,3.6296
+PA,Essington,power,elite,2500,3.82
+IN,Mccordsville,occasional,non_elite,350,3.4
+PA,Folcroft,power,elite,1160,4.1034
+MO,St.Louis,power,non_elite,370,3.1081
+PA,Bethel,power,non_elite,20,4.5
+CA,Ventura,occasional,non_elite,50,1.8
+NJ,Jobstown,occasional,elite,30,4.6667
+FL,Trinity,occasional,elite,180,4.2222
+PA,Line Lexington,power,non_elite,430,3.1163
+FL,Balm,occasional,non_elite,360,4.3056
+PA,Saint Peters,occasional,elite,10,4.0
+IL,East Alton,power,non_elite,220,3.6364
+LA,New Orlaens,occasional,non_elite,50,5.0
+ID,BOISE,occasional,non_elite,10,5.0
+AZ,TUCSON AP,power,non_elite,20,2.0
+PA,Pine Forge,power,elite,10,4.0
+PA,Andalusia,regular,elite,10,5.0
+FL,TRINITY,regular,non_elite,130,1.8462
+FL,Mango,regular,non_elite,140,2.8571
+PA,Chestnut Hill,occasional,elite,10,5.0
+AZ,Oro valley,power,non_elite,10,1.0
+FL,St Pete,regular,non_elite,840,3.6667
+PA,North Coventry Township,occasional,non_elite,20,5.0
+PA,Oreland,regular,elite,20,4.5
+NJ,Richwood,power,non_elite,10,5.0
+NJ,maple shade nj,regular,non_elite,10,1.0
+FL,Bradenton Beach,regular,non_elite,10,2.0
+NJ,Washington Twp,occasional,non_elite,60,3.1667
+TN,"Old Hickory, TN",regular,non_elite,30,3.6667

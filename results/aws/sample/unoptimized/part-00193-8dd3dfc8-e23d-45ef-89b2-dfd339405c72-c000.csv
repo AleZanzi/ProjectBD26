@@ -1,0 +1,4 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Riverview,power,elite,20,4.1
+LA,Harvey,regular,non_elite,14,4.5
+NJ,Bordentown,regular,non_elite,6,3.1667

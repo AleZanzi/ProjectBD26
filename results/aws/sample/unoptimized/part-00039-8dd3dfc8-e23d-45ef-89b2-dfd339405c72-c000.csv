@@ -1,0 +1,10 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,St. Pete Beach,regular,non_elite,22,4.3636
+PA,Media,regular,non_elite,35,3.5143
+FL,St. Petersburg,power,elite,88,4.0795
+NJ,Pine HIll,power,non_elite,1,4.0
+NV,Spanish Springs,occasional,non_elite,2,3.0
+MO,ST LOUIS,regular,non_elite,1,3.0
+FL,South Pasadena,occasional,non_elite,4,2.5
+MO,St Charles,regular,elite,2,4.5
+MO,Winchester,occasional,non_elite,1,1.0

@@ -1,0 +1,46 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AB,Edmonton,occasional,non_elite,295390,3.2231
+IN,Greenwood,power,elite,45710,3.9562
+MO,St. Louis,regular,non_elite,139530,3.8236
+FL,Zephyrhills,power,elite,3930,3.9288
+PA,Hatboro,regular,non_elite,11550,3.8208
+NJ,Collingswood,power,non_elite,19740,3.9438
+AZ,Corona de Tucson,regular,non_elite,150,4.5333
+LA,Chalmette,regular,non_elite,6110,3.7578
+PA,Gilbertsville,regular,non_elite,2380,3.2269
+PA,Wynnewood,regular,elite,540,4.2222
+NJ,Hamilton Township,regular,non_elite,1360,4.0221
+NJ,West Deptford,power,elite,1450,3.7241
+PA,Marcus Hook,power,non_elite,800,4.0
+MO,Town & Country,regular,non_elite,350,4.2
+NJ,Grenloch,power,non_elite,10,5.0
+AB,Beaumont,occasional,elite,10,5.0
+IL,Sauget,occasional,elite,50,3.0
+PA,Folsom,regular,elite,320,3.9688
+MO,Imperial,regular,elite,70,4.4286
+PA,Caln,power,non_elite,50,3.8
+NJ,Shamong,regular,elite,210,4.1905
+PA,Glenmoore,power,elite,130,3.8462
+MO,Crestwood,regular,elite,40,4.0
+MO,SAINT LOUIS,occasional,non_elite,220,2.3182
+NJ,Clarksboro,regular,elite,60,4.0
+PA,Mendenhall,power,elite,120,2.5
+IN,Hancock,power,elite,30,3.0
+FL,Tampa Palms,power,elite,580,4.0
+IN,Whitestown,occasional,elite,150,3.8667
+PA,Fairview Village,occasional,non_elite,440,3.75
+IL,Washington Park,occasional,non_elite,480,3.6667
+PA,Eddington,regular,non_elite,10,5.0
+NJ,Mt Holly,occasional,non_elite,600,2.9333
+PA,LOWER MERION,regular,elite,10,5.0
+PA,LANGHORNE,occasional,elite,10,4.0
+TN,Arrington,occasional,non_elite,110,3.5455
+FL,N Redngtn Bch,power,non_elite,20,2.0
+IN,INpolis,power,non_elite,20,4.0
+ID,meridian,regular,elite,20,5.0
+FL,Twn N Cntry,regular,non_elite,40,4.0
+CO,Vail,power,elite,20,3.5
+PA,Plymouth Township,occasional,non_elite,130,2.7692
+MO,St.Ann,power,elite,80,4.375
+VI,Tortola,occasional,non_elite,70,1.7143
+VI,Tortola,power,elite,20,5.0

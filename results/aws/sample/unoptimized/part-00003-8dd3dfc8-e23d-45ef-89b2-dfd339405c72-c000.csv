@@ -1,0 +1,13 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Greenwood,occasional,non_elite,42,3.0476
+PA,Conshohocken,power,non_elite,17,3.3529
+AZ,Oro Valley,power,non_elite,38,3.5263
+PA,Springfield,occasional,non_elite,35,3.1714
+PA,Springfield,power,elite,11,4.0
+PA,Audubon,occasional,non_elite,7,2.8571
+NJ,Deptford Township,occasional,non_elite,4,2.0
+IN,Avon,regular,elite,5,3.0
+CA,Goleta,occasional,elite,9,2.8889
+NJ,Williamstown,regular,non_elite,4,1.25
+PA,Media,occasional,elite,1,5.0
+PA,Frazer,occasional,non_elite,4,2.25

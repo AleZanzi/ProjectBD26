@@ -1,0 +1,43 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Malvern,occasional,non_elite,45040,3.6028
+FL,Clearwater Beach,power,elite,22760,3.9411
+PA,Holland,power,elite,780,3.4103
+TN,Hermitage,regular,non_elite,23000,3.4926
+PA,Yardley,regular,non_elite,17990,3.826
+PA,Warrington,power,elite,8800,3.6852
+PA,Havertown,power,non_elite,17360,3.6624
+MO,Affton,occasional,non_elite,3240,3.7068
+PA,Upper Darby,regular,non_elite,14710,3.6261
+MO,Valley Park,occasional,non_elite,12890,3.82
+FL,TAMPA,occasional,non_elite,2590,2.4865
+PA,Sellersville,occasional,non_elite,3950,3.4835
+MO,Bellefontaine Neighbors,occasional,non_elite,20,2.0
+PA,Quakertown,occasional,elite,80,4.5
+PA,Sharon Hill,power,elite,260,3.8462
+TN,White House,occasional,elite,730,3.8904
+IL,Cahokia,occasional,non_elite,1120,3.1786
+FL,Hernando Beach,occasional,non_elite,5350,4.0393
+PA,Lester,occasional,non_elite,1550,2.9032
+IN,Greenfield,power,non_elite,280,2.9286
+FL,SEMINOLE,power,elite,20,5.0
+NJ,Sewell,occasional,elite,180,4.0
+IL,Smithton,regular,elite,20,3.5
+MT,Kalispell,occasional,elite,20,5.0
+PA,Danboro,regular,non_elite,40,2.5
+ID,Horseshoe Bend,occasional,non_elite,30,4.6667
+PA,Thorndale,occasional,elite,20,2.0
+FL,TRINITY,power,non_elite,130,2.5385
+PA,Philly,occasional,non_elite,10,2.0
+PA,DOWNINGTOWN,regular,non_elite,20,5.0
+NV,Reno City,power,non_elite,30,2.3333
+AZ,Summerhaven,power,elite,20,3.0
+PA,Delaware County,power,elite,10,5.0
+NJ,Florence Township,power,non_elite,50,4.0
+MO,ST LOUIS,occasional,non_elite,690,3.5362
+FL,Riverview Fl,power,elite,70,4.5714
+NV,Spark,regular,non_elite,10,5.0
+FL,HUdson,occasional,non_elite,110,3.4545
+MO,Maryland Height,regular,non_elite,20,3.5
+FL,Clearwater/ Countryside,regular,non_elite,1310,4.1985
+PA,East Falls,power,elite,460,4.5217
+NJ,South Cinnaminson,regular,non_elite,100,3.3

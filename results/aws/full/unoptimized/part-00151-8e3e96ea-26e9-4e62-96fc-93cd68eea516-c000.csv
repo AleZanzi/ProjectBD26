@@ -1,0 +1,35 @@
+state,city,band,elite_status,num_reviews,avg_stars
+CA,Santa Barbara,power,non_elite,209190,3.9193
+PA,Hatboro,power,elite,4370,3.8902
+PA,Drexel Hill,occasional,elite,120,3.5833
+PA,Warrington,regular,non_elite,18210,3.3366
+LA,Jefferson,occasional,non_elite,8950,3.438
+NJ,Haddon Heights,occasional,elite,40,4.5
+NJ,Berlin,power,non_elite,3810,3.8556
+PA,Chadds Ford,power,non_elite,6930,3.7027
+PA,Prospect Park,occasional,elite,50,2.6
+NJ,Hamilton Township,regular,elite,240,3.8333
+TN,Whites Creek,power,non_elite,390,4.0256
+LA,Metarie,power,elite,410,3.2683
+IL,E Saint Louis,regular,non_elite,10,1.0
+PA,Bryn Athyn,occasional,non_elite,250,3.52
+MO,Hampton,power,non_elite,110,2.1818
+PA,Avondale,regular,elite,50,4.0
+PA,Swarthmore,occasional,elite,80,3.75
+FL,Redington Beach,occasional,non_elite,30,3.6667
+IN,Bargersville,occasional,non_elite,470,4.0851
+FL,Wesley Chapel  FL,regular,non_elite,50,4.2
+TN,NASHVILLE,regular,elite,110,4.4545
+FL,Citrus Park,regular,elite,60,3.8333
+FL,ClearWater,occasional,non_elite,250,4.64
+NJ,Elmer,occasional,elite,10,5.0
+FL,Hillsborough County,power,elite,230,4.1739
+FL,Palm harbor,regular,elite,40,4.75
+PA,Bristol Twp,power,non_elite,60,3.6667
+IN,Zionsville In,regular,non_elite,10,5.0
+IL,Cottage Hills,regular,non_elite,60,3.0
+FL,New Orleans,regular,non_elite,30,1.6667
+MO,Creve Couer,power,elite,60,4.6667
+FL,"Tampa,",power,non_elite,10,5.0
+ID,"Eagle,",occasional,elite,10,5.0
+NJ,South Cinnaminson,power,elite,90,3.5556

@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+TN,Smyrna,occasional,non_elite,45,3.0444
+FL,Gulfport,regular,non_elite,13,3.9231
+MO,Webster Groves,occasional,non_elite,13,3.2308
+PA,Wyndmoor,occasional,non_elite,4,5.0
+MO,Overland,occasional,non_elite,2,2.0
+NJ,Evesham Township,occasional,non_elite,4,4.0
+PA,Ambler,power,non_elite,8,4.125
+PA,Brookhaven,power,elite,1,5.0
+IN,Pleasant Township,power,elite,1,5.0
+PA,King of Prussia,occasional,elite,1,5.0

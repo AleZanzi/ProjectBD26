@@ -1,0 +1,32 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,North Wales,regular,non_elite,29810,3.5287
+FL,Tarpon Springs,regular,elite,3970,4.2469
+NJ,Wenonah,occasional,elite,20,5.0
+PA,Frazer,regular,non_elite,3240,3.4722
+NJ,Edgewater Park,regular,non_elite,870,3.2069
+NJ,Williamstown,power,elite,2460,3.8455
+IL,Edwardsville,regular,non_elite,22380,3.7811
+IL,Granite City,power,non_elite,790,3.8987
+NJ,Pitman,power,non_elite,3480,3.6782
+IL,Wood River,regular,non_elite,1570,3.4968
+NJ,Mansfield,power,non_elite,180,4.0
+NJ,Penns Grove,regular,elite,180,3.3333
+IN,Fortville,occasional,non_elite,150,3.9333
+NJ,Shamong,regular,non_elite,1890,4.2434
+CA,Santa Clara,regular,elite,50,2.2
+NJ,Mount Laurel Township,power,non_elite,490,3.7347
+FL,Bradenton,regular,elite,20,5.0
+PA,Saint Davids,occasional,non_elite,640,2.7656
+PA,Warwick,power,elite,60,5.0
+PA,LANSDALE,power,non_elite,80,3.125
+MO,St Louis County,power,non_elite,350,3.7714
+IL,Wood River,occasional,elite,30,4.3333
+PA,Buckingham,occasional,elite,40,4.25
+LA,Bywater,power,non_elite,110,4.3636
+PA,Meadowbrook,power,non_elite,100,3.0
+NJ,Mt Laurel Township,power,non_elite,190,2.8947
+PA,Gulph Mills,power,elite,330,3.6061
+TN,DONELSON,regular,non_elite,60,1.5
+NJ,W Cherry Hill,regular,non_elite,240,2.9583
+LA,Mandeville,occasional,non_elite,30,2.0
+NJ,North Maple Shade,power,elite,40,3.75

@@ -1,0 +1,42 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Lansdowne,power,non_elite,5010,3.6148
+FL,Gibsonton,power,non_elite,2000,3.755
+ID,Nampa,occasional,non_elite,220,3.1364
+AB,St. Albert,regular,non_elite,2340,3.7179
+NJ,Haddonfield,occasional,non_elite,21870,3.8468
+NJ,Audubon,power,elite,2680,3.8694
+NJ,Collingswood,regular,elite,990,4.1313
+CA,Summerland,regular,non_elite,3660,3.9617
+PA,Kng Of Prusia,power,elite,30,1.0
+PA,Glenmoore,occasional,non_elite,1290,3.6047
+MO,Hazelwood,power,elite,3870,3.4935
+FL,Dover,occasional,elite,50,4.2
+PA,philadelphia,power,elite,320,3.6875
+PA,Dresher,occasional,non_elite,4760,3.3929
+FL,Dade City,power,elite,910,4.4615
+MO,Chesterfield,occasional,elite,360,3.6944
+IL,O' Fallon,occasional,non_elite,260,2.0385
+IN,Wanamaker,power,non_elite,90,3.7778
+NJ,Mt. Holly,power,non_elite,50,2.4
+PA,Penllyn,occasional,non_elite,50,1.0
+FL,St.Petersburg,power,non_elite,440,2.7955
+FL,Town N Country,regular,elite,50,5.0
+FL,Redingtn Shor,occasional,non_elite,1970,3.9086
+PA,Croydon,occasional,elite,30,5.0
+PA,PHILA,power,elite,190,3.7895
+AZ,Los Ranchitos,power,non_elite,10,1.0
+NJ,Freehold,occasional,non_elite,10,5.0
+NJ,Thorofare,occasional,elite,10,5.0
+PA,Feasterville-trevose,power,elite,80,3.375
+FL,ST. PETE BEACH,power,non_elite,50,2.6
+IN,Boone,regular,non_elite,10,5.0
+PA,Frederick,power,non_elite,10,5.0
+MO,Blvd,power,elite,150,4.4667
+CA,Real Goleta,occasional,elite,10,3.0
+PA,Elverson,power,elite,180,3.5
+CA,Real Goleta,regular,elite,10,2.0
+NJ,Hadden,power,non_elite,10,5.0
+PA,MEDIA,regular,elite,20,2.5
+FL,St. Petersberg,occasional,non_elite,170,2.4706
+IL,Foster Pond,regular,non_elite,220,3.3182
+IL,Madison,regular,elite,10,5.0

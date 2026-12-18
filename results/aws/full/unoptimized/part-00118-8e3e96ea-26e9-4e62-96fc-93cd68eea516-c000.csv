@@ -1,0 +1,35 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AZ,Tucson,power,non_elite,493270,3.5483
+FL,Palm Harbor,power,elite,38860,3.9892
+NJ,Haddon Township,power,elite,6550,3.9634
+TN,Goodlettsville,regular,elite,1120,3.8839
+TN,Smyrna,regular,elite,2780,3.7194
+FL,Odessa,regular,non_elite,7450,3.7651
+LA,Jefferson,regular,non_elite,5770,3.6378
+LA,Gretna,occasional,elite,850,4.0353
+FL,Safety Harbor,power,elite,15130,4.1659
+PA,Glenolden,regular,non_elite,2960,3.3209
+MO,University City,power,elite,15720,3.9981
+IN,New Palestine,regular,elite,100,4.4
+NJ,Hamilton,regular,elite,1440,4.2708
+FL,Westchase,occasional,non_elite,1360,3.5735
+NJ,Southampton Township,occasional,non_elite,300,3.3
+MO,Town & Country,occasional,non_elite,560,3.8214
+DE,Christiana,regular,non_elite,1070,3.0374
+IN,Beech Grove,regular,non_elite,1360,3.9191
+PA,Newportville,regular,elite,20,3.0
+FL,LARGO,regular,elite,10,4.0
+MO,Shrewsbury,power,elite,820,3.878
+PA,Gwynedd Valley,regular,non_elite,360,4.5556
+NJ,Mt.Laurel,power,elite,60,3.1667
+FL,Kenneth,power,elite,30,3.6667
+CA,Sparks,occasional,non_elite,140,4.9286
+FL,Redingtn Shor,regular,elite,50,4.6
+IN,Johnson,regular,non_elite,60,4.5
+NJ,Edgewater Park,regular,elite,40,4.25
+IL,Fairview Hts,occasional,non_elite,660,2.1515
+NJ,Almonesson,power,elite,10,5.0
+PA,frazer,power,elite,50,2.4
+AB,Old Strathcona,occasional,non_elite,20,1.0
+DE,Yorklyn,occasional,elite,10,5.0
+IL,Foster Pond,power,non_elite,130,4.0

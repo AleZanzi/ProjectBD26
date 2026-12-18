@@ -1,0 +1,15 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Evesham Township,power,non_elite,2,5.0
+PA,Coatesville,regular,non_elite,7,3.8571
+NJ,Clementon,regular,non_elite,4,2.0
+PA,Exton,regular,elite,1,5.0
+IL,Columbia,regular,non_elite,5,3.2
+AB,Edmonton,regular,elite,8,3.75
+NJ,Pennsauken Township,regular,elite,1,3.0
+IL,Shiloh,power,elite,3,3.6667
+LA,Arabi,regular,non_elite,2,5.0
+PA,Folcroft,power,non_elite,1,5.0
+PA,philadelphia,occasional,non_elite,1,5.0
+PA,Eddystone,occasional,non_elite,1,5.0
+FL,St Pete,occasional,non_elite,1,1.0
+FL,TAMPA,power,elite,2,3.5

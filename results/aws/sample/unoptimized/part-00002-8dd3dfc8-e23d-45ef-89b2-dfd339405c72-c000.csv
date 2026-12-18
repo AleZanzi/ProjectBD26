@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Ferguson,power,non_elite,4,4.0
+LA,New Orleans,regular,non_elite,821,3.8819
+LA,New Orleans,power,non_elite,468,3.9701
+LA,River Ridge,power,elite,4,4.25
+CA,Santa Clara,occasional,elite,1,2.0
+DE,Newark,occasional,non_elite,44,2.7273
+MO,Kirkwood,regular,non_elite,22,4.1818
+PA,Ridley Park,occasional,non_elite,2,3.0
+FL,Madeira Beach,occasional,elite,1,3.0
+FL,Valrico,occasional,elite,1,5.0

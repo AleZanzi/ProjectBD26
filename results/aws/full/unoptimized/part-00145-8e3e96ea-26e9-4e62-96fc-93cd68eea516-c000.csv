@@ -1,0 +1,43 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IL,Shiloh,power,non_elite,2160,3.3935
+FL,Tampa,regular,non_elite,1012530,3.7801
+PA,Holland,occasional,non_elite,3160,3.3924
+PA,Bryn Mawr,regular,non_elite,26240,3.7424
+NJ,Trenton,regular,non_elite,12810,3.797
+TN,Goodlettsville,power,elite,5220,3.9023
+PA,Newtown,regular,non_elite,31870,3.7236
+MO,Bridgeton,power,non_elite,4760,3.1996
+PA,Doylestown,regular,elite,1670,4.0539
+PA,Holmes,occasional,non_elite,3390,2.8555
+NJ,TRENTON,power,non_elite,10,4.0
+FL,Kenneth City,power,non_elite,1780,3.7865
+LA,Avondale,regular,non_elite,370,3.1892
+PA,Boothwyn,power,elite,1360,4.0221
+NJ,Delanco,occasional,elite,10,3.0
+LA,Meraux,occasional,non_elite,540,3.8704
+LA,Meraux,power,non_elite,90,3.6667
+CA,Truckee,occasional,elite,90,4.5556
+PA,Overbrook,power,non_elite,10,5.0
+PA,Oakford,regular,non_elite,40,3.75
+PA,Abington Township,power,elite,430,4.2093
+AB,West Edmonton,power,elite,130,3.3077
+PA,Philadelphia PA,occasional,non_elite,80,4.875
+AZ,TUCSON AP,occasional,non_elite,300,1.4667
+AZ,TUCSON AP,regular,non_elite,80,2.25
+PA,Conshohoeken,regular,non_elite,290,3.7931
+CA,"Santa Barbara,",occasional,elite,10,5.0
+PA,Frederick,occasional,non_elite,30,2.3333
+TN,nashville,power,elite,20,3.5
+NJ,Newfield,power,elite,340,3.8529
+PA,Upper Pottsgrove,occasional,non_elite,200,2.65
+PA,Carversville,regular,non_elite,390,3.9487
+FL,Riverview Fl,regular,non_elite,10,2.0
+PA,Morton,occasional,elite,30,4.0
+NV,Fernley,regular,non_elite,20,5.0
+NV,RENO,regular,non_elite,110,2.3636
+FL,Tampla,power,elite,100,3.5
+PA,MEDIA,regular,non_elite,350,3.8
+ID,East Boise,power,non_elite,10,1.0
+FL,Springhill,occasional,non_elite,110,4.0
+NJ,Washington,occasional,non_elite,70,2.5714
+PA,CHESTER HEIGHTS,regular,non_elite,40,1.0

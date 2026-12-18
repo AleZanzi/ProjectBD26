@@ -1,0 +1,25 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Philadelphia,regular,non_elite,2162000,3.8238
+LA,Marrero,regular,non_elite,8470,3.6623
+NJ,Berlin,occasional,non_elite,9570,3.4869
+FL,Land O Lakes,occasional,elite,100,4.1
+FL,Zephyrhills,occasional,elite,300,4.4
+NJ,Delanco,power,non_elite,70,3.7143
+NJ,Waterford Works,occasional,non_elite,450,4.3556
+IL,South Roxana,power,non_elite,40,5.0
+MO,Twin Oaks,power,non_elite,90,3.2222
+FL,Claerwater,regular,elite,10,3.0
+NV,Virginia City,occasional,elite,600,4.4
+PA,Pineville,power,non_elite,710,3.0141
+ID,Kuna,regular,non_elite,260,3.5385
+NJ,Mantua Township,power,elite,140,4.2143
+MO,Ellisville,regular,elite,10,5.0
+DE,Montchanin,occasional,non_elite,690,3.5362
+IN,Whiteland,regular,elite,40,2.25
+FL,Safety Hatbor,regular,non_elite,50,2.8
+MO,Kimmiswick,power,elite,30,2.3333
+FL,Zephryhills,occasional,non_elite,30,3.3333
+PA,Mont Clare,power,elite,150,4.1333
+PA,Concord Township,power,non_elite,140,3.0714
+PA,Upper Pottsgrove,occasional,elite,10,4.0
+FL,St. Petersberg,regular,non_elite,10,4.0

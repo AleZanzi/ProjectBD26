@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+TN,Nashville,occasional,elite,119,4.1513
+IL,Belleville,occasional,non_elite,22,2.6818
+FL,Lutz,regular,non_elite,50,3.36
+IN,Fishers,occasional,non_elite,68,3.7353
+IL,Granite City,occasional,non_elite,3,2.3333
+IN,Noblesville,power,non_elite,5,3.6
+PA,Swarthmore,occasional,non_elite,2,5.0
+TN,East Nashville,power,elite,2,3.0
+MO,Saint Ann,occasional,non_elite,6,1.8333
+PA,Churchville,power,non_elite,2,3.5

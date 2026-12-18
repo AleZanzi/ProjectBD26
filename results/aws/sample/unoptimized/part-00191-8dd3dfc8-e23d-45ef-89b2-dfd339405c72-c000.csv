@@ -1,0 +1,6 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Folcroft,occasional,non_elite,8,3.375
+NJ,Moorestown,power,non_elite,29,3.1724
+PA,Clifton Heights,power,non_elite,2,4.0
+PA,Devon,regular,non_elite,2,3.0
+PA,Richboro,power,elite,2,3.5

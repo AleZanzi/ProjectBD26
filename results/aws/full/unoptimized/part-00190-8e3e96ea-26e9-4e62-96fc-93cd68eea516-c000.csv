@@ -1,0 +1,26 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,North Wales,occasional,non_elite,37450,3.2336
+IL,O'Fallon,regular,non_elite,14050,3.5466
+PA,Havertown,regular,non_elite,25100,3.7873
+PA,Morton,power,non_elite,1670,3.3114
+PA,Quakertown,power,elite,1320,4.0909
+CA,Summerland,regular,elite,1240,4.2339
+NJ,Delran,regular,elite,190,3.2105
+AZ,Vail,power,elite,2370,3.9198
+PA,Essington,regular,elite,770,3.2727
+PA,Plumsteadville,power,non_elite,680,4.0147
+FL,Treasure Is,regular,elite,80,3.5
+PA,FOLSOM,occasional,non_elite,30,2.3333
+TN,HENDERSONVILLE,occasional,non_elite,50,5.0
+FL,St. Leo,power,elite,180,3.9444
+MO,saint ann,power,elite,10,5.0
+PA,Chichester,regular,non_elite,100,3.9
+FL,LITHIA,occasional,non_elite,110,1.3636
+PA,Lima,regular,non_elite,140,2.5
+PA,Elverson,occasional,non_elite,240,2.1667
+FL,St Pete,power,elite,460,3.8261
+TN,Lavergne,power,elite,20,3.0
+NV,RENO,power,non_elite,60,3.0
+IN,Indiana,power,non_elite,50,2.4
+PA,N.Wales,power,elite,60,1.6667
+CA,Santa Barbara & Ventura Counties,occasional,elite,10,5.0

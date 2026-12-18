@@ -1,0 +1,40 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,West Berlin,power,non_elite,3000,3.1533
+NJ,Haddon Heights,power,elite,2230,4.0269
+IL,Maryville,power,elite,1400,4.0429
+DE,Claymont,regular,non_elite,3010,3.2093
+FL,Treasure Island,regular,elite,3540,3.9746
+IN,New Whiteland,occasional,non_elite,210,2.4762
+NJ,Salem,regular,non_elite,550,4.1455
+AZ,Vail,regular,non_elite,4190,3.463
+FL,TAMPA,regular,non_elite,1160,2.7931
+FL,Lutz,occasional,elite,810,3.9136
+DE,Arden,regular,non_elite,40,4.75
+PA,philadelphia,regular,elite,160,3.75
+MO,Jennings,power,elite,50,3.4
+MO,Normandy,occasional,non_elite,320,1.8125
+NJ,Springfield,power,elite,30,4.0
+MO,Berkeley,regular,non_elite,340,2.9118
+LA,Luling,power,elite,310,3.7742
+LA,Waggaman,occasional,non_elite,50,4.2
+LA,Violet,power,non_elite,100,4.8
+CA,Sparks,power,elite,20,5.0
+PA,Pine Forge,regular,non_elite,170,3.1176
+IL,Pontoon Beach,power,non_elite,150,3.8
+PA,Telford,regular,elite,70,4.8571
+CA,Reno,regular,non_elite,40,5.0
+PA,Mechanicsville,occasional,elite,20,4.5
+FL,Spring HIll,occasional,non_elite,60,5.0
+MO,Town And Country,occasional,elite,20,5.0
+FL,Tampa - South,regular,non_elite,60,4.5
+NJ,Pennsville Township,power,elite,100,4.5
+MO,Webster Grvs,power,elite,10,5.0
+FL,San Antonio,regular,elite,150,4.2
+IN,Monrovia,occasional,non_elite,60,5.0
+NJ,Almonesson,occasional,non_elite,70,3.8571
+NJ,Oldmans,power,elite,160,2.875
+PA,MEDIA,occasional,elite,20,5.0
+PA,Sanatoga,power,non_elite,190,2.7895
+PA,Norriton,power,elite,10,4.0
+FL,"Tampa,",power,elite,30,4.0
+PA,Norritown,regular,non_elite,60,3.5

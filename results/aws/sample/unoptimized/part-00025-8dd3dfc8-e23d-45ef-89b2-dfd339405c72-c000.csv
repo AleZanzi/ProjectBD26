@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IL,Edwardsville,regular,non_elite,21,3.8571
+IL,Wood River,regular,non_elite,3,4.3333
+PA,North Wales,regular,non_elite,14,3.9286
+PA,Saint Davids,occasional,non_elite,2,2.0
+FL,Tarpon Springs,regular,elite,4,3.75
+NJ,Pitman,power,non_elite,5,4.2
+NJ,Williamstown,power,elite,1,4.0
+NJ,Mansfield,power,non_elite,1,1.0
+PA,Frazer,regular,non_elite,3,4.0
+NJ,Shamong,regular,non_elite,1,5.0

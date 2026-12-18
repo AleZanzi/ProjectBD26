@@ -1,0 +1,15 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Brandon,occasional,non_elite,127,3.4567
+CA,Carpinteria,occasional,non_elite,93,3.6237
+PA,Royersford,power,non_elite,6,3.6667
+PA,Phoenixville,regular,non_elite,36,3.6667
+PA,Doylestown,occasional,non_elite,57,3.7544
+NJ,Clementon,occasional,non_elite,8,2.875
+FL,Holiday,power,elite,9,2.5556
+CA,Summerland,occasional,non_elite,13,3.4615
+NJ,Westmont,occasional,non_elite,6,3.1667
+NJ,Mantua,occasional,non_elite,3,2.3333
+IL,Chicago,occasional,non_elite,3,5.0
+NJ,Gloucester Township,power,non_elite,1,4.0
+PA,East Norriton,power,elite,4,4.25
+IN,lawrence,power,elite,1,4.0

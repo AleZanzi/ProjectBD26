@@ -1,0 +1,7 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Largo,power,non_elite,42,4.1667
+NJ,Ewing,regular,non_elite,5,2.8
+IL,Troy,regular,non_elite,3,3.3333
+PA,Paoli,regular,non_elite,5,3.6
+FL,Redington Shores,power,non_elite,7,3.7143
+PA,Broomall,occasional,non_elite,17,3.3529

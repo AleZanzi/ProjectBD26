@@ -1,0 +1,40 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Tampa,occasional,elite,63190,3.9915
+PA,Glenside,power,elite,8690,4.0069
+NJ,Pennsauken,power,elite,5540,3.8213
+IL,Maryville,power,non_elite,880,3.7727
+LA,Gretna,regular,non_elite,21920,3.7705
+PA,Trooper,power,non_elite,720,3.3194
+LA,Saint Rose,power,elite,510,3.8824
+PA,Hatfield,regular,non_elite,6810,3.5374
+LA,Westwego,occasional,elite,400,4.15
+FL,Hudson,regular,elite,740,4.1351
+PA,Newportville,power,elite,260,3.9231
+NJ,Barrington,occasional,non_elite,2600,3.7154
+MO,Imperial,power,non_elite,1200,3.5
+TN,Donelson,power,non_elite,90,3.3333
+PA,Rushland,power,elite,50,4.8
+MO,Berkeley,power,elite,250,3.8
+NJ,Ewing Township,occasional,elite,230,4.1304
+NJ,Atco,power,elite,410,4.0732
+PA,Wyncote,regular,elite,110,4.1818
+FL,SEMINOLE,power,non_elite,20,4.0
+FL,Belleair Blf,regular,non_elite,560,2.75
+NJ,Mount Laurel Township,occasional,non_elite,1570,3.9618
+PA,Radnor Township,regular,non_elite,200,3.65
+PA,East Lansdowne,occasional,non_elite,280,2.9286
+PA,Worcester,occasional,elite,10,2.0
+NJ,Southampton,occasional,elite,80,3.75
+FL,Town 'N' Country,regular,elite,20,4.0
+PA,FOLSOM,power,non_elite,30,3.6667
+PA,telford,occasional,non_elite,70,3.5714
+FL,North Redington Bch,occasional,non_elite,6170,3.9854
+IL,Washington Park,regular,elite,10,2.0
+NJ,South Harrison Township,occasional,non_elite,40,1.25
+TN,Inglewood,power,non_elite,50,1.6
+CA,Meridian,occasional,non_elite,110,5.0
+NJ,Hamiltion,occasional,non_elite,120,3.5833
+PA,CLIFTON HEIGHTS,occasional,non_elite,260,1.5
+PA,clifton heights,regular,non_elite,30,5.0
+FL,St Pete,regular,elite,20,4.5
+NJ,Ewing Twp,power,elite,10,3.0

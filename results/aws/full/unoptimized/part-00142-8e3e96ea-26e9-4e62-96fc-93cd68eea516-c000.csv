@@ -1,0 +1,35 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NV,Reno,power,elite,611410,4.0505
+PA,Bryn Mawr,power,non_elite,18340,3.6074
+PA,Lederach,power,non_elite,310,4.0323
+AB,St. Albert,power,non_elite,820,3.5488
+NJ,Mount Laurel,regular,elite,2690,3.6431
+NJ,Merchantville,regular,non_elite,3880,4.0232
+PA,Chester Springs,regular,non_elite,6730,3.7727
+PA,Maple Glen,occasional,non_elite,3390,3.6667
+MO,Webster Groves,regular,elite,790,4.1392
+PA,Zieglersville,regular,non_elite,70,4.0
+PA,Merion Station,power,non_elite,1670,3.9341
+PA,Skippack,power,non_elite,3350,3.597
+PA,Skippack,power,elite,1600,3.825
+NJ,Gloucester City,regular,non_elite,1560,3.8462
+TN,Lebanon,occasional,elite,60,2.6667
+MO,Peerless Park,power,non_elite,20,1.0
+NJ,W. Berlin,power,elite,80,3.625
+PA,Birchrunville,power,non_elite,320,4.4375
+AB,AB Edmonton,regular,non_elite,10,5.0
+FL,RIVERVIEW,regular,non_elite,100,2.2
+MO,Hampton,regular,non_elite,150,2.2667
+IL,Centreville,regular,non_elite,30,3.0
+AB,Pilot Sound Area West Portion,regular,non_elite,30,1.6667
+FL,"Palm Harbor, FL",regular,non_elite,10,5.0
+NJ,Shade,regular,non_elite,60,5.0
+PA,Wycombe,power,elite,110,3.4545
+ID,boise,power,non_elite,20,4.5
+FL,LITHIA,regular,non_elite,80,2.25
+CA,South Lake Tahoe,power,non_elite,10,5.0
+MO,Black Jack,regular,non_elite,30,2.6667
+TN,Inglewood,regular,non_elite,20,3.0
+PA,Drexel,regular,non_elite,10,1.0
+CO,Vail,regular,elite,30,3.6667
+PA,Fallsington,power,non_elite,20,5.0

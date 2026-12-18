@@ -1,0 +1,10 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,St. Pete Beach,occasional,non_elite,74,3.5676
+FL,Zephyrhills,occasional,non_elite,11,3.8182
+IN,Plainfield,occasional,non_elite,28,3.2857
+PA,Trevose,power,non_elite,3,3.6667
+PA,Blue Bell,power,non_elite,9,3.5556
+MO,Mehlville,power,non_elite,1,5.0
+MO,St. Charles,occasional,elite,1,4.0
+PA,Croydon,occasional,non_elite,1,5.0
+MO,St. Loius,occasional,non_elite,2,5.0

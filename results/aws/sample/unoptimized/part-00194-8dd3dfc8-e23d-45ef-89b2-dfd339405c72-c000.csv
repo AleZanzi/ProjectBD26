@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Malvern,power,elite,10,4.1
+MO,Saint Louis,occasional,non_elite,665,3.6887
+NJ,Moorestown,regular,non_elite,12,4.4167
+MO,Florissant,regular,non_elite,15,3.9333
+PA,Morton,occasional,non_elite,2,5.0
+MO,Manchester,power,non_elite,1,4.0
+PA,Essington,power,elite,3,3.6667
+FL,St Pete,regular,non_elite,2,2.5
+PA,Line Lexington,power,non_elite,1,4.0
+MO,Bridgeton,regular,elite,1,3.0
+PA,Flourtown,occasional,non_elite,1,5.0

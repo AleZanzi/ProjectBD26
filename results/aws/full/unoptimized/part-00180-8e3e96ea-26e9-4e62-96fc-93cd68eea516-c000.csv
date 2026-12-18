@@ -1,0 +1,36 @@
+state,city,band,elite_status,num_reviews,avg_stars
+TN,Nashville,occasional,non_elite,1995420,3.7018
+FL,Clearwater,regular,non_elite,205870,3.7625
+PA,Warminster,regular,non_elite,19490,3.6757
+FL,Indian Rocks Beach,regular,non_elite,25460,4.013
+PA,Collegeville,power,non_elite,17400,3.4724
+ID,Meridian,occasional,elite,2970,4.2525
+PA,Lower Southampton Township,occasional,non_elite,100,3.8
+NJ,Pennsville,regular,non_elite,1750,3.24
+IN,Zionsville,power,elite,24390,4.1706
+PA,Montgomeryville,occasional,elite,170,3.2941
+FL,Apollo Beach,power,non_elite,6290,3.7536
+IL,Maryville,occasional,non_elite,3660,3.459
+PA,Chester,power,non_elite,1830,2.8087
+PA,Phoenixville,regular,elite,1540,4.1104
+NJ,Evesham,power,non_elite,390,3.4359
+LA,Gretna,power,non_elite,12830,3.675
+IN,Mooresville,regular,non_elite,4250,3.8471
+MO,Oakville,power,non_elite,240,3.875
+LA,Chalmette,regular,elite,550,4.2727
+NJ,Gloucester Township,regular,elite,90,4.0
+IL,Lebanon,regular,non_elite,900,3.7778
+DE,Bear,regular,non_elite,120,3.0833
+PA,Gwynedd,regular,elite,30,3.3333
+PA,RADNOR,occasional,non_elite,230,3.9565
+PA,Washington Crossing,regular,elite,180,4.2778
+FL,Saintt Petersburg,occasional,non_elite,30,5.0
+MO,Lemay Ferry,power,elite,40,3.0
+MO,Saint louis,regular,non_elite,10,3.0
+FL,N Redington Bch,power,elite,30,4.3333
+DE,Trolley Square,power,non_elite,50,4.0
+PA,COLMAR,occasional,non_elite,20,5.0
+PA,kop,occasional,non_elite,500,2.04
+PA,Wilmington,regular,non_elite,20,4.0
+FL,Mulberry,power,elite,110,4.0909
+PA,Lower Gwynedd,occasional,elite,10,5.0

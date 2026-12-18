@@ -1,0 +1,13 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Lansdale,regular,non_elite,37,3.8919
+FL,Gulfport,power,non_elite,7,3.4286
+NJ,Penns Grove,power,non_elite,2,3.5
+NJ,Sewell,occasional,non_elite,25,4.0
+TN,Springfield,occasional,non_elite,8,3.375
+NJ,Oaklyn,regular,non_elite,2,5.0
+TN,Hendersonville,power,non_elite,21,4.2381
+IN,Zionsville,regular,non_elite,27,4.037
+PA,Avondale,occasional,non_elite,2,2.5
+MO,St. Charles,regular,elite,2,4.5
+NJ,Malaga,occasional,non_elite,1,3.0
+DE,wilmington,power,elite,1,4.0

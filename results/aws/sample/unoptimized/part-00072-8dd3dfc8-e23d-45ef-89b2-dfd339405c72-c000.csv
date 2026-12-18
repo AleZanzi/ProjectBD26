@@ -1,0 +1,9 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Saint Petersburg,occasional,non_elite,217,3.765
+PA,Phoenixville,occasional,non_elite,24,3.5
+PA,Willow Grove,occasional,elite,1,2.0
+PA,Broomall,power,non_elite,5,2.8
+PA,Kimberton,occasional,non_elite,2,4.0
+TN,Mount Juliet,occasional,elite,1,4.0
+DE,New Castle,occasional,elite,1,5.0
+PA,Oreland,power,non_elite,1,5.0

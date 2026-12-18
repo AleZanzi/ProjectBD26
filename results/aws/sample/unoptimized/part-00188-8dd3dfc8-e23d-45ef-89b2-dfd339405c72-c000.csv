@@ -1,0 +1,14 @@
+state,city,band,elite_status,num_reviews,avg_stars
+ID,Meridian,regular,non_elite,72,4.0139
+FL,Clearwater,power,elite,91,3.7912
+PA,Dublin,occasional,non_elite,2,3.0
+PA,Blue Bell,regular,elite,1,4.0
+FL,Treasure Island,occasional,non_elite,31,3.3548
+PA,Newtown Square,power,non_elite,8,2.75
+IL,Fairview Heights,power,elite,16,3.9375
+NJ,Deptford Township,regular,non_elite,4,4.75
+CA,Carpinteria,power,non_elite,3,5.0
+ID,Garden City,power,non_elite,1,1.0
+FL,Seffner,power,non_elite,6,2.8333
+NJ,Deptford,regular,elite,2,2.5
+NJ,Maple Shade,power,elite,1,5.0

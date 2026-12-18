@@ -1,0 +1,9 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Indianapolis,occasional,elite,34,3.5
+FL,St Petersburg,power,non_elite,55,4.1091
+PA,Trevose,occasional,non_elite,7,2.7143
+NJ,West Collingswood Heights,power,non_elite,2,1.0
+IL,O'Fallon,power,elite,10,4.2
+PA,Plymouth Meeting,power,non_elite,10,3.2
+LA,Bywater,occasional,non_elite,1,4.0
+PA,Croydon,regular,non_elite,2,5.0

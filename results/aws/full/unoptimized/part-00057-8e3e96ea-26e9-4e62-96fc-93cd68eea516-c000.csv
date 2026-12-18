@@ -1,0 +1,39 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Speedway,power,elite,8840,3.9717
+NJ,Wenonah,occasional,non_elite,1570,3.586
+FL,Tampa Bay,occasional,non_elite,12970,3.9275
+PA,Jenkintown,power,non_elite,16070,3.4947
+NJ,Lambertville,power,non_elite,9250,3.9254
+NJ,Somerdale,power,non_elite,2210,3.7059
+FL,Saint Leo,power,non_elite,50,3.6
+IN,Speedway,power,non_elite,2060,3.5194
+FL,Madeira Beach,occasional,non_elite,67440,3.79
+FL,St Pete Beach,power,elite,10250,3.9795
+LA,Avondale,occasional,non_elite,830,2.4578
+NJ,West Berlin,regular,elite,250,3.84
+ID,Boise City,regular,non_elite,1100,3.9545
+LA,NEW ORLEANS AP,power,elite,60,2.1667
+NJ,Gloucester City,occasional,non_elite,2500,3.508
+PA,Eagleville,regular,non_elite,2850,3.9088
+NJ,Riverton,power,non_elite,950,3.6316
+DE,Christiana,occasional,non_elite,2000,2.945
+PA,Gladwyne,power,elite,370,4.2973
+TN,Mt  Juliet,power,non_elite,20,3.0
+NJ,Woodbury,occasional,elite,120,3.0833
+PA,Red Hill,regular,elite,10,3.0
+FL,Bradenton,power,non_elite,10,5.0
+FL,Bradenton,occasional,elite,10,5.0
+PA,Collingdale,occasional,elite,30,4.6667
+IN,Mc Cordsville,power,elite,40,4.0
+PA,Danboro,occasional,non_elite,50,2.6
+NJ,Haddon,power,elite,90,4.8889
+AB,Staint Albert,power,elite,40,3.25
+TN,East Nashville,occasional,non_elite,1650,3.7576
+PA,West Point,regular,elite,30,4.6667
+MO,Black Jack,occasional,non_elite,140,1.7143
+PA,Mont Clare,occasional,non_elite,100,3.5
+IL,Fairview Hts,power,elite,160,3.25
+PA,Swedeland,occasional,non_elite,30,4.3333
+FL,CLEARWATER,occasional,non_elite,210,1.8571
+PA,Skippack Village,regular,elite,10,4.0
+PA,Belmont Hills,regular,non_elite,120,4.3333

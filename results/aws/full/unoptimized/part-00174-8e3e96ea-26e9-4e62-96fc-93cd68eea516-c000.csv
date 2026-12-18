@@ -1,0 +1,28 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Bensalem,power,non_elite,25770,3.3388
+TN,La Vergne,regular,non_elite,3530,3.5382
+PA,Glenside,occasional,elite,180,4.0
+IN,Brownsburg,power,non_elite,6060,3.5017
+PA,Royersford,occasional,non_elite,19810,3.5477
+LA,Harvey,regular,elite,1850,3.7135
+NJ,Mullica Hill,occasional,elite,150,4.8
+FL,Safety Harbor,regular,non_elite,18260,4.0926
+PA,Haverford,power,elite,2150,4.0233
+PA,Churchville,occasional,non_elite,1320,2.553
+IL,O' Fallon,power,non_elite,100,2.2
+PA,Morrisville,occasional,elite,140,4.1429
+NJ,Mt. Holly,occasional,non_elite,120,1.8333
+PA,Thornton,power,non_elite,180,3.3333
+PA,Plumsteadville,regular,non_elite,1410,3.9149
+DE,Greenville,occasional,elite,50,4.4
+CA,Salinas,power,non_elite,10,3.0
+FL,Tampa - North,power,non_elite,40,4.0
+DE,wilmington,power,non_elite,60,3.8333
+FL,NEW PORT RICHEY,power,elite,100,3.1
+NJ,Berlin Township,occasional,non_elite,580,4.2414
+MO,Lemay Ferry,occasional,non_elite,140,1.7857
+PA,Haverton,power,non_elite,60,2.8333
+FL,Hillsborough,occasional,elite,10,5.0
+TN,franklin,regular,non_elite,50,4.2
+PA,Kirklyn,occasional,non_elite,100,3.0
+MO,Woodson Terrace,occasional,non_elite,290,3.8276

@@ -1,0 +1,15 @@
+state,city,band,elite_status,num_reviews,avg_stars
+CA,Goleta,occasional,non_elite,169,3.716
+DE,Wilmington,power,non_elite,33,4.5758
+PA,Buckingham,power,elite,2,4.0
+AZ,Oro Valley,power,elite,7,3.8571
+MO,Valley Park,occasional,elite,4,4.5
+IL,O'fallon,occasional,non_elite,2,3.0
+TN,Joelton,occasional,non_elite,3,3.6667
+PA,Jamison,regular,non_elite,1,5.0
+NJ,Evesham Township,power,elite,1,4.0
+PA,West Conshohocken,regular,non_elite,1,5.0
+NV,Virginia City,power,non_elite,2,4.5
+MO,Sunset Hills,regular,non_elite,1,5.0
+PA,Chestnut Hill,occasional,non_elite,1,1.0
+PA,Secane,occasional,non_elite,1,5.0

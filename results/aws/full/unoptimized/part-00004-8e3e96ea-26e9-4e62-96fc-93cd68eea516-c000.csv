@@ -1,0 +1,40 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Largo,power,non_elite,47810,3.6494
+PA,Broomall,occasional,non_elite,16420,3.2229
+IL,Troy,regular,non_elite,2520,3.5476
+LA,Belle Chase,power,elite,110,3.4545
+NJ,Ewing,regular,non_elite,9020,3.612
+NJ,Moorestown,regular,elite,1050,3.8762
+PA,Paoli,regular,non_elite,11760,3.6003
+FL,Redington Shores,power,non_elite,2900,3.9655
+NJ,Philadelphia,regular,non_elite,30,2.6667
+IL,O Fallon,regular,elite,360,3.7222
+FL,New Prt Rchy,occasional,non_elite,10,5.0
+IN,Indianpolis,regular,non_elite,220,3.2273
+PA,Trevose,occasional,elite,130,3.9231
+PA,Cheltenham,regular,elite,80,4.625
+IL,Bethalto,power,elite,210,3.7619
+PA,Red Hill,power,non_elite,90,3.8889
+CA,Ventura,power,non_elite,10,2.0
+NV,Washoe Valley,power,elite,340,4.5882
+TN,Whites Creek,occasional,elite,60,4.5
+DE,Wilimington,regular,non_elite,200,2.6
+FL,"Land o' Lakes,",power,elite,10,4.0
+PA,Roslyn,power,elite,350,3.4571
+TN,Nolenville,regular,non_elite,50,3.6
+PA,Thorndale,regular,elite,10,4.0
+TN,HENDERSONVILLE,regular,non_elite,50,5.0
+FL,Sarasota,power,elite,10,5.0
+NJ,West Trenton,occasional,elite,20,4.0
+FL,Hillsborough County,regular,elite,30,4.0
+PA,Creamery,power,non_elite,330,4.303
+NJ,Lawrence,occasional,elite,20,5.0
+PA,Glenmore,regular,non_elite,20,4.0
+IL,Scott AFB,regular,elite,20,4.5
+PA,Upper Merion Township,power,non_elite,10,4.0
+PA,Newtown Township,power,non_elite,20,5.0
+NJ,Hatboro,occasional,non_elite,50,5.0
+SD,Tampa,power,elite,10,5.0
+FL,TAMPA AP,power,non_elite,20,3.0
+FL,Pinellas park,power,elite,40,3.75
+FL,wimauma,occasional,non_elite,40,4.25

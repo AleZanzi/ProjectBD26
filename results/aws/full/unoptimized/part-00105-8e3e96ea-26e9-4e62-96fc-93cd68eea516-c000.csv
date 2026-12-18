@@ -1,0 +1,29 @@
+state,city,band,elite_status,num_reviews,avg_stars
+CA,Santa Barbara,power,elite,220430,4.1003
+PA,Collegeville,occasional,non_elite,35300,3.4683
+NJ,Mount Ephraim,power,non_elite,760,3.5526
+NV,Spanish Springs,power,elite,1430,3.8741
+FL,Treasure Island,power,elite,11170,3.9266
+NJ,Maple Shade,regular,elite,560,3.8571
+PA,Gilbertsville,occasional,non_elite,4390,2.7494
+NJ,Woodstown,power,elite,310,3.7419
+FL,Dover,regular,elite,60,3.0
+PA,Yardley,regular,elite,1360,4.0956
+PA,Colmar,power,elite,1390,4.0144
+PA,Perkiomenville,power,elite,110,3.7273
+PA,Rosemont,regular,non_elite,730,3.6027
+NJ,Springfield,regular,elite,10,5.0
+FL,TEMPLE TERR,power,non_elite,10,4.0
+NJ,Pitman,regular,elite,170,4.2941
+PA,Gwynedd,power,elite,730,3.9863
+NJ,Pedricktown,occasional,non_elite,280,4.7857
+NJ,Lawrence Township,power,non_elite,250,3.84
+CA,Mission Canyon,occasional,non_elite,40,4.25
+PA,Saint Davids,power,non_elite,150,2.8
+PA,NORTH WALES,occasional,non_elite,170,3.9412
+NJ,Lawrence,regular,elite,50,3.4
+NV,RENO AP,power,non_elite,10,5.0
+PA,Lionville,power,elite,90,3.6667
+PA,Falls,power,non_elite,20,1.0
+PA,N.Wales,occasional,non_elite,130,1.5385
+TN,Chattanooga,regular,non_elite,20,5.0

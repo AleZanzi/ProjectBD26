@@ -1,0 +1,13 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,King Of Prussia,regular,non_elite,15,3.7333
+NJ,Collingswood,regular,non_elite,21,4.3333
+NJ,Haddonfield,power,elite,3,3.6667
+FL,Clearwater,regular,elite,15,3.5333
+TN,Nolensville,power,elite,5,4.4
+PA,Thorndale,occasional,non_elite,1,5.0
+PA,Elkins Park,power,elite,6,4.1667
+NJ,Cherry Hill,occasional,elite,2,1.5
+NJ,Marlton,regular,elite,4,3.25
+NJ,Atco,occasional,non_elite,1,5.0
+PA,Aldan,occasional,non_elite,1,1.0
+CA,Cerritos,occasional,non_elite,1,1.0

@@ -1,0 +1,13 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Wesley Chapel,occasional,non_elite,65,3.4
+MO,Chesterfield,power,elite,12,3.9167
+FL,Oldsmar,power,elite,25,4.0
+PA,Broomall,regular,non_elite,5,4.4
+NJ,Delran Twp,occasional,elite,1,4.0
+MO,St Louis Downtown,regular,non_elite,1,5.0
+PA,Lafayette Hill,occasional,non_elite,2,1.5
+FL,Wimauma,regular,non_elite,3,4.6667
+PA,Spring City,regular,elite,1,3.0
+FL,Ruskin,power,elite,1,5.0
+FL,"Safety Harbor,",power,non_elite,1,5.0
+FL,Land-O-Lakes,regular,non_elite,1,4.0

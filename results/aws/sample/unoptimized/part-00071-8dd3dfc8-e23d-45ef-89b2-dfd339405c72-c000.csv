@@ -1,0 +1,18 @@
+state,city,band,elite_status,num_reviews,avg_stars
+TN,Nashville,power,elite,794,4.1423
+TN,Antioch,occasional,non_elite,22,3.4545
+CA,Goleta,regular,non_elite,78,3.6667
+ID,Boise,regular,non_elite,129,3.8217
+PA,West Chester,regular,non_elite,43,4.1395
+NJ,Cherry Hill,power,non_elite,67,3.8209
+PA,Wayne,regular,non_elite,21,3.9524
+PA,Plymouth Meeting,regular,non_elite,13,3.1538
+CA,Carpinteria,occasional,elite,2,4.0
+PA,Lahaska,occasional,non_elite,9,3.5556
+FL,Saint Pete Beach,regular,non_elite,6,4.6667
+PA,Berwyn,occasional,non_elite,14,4.0
+PA,King Of Prussia,power,non_elite,12,3.25
+IN,Southport,occasional,non_elite,1,1.0
+TN,Mount Juliet,regular,non_elite,4,5.0
+MO,St. Peters,occasional,non_elite,1,4.0
+PA,Collingdale,power,non_elite,1,5.0

@@ -1,0 +1,9 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Gulfport,occasional,non_elite,24,4.2917
+IL,Fairview Heights,regular,non_elite,9,1.7778
+PA,Audubon,power,elite,4,4.0
+PA,Buckingham,regular,non_elite,1,4.0
+AZ,Corona De Tucson,power,elite,1,5.0
+AZ,Green Valley,regular,elite,1,4.0
+PA,Perkiomenville,occasional,non_elite,1,4.0
+PA,Avondale,power,elite,2,3.5

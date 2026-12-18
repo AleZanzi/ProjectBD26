@@ -1,0 +1,14 @@
+state,city,band,elite_status,num_reviews,avg_stars
+TN,Nashville,occasional,non_elite,1495,3.6602
+FL,Clearwater,regular,non_elite,181,3.5635
+PA,Collegeville,power,non_elite,11,3.7273
+IN,Mooresville,regular,non_elite,2,3.5
+IN,Zionsville,power,elite,60,3.7833
+FL,Indian Rocks Beach,regular,non_elite,25,3.36
+PA,Warminster,regular,non_elite,17,2.5882
+ID,Meridian,occasional,elite,2,3.0
+NJ,Pennsville,regular,non_elite,5,3.2
+FL,Apollo Beach,power,non_elite,2,3.0
+PA,Chester,power,non_elite,2,2.5
+NJ,Gloucester Township,regular,elite,1,4.0
+IL,Maryville,occasional,non_elite,2,3.0

@@ -1,0 +1,39 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,St. Louis,regular,elite,17240,3.993
+IN,Zionsville,occasional,non_elite,26480,3.6288
+PA,Feasterville,power,non_elite,4700,3.4681
+IN,Brownsburg,power,elite,13620,3.9648
+NJ,Cherry Hill,regular,elite,6180,3.9045
+FL,Ruskin,power,non_elite,7030,3.5533
+NJ,Clayton,regular,non_elite,770,3.9221
+FL,Pinellas Park,occasional,elite,1170,4.1368
+PA,Southampton,regular,elite,360,3.9444
+MO,Rock Hill,regular,elite,70,4.4286
+NJ,Westmont,occasional,elite,100,4.3
+MO,Kirkwood,regular,elite,1230,3.935
+TN,Madison,occasional,elite,490,3.8571
+LA,NEW ORLEANS,regular,non_elite,240,3.7917
+MO,Afton,regular,non_elite,110,3.7273
+MO,Jennings,occasional,non_elite,230,2.4783
+PA,Tullytown,power,non_elite,10,5.0
+PA,Essington,occasional,elite,460,3.087
+FL,Forest Hills,regular,non_elite,10,4.0
+PA,Linwood,power,elite,60,4.1667
+NJ,Erial,regular,non_elite,110,4.8182
+FL,Elfers,power,non_elite,20,1.0
+FL,St.Petersburg,regular,elite,30,4.6667
+FL,ST. PETERSBURG,occasional,non_elite,350,1.6571
+IN,Pleasant Township,occasional,non_elite,160,4.125
+NJ,Winslow Township,occasional,non_elite,560,3.5357
+PA,Mechanicsville,regular,elite,20,4.5
+PA,POTTSTOWN,power,non_elite,20,4.5
+IL,Scott AFB,power,non_elite,60,4.0
+MO,Black Jack,power,non_elite,30,2.6667
+PA,W.Chester,occasional,non_elite,10,5.0
+PA,Philadelphila,occasional,non_elite,260,4.8462
+PA,Belmont Hills,power,elite,20,4.0
+AZ,Valencia West,power,elite,10,1.0
+TN,South Madison,occasional,non_elite,10,1.0
+TN,Tennesse,occasional,non_elite,120,3.3333
+MO,Lake Saint Louis,occasional,non_elite,340,1.2941
+PA,clifton heights,power,elite,10,5.0

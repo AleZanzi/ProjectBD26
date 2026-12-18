@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+ID,Meridian,occasional,non_elite,149,3.3826
+FL,Seffner,occasional,non_elite,10,3.0
+NJ,Lambertville,occasional,non_elite,23,3.3478
+PA,Fort Washington,occasional,non_elite,18,3.3889
+TN,Smyrna,power,elite,31,2.6774
+FL,Seffner,regular,elite,1,2.0
+IL,Belleville,regular,non_elite,20,4.1
+FL,Trinity,occasional,non_elite,10,3.8
+PA,Bridgeport,occasional,non_elite,3,3.0
+PA,Feasterville Trevose,power,non_elite,1,3.0
+NJ,Runnemede,regular,non_elite,9,2.4444

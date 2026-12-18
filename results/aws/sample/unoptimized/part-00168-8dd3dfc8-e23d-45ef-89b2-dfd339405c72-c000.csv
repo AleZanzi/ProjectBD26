@@ -1,0 +1,6 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Saint Louis,occasional,elite,41,4.0
+PA,Broomall,power,elite,8,4.0
+MO,Town and Country,occasional,non_elite,8,4.125
+NJ,Stratford,power,non_elite,4,4.75
+FL,Town 'n' Country,occasional,non_elite,2,5.0

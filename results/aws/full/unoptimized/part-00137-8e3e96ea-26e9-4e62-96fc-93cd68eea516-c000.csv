@@ -1,0 +1,34 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Indianapolis,regular,elite,112610,4.0633
+LA,Metairie,occasional,non_elite,248740,3.4689
+TN,Brentwood,power,non_elite,29260,3.5215
+PA,Ardmore,occasional,non_elite,54020,3.5835
+CA,Goleta,power,non_elite,49540,3.6056
+IL,Fairview Heights,occasional,non_elite,27210,3.2029
+PA,Perkasie,power,elite,1410,4.2482
+PA,Bryn Mawr,power,elite,16980,3.861
+FL,Apollo Beach,regular,non_elite,10250,3.8985
+FL,Land O' Lakes,occasional,non_elite,12030,3.7797
+MO,Sunset Hills,power,elite,1640,3.7195
+NJ,Pennsauken Township,power,non_elite,1540,3.6039
+FL,Hernando Beach,regular,non_elite,2280,4.0
+NV,Cold Springs,power,elite,130,3.6154
+PA,East Norriton,occasional,elite,220,3.5909
+LA,Belle Chasse,occasional,elite,190,3.8421
+IL,O'fallon,occasional,elite,40,4.0
+PA,West Conshohocken,power,non_elite,1080,3.4907
+NJ,Vineland,occasional,elite,10,3.0
+PA,Rose Valley,power,non_elite,60,3.1667
+IN,Castleton,occasional,elite,40,2.75
+FL,DUNEDIN,regular,non_elite,20,5.0
+PA,NORTH WALES,regular,elite,10,4.0
+PA,Bristol Twp,regular,non_elite,120,4.0
+NJ,Titusville,power,non_elite,500,3.72
+FL,Hillsborough,power,elite,70,4.1429
+LA,Downtown,power,elite,40,4.75
+NV,Sparks NV,regular,non_elite,390,4.4872
+PA,Gulph Mills,regular,elite,40,3.75
+MO,Town & Country,regular,elite,10,4.0
+PA,St. Davids,regular,elite,50,4.0
+PA,Mt. Airy,power,non_elite,40,4.5
+LA,Bucktown,power,elite,650,4.3846

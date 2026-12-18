@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AZ,Tucson,occasional,non_elite,1124,3.4938
+PA,Sharon Hill,occasional,non_elite,1,5.0
+NJ,Cinnaminson,occasional,non_elite,9,3.8889
+MO,Saint Charles,occasional,non_elite,49,3.551
+MO,Chesterfield,power,non_elite,6,3.3333
+PA,Exton,power,non_elite,14,2.7143
+AZ,Tuscon,power,non_elite,2,5.0
+CA,Goleta,regular,elite,7,4.2857
+PA,Woodlyn,power,elite,3,4.0
+IN,Johnson,occasional,non_elite,1,5.0

@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Ardmore,regular,non_elite,33,3.7576
+MO,Ballwin,power,non_elite,3,3.0
+DE,Wilmington,occasional,elite,7,4.2857
+PA,Aston,power,elite,2,3.5
+NJ,Maple Shade Township,occasional,non_elite,1,1.0
+PA,Conshohocken,regular,elite,2,4.0
+PA,Frazer,power,non_elite,3,4.3333
+NJ,Stratford,regular,non_elite,1,1.0
+IN,Whiteland,occasional,non_elite,2,1.0
+DE,Greenville,regular,non_elite,1,5.0
+FL,Ozona,power,non_elite,1,5.0

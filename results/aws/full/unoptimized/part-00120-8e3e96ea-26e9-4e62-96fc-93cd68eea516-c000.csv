@@ -1,0 +1,34 @@
+state,city,band,elite_status,num_reviews,avg_stars
+DE,Wilmington,regular,non_elite,113260,3.6341
+IN,Indianapolis,power,non_elite,342870,3.7239
+TN,Brentwood,power,elite,40760,3.8342
+PA,Langhorne,occasional,non_elite,48870,3.0133
+PA,Brookhaven,occasional,non_elite,6140,2.9967
+IN,Brownsburg,occasional,elite,240,4.2083
+FL,Spring Hill,power,elite,8150,4.0528
+NJ,Voorhees Township,occasional,non_elite,9640,3.4046
+PA,King Of Prussia,power,elite,17100,3.6158
+NJ,Ewing,regular,elite,1550,3.7806
+PA,Feasterville Trevose,regular,elite,140,3.5714
+NJ,Grenloch,occasional,non_elite,60,5.0
+PA,Rushland,power,non_elite,20,5.0
+IL,Fairview Heights,regular,elite,1270,3.7244
+IL,East Saint Louis,power,elite,410,3.3659
+MO,Creve Couer,regular,non_elite,130,3.2308
+AB,Pilot Sound Area West Portion,occasional,non_elite,50,1.0
+NJ,Bridgeport,occasional,non_elite,60,2.6667
+PA,Tinicum,power,non_elite,70,4.2857
+FL,Hillsborough County,occasional,non_elite,640,3.8906
+NJ,National Park,regular,non_elite,210,3.8095
+NJ,"Mount Holly,",power,elite,10,4.0
+MO,St. Ann,power,non_elite,330,1.5758
+PA,East Norristown,power,elite,30,3.0
+PA,Upland,power,non_elite,200,3.5
+DE,Stanton,power,elite,10,2.0
+NJ,Lawrence,occasional,non_elite,330,3.4242
+IL,Scott Air Force Base,power,non_elite,80,3.375
+PA,LANSDALE,regular,elite,10,4.0
+DE,Winterthur,power,elite,250,3.8
+TN,DONELSON,regular,elite,20,3.0
+IN,indianopolis,regular,non_elite,40,4.0
+CA,Cerritos,power,elite,30,2.6667

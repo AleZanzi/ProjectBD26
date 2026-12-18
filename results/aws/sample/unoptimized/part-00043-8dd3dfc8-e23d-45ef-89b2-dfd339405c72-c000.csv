@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Tarpon Springs,power,elite,28,3.75
+NJ,Marlton,power,elite,8,4.5
+MO,Saint Ann,power,non_elite,4,2.25
+PA,Aston,regular,non_elite,7,3.8571
+DE,Newark,power,non_elite,4,3.25
+DE,New Castle,power,non_elite,4,4.25
+NJ,Woodbury,occasional,non_elite,7,3.7143
+PA,Prospect Park,occasional,non_elite,2,5.0
+FL,Pinellas park,occasional,non_elite,1,5.0
+NJ,Mt Laurel,regular,non_elite,1,5.0

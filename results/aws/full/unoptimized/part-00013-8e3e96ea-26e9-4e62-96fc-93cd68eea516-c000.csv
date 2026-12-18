@@ -1,0 +1,37 @@
+state,city,band,elite_status,num_reviews,avg_stars
+TN,Brentwood,regular,elite,5330,3.9325
+PA,Bensalem,power,elite,21090,3.5661
+MO,Crestwood,power,elite,1390,3.8345
+MO,Arnold,power,non_elite,6140,3.5179
+FL,Odessa,power,non_elite,4460,3.6278
+PA,Folsom,power,elite,5180,3.8514
+AZ,Sahuarita,regular,non_elite,5170,3.2573
+MO,Clayton,regular,elite,3820,4.0812
+ID,Garden City,regular,elite,830,4.2169
+FL,TAMPA,power,non_elite,780,3.0128
+FL,North Redington Beach,regular,non_elite,4520,4.0996
+NJ,Mansfield,regular,elite,60,4.1667
+PA,Zieglersville,power,non_elite,20,5.0
+PA,Villanova,power,elite,2310,3.961
+IN,McCordsville,regular,elite,120,4.5
+IN,Westfield,occasional,non_elite,60,4.1667
+MA,Boston,regular,non_elite,10,1.0
+PA,Penn Valley,regular,non_elite,160,4.4375
+DE,NEWARK,power,elite,10,3.0
+TN,goodlettsville,power,elite,60,2.1667
+IN,Martinsville,occasional,elite,10,5.0
+FL,Land o lakes,power,elite,120,3.4167
+CA,Santa Barbra,power,elite,60,4.3333
+PA,West Point,regular,non_elite,550,3.6909
+TN,Green Hills,regular,non_elite,50,4.8
+NV,Stead,power,elite,100,4.0
+IN,Monrovia,regular,non_elite,10,5.0
+FL,Land-O-Lakes,power,non_elite,10,5.0
+PA,Chester Heights,power,non_elite,10,4.0
+FL,MacDill AFB,power,non_elite,10,4.0
+FL,Land O'lakes,occasional,non_elite,140,1.2857
+NJ,Elk Township,power,non_elite,20,5.0
+MO,​Clayton,power,elite,30,5.0
+AB,Old Strathcona,power,non_elite,10,5.0
+FL,"Tampa,",regular,non_elite,10,5.0
+PA,Bethel Township,occasional,elite,10,4.0

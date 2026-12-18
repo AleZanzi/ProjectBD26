@@ -1,0 +1,32 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Exton,occasional,non_elite,57140,3.144
+NJ,Marlton,regular,non_elite,38940,3.5937
+PA,Woodlyn,occasional,non_elite,3800,3.8658
+PA,Glenside,regular,non_elite,18680,3.7794
+FL,Port Richey,occasional,elite,390,3.8718
+FL,Land O Lakes,regular,non_elite,7780,3.6093
+CA,Los Angeles,occasional,elite,20,5.0
+NJ,Lindenwold,regular,non_elite,3890,3.7275
+PA,Royersford,regular,elite,450,4.3333
+IN,Nashville,power,elite,70,4.0
+IL,Lebanon,power,non_elite,410,4.0488
+NV,Verdi,occasional,elite,580,4.1034
+NJ,Wenonah,power,elite,390,4.1282
+IN,Danville,power,non_elite,230,3.6522
+NJ,Lawnside,occasional,elite,10,4.0
+PA,Pottsgrove,occasional,non_elite,160,1.625
+NJ,Burlington Township,power,elite,250,2.72
+NJ,Mickleton,power,elite,40,5.0
+FL,Ybor City,occasional,non_elite,390,4.359
+PA,LOWER MERION,occasional,non_elite,150,3.4
+PA,Newton Square,regular,non_elite,120,3.8333
+AZ,Tuson,power,non_elite,10,1.0
+MO,Blvd,regular,non_elite,30,4.6667
+CA,Aliso Viejo,occasional,non_elite,90,5.0
+PA,Upper Pottsgrove,regular,elite,10,5.0
+FL,South Tampa,power,elite,1590,4.2264
+CA,Meridian,power,non_elite,10,5.0
+PA,MEDIA,power,elite,250,3.56
+PA,Merion Park,power,non_elite,30,3.3333
+FL,Clearwater/ Countryside,power,elite,920,4.2174
+PA,NORRISTOWN,regular,non_elite,70,3.1429

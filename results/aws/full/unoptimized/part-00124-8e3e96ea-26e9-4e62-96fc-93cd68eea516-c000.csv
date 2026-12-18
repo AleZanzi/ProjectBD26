@@ -1,0 +1,25 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Maplewood,power,elite,22110,3.9607
+NJ,Medford,regular,non_elite,15370,3.8582
+NJ,Hammonton,power,non_elite,750,4.0533
+PA,Maple Glen,regular,non_elite,2360,3.8856
+NJ,Berlin,regular,non_elite,6150,3.8797
+PA,Boyertown,power,elite,720,4.0694
+PA,Collingdale,regular,non_elite,1230,3.6341
+MO,Town & Country,power,elite,340,4.5588
+NJ,Cedar Brook,regular,non_elite,240,3.75
+IL,Pontoon Beach,occasional,elite,70,3.8571
+PA,Roslyn,power,non_elite,600,3.35
+PA,Garnet Valley,regular,elite,80,4.25
+LA,Saint Bernard,regular,non_elite,130,4.4615
+FL,Redington Beach,power,elite,10,5.0
+FL,Greater Northdale,power,non_elite,40,4.5
+AB,Spruce Grove,power,elite,150,4.4
+FL,Belleair Beach,power,elite,110,4.3636
+NJ,Logan Township,occasional,elite,10,5.0
+FL,Temple Terr,occasional,non_elite,40,2.75
+PA,Southhampton,regular,non_elite,20,3.0
+NJ,Hatboro,power,non_elite,10,5.0
+PA,Feastville,regular,non_elite,60,4.8333
+PA,Barto,occasional,non_elite,70,1.1429
+IL,Roxana,regular,non_elite,10,5.0

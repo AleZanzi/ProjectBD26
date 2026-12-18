@@ -1,0 +1,16 @@
+state,city,band,elite_status,num_reviews,avg_stars
+CA,Santa Barbara,regular,non_elite,351,3.849
+FL,St Petersburg,regular,non_elite,52,3.7115
+LA,Chalmette,occasional,non_elite,9,3.1111
+PA,New Hope,power,non_elite,27,3.7778
+PA,Woodlyn,power,non_elite,1,4.0
+FL,Largo (Walsingham),regular,non_elite,1,1.0
+FL,Palm harbor,occasional,non_elite,2,4.0
+PA,Essington,regular,non_elite,1,5.0
+PA,Manayunk,regular,elite,1,3.0
+PA,Lahaska,regular,non_elite,4,4.25
+NJ,Clarksboro,power,elite,1,5.0
+PA,Lansdowne,regular,non_elite,3,2.3333
+NJ,Riverside,occasional,non_elite,2,3.5
+IL,Millstadt,occasional,non_elite,1,5.0
+FL,North Redington Bch,regular,non_elite,3,4.6667

@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AZ,Tucson,power,elite,886,3.6738
+PA,Paoli,occasional,non_elite,9,5.0
+PA,Media,occasional,non_elite,43,3.5116
+NJ,Medford Lakes,power,non_elite,1,5.0
+PA,Lansdale,power,non_elite,2,4.5
+PA,Warrington,occasional,non_elite,13,3.9231
+PA,Phila,power,non_elite,1,1.0
+PA,Sellersville,regular,non_elite,4,3.75
+PA,Feasterville,power,elite,4,3.25
+CA,Isla Vista,occasional,elite,5,4.2
+NJ,Merchantville,power,elite,2,3.5

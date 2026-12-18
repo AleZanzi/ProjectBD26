@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Tampa,occasional,elite,61,4.0164
+PA,Hatfield,regular,non_elite,11,3.4545
+LA,Gretna,regular,non_elite,13,3.6154
+PA,East Lansdowne,occasional,non_elite,1,1.0
+MO,Imperial,power,non_elite,2,4.0
+NJ,Pennsauken,power,elite,4,4.5
+PA,Glenside,power,elite,3,4.0
+FL,North Redington Bch,occasional,non_elite,3,3.0
+NJ,Southampton,occasional,elite,1,1.0
+NJ,Ewing Township,occasional,elite,1,5.0
+FL,Belleair Blf,regular,non_elite,1,1.0

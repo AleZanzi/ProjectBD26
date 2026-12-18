@@ -1,0 +1,18 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Yardley,regular,non_elite,12,4.4167
+FL,Clearwater Beach,power,elite,15,4.1333
+PA,Sellersville,occasional,non_elite,3,5.0
+PA,Malvern,occasional,non_elite,28,4.0
+FL,Hernando Beach,occasional,non_elite,3,3.6667
+PA,Warrington,power,elite,7,3.5714
+MT,Kalispell,occasional,elite,1,5.0
+PA,Havertown,power,non_elite,10,4.3
+MO,Affton,occasional,non_elite,7,3.4286
+TN,Hermitage,regular,non_elite,6,4.1667
+MO,Valley Park,occasional,non_elite,8,4.5
+TN,White House,occasional,elite,1,4.0
+FL,Clearwater/ Countryside,regular,non_elite,3,4.6667
+PA,Upper Darby,regular,non_elite,7,4.2857
+MO,ST LOUIS,occasional,non_elite,1,5.0
+FL,TAMPA,occasional,non_elite,1,1.0
+PA,Lester,occasional,non_elite,1,1.0

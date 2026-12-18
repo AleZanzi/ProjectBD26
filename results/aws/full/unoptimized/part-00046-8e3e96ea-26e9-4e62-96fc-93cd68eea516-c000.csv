@@ -1,0 +1,29 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AZ,Tucson,occasional,elite,47650,4.056
+PA,Souderton,power,non_elite,4780,3.9728
+LA,River Ridge,power,non_elite,1000,3.64
+PA,Maple Glen,power,elite,860,3.8256
+MO,Olivette,occasional,elite,70,4.2857
+PA,Flourtown,regular,non_elite,5670,3.1517
+PA,Ardmore,occasional,elite,650,3.9538
+PA,Dublin,regular,non_elite,1660,3.7831
+NJ,Hainesport,power,non_elite,1730,3.5434
+NV,Washoe Valley,regular,non_elite,190,4.7368
+PA,Wallingford,power,non_elite,310,4.129
+PA,Cornwells Heights,power,elite,20,3.5
+IL,Lincoln,power,non_elite,20,2.0
+PA,Landsdale,occasional,elite,10,4.0
+AB,West Edmonton,regular,non_elite,80,3.0
+NJ,Mount Laurel Township,occasional,elite,90,3.5556
+PA,Glenoldan,occasional,elite,10,5.0
+NJ,Riverside,regular,elite,40,3.75
+FL,ST. PETE BEACH,occasional,non_elite,300,3.3333
+FL,New Tampa,power,elite,40,3.75
+PA,Festerville,power,elite,20,3.5
+TN,Nixa,power,elite,50,3.0
+NJ,Deptford Twp,occasional,non_elite,20,1.0
+ID,East Boise,occasional,non_elite,90,2.0
+PA,Philadelphia (Northeast Philly),power,non_elite,20,3.0
+MO,Maryland Height,power,elite,50,3.0
+IL,Scott Air Force Base,regular,elite,10,5.0
+NJ,Washington Twp,regular,non_elite,30,5.0

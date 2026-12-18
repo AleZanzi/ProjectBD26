@@ -1,0 +1,42 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AZ,Tucson,occasional,non_elite,1571710,3.571
+MO,Saint Charles,occasional,non_elite,49110,3.438
+CA,Goleta,regular,elite,16030,3.9744
+MO,Chesterfield,power,non_elite,8890,3.7435
+PA,Exton,power,non_elite,24220,3.3749
+PA,Woodlyn,power,elite,950,3.9474
+PA,Glen Mills,regular,elite,1410,4.0851
+NJ,Cinnaminson,occasional,non_elite,13320,3.3604
+AZ,Catalina,power,elite,680,4.0441
+LA,Westwego,power,non_elite,1610,3.6646
+DE,Arden,regular,elite,10,5.0
+NJ,Florence,regular,non_elite,650,3.4615
+PA,Skippack,regular,elite,60,3.8333
+PA,North Wales,occasional,elite,600,3.9833
+NJ,Turnersville,regular,elite,280,4.0714
+FL,Land O' Lakes,occasional,elite,150,4.4667
+PA,Kimberton,power,elite,260,4.1923
+PA,Morton,regular,elite,30,3.3333
+PA,Sharon Hill,occasional,non_elite,1400,3.0071
+TN,Cane Ridge,power,non_elite,110,2.6364
+PA,Landsdale,power,elite,10,5.0
+NJ,Mantua Township,regular,non_elite,410,3.7805
+PA,Radnor Township,power,non_elite,60,2.0
+AZ,Tuscon,power,non_elite,1020,3.7255
+DE,Pike Creek,regular,elite,50,4.2
+PA,Tinicum,regular,non_elite,150,4.8
+MO,Breckenridge Hills,occasional,non_elite,490,3.0408
+AZ,TUCSON,regular,elite,10,1.0
+NJ,Westmont - Haddon Towsship,occasional,non_elite,20,2.5
+IN,Johnson,occasional,non_elite,130,3.3077
+DE,Yorklyn,occasional,non_elite,200,4.5
+TN,nashville,power,non_elite,20,2.5
+FL,Lakeland,power,elite,20,5.0
+PA,Royford,regular,non_elite,30,4.0
+TN,nolensville,occasional,non_elite,170,3.7647
+PA,Philadelphia (Northeast Philly),power,elite,30,3.0
+FL,"Tampa,",occasional,non_elite,70,3.7143
+PA,West Norriton,regular,non_elite,80,4.125
+LA,Bucktown,regular,elite,20,4.5
+NJ,Woolwich Twp.,power,elite,70,3.7143
+VI,Tortola,regular,elite,10,4.0

@@ -1,0 +1,25 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AZ,Oro Valley,regular,non_elite,35040,3.6935
+NJ,West Berlin,occasional,non_elite,10840,3.0655
+NJ,Mount Laurel,power,elite,18890,3.7814
+NJ,Glassboro,occasional,non_elite,18410,3.2194
+AB,St Albert,occasional,elite,60,3.1667
+PA,Levittown,occasional,elite,370,4.2162
+NJ,Salem,power,non_elite,470,3.7872
+NJ,Magnolia,regular,non_elite,1480,2.9324
+PA,Erdenheim,occasional,non_elite,1050,3.1714
+IL,Waterloo,occasional,non_elite,3910,3.7212
+PA,Primos,regular,non_elite,490,4.2653
+FL,Claerwater,power,elite,50,3.0
+PA,Montgomery,power,elite,70,4.1429
+AZ,Mount Lemmon,power,non_elite,550,3.1091
+NJ,Oldmans Township,power,non_elite,10,5.0
+LA,Saint Bernard,power,non_elite,10,5.0
+NJ,Bordentown Township,power,non_elite,20,5.0
+NJ,Lawrence Township,occasional,elite,10,4.0
+TN,Green Hills,power,elite,60,4.3333
+FL,TWN N CNTRY,occasional,non_elite,50,4.2
+FL,MacDill AFB,occasional,non_elite,90,2.6667
+PA,Feastville,occasional,non_elite,30,3.6667
+AB,EdMonton,power,non_elite,70,2.2857
+CA,Santa Barbara & Ventura Counties,power,non_elite,50,1.6

@@ -1,0 +1,9 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Treasure Island,regular,elite,5,4.6
+PA,Pine Forge,regular,non_elite,1,5.0
+NJ,West Berlin,power,non_elite,4,4.5
+FL,TAMPA,regular,non_elite,1,4.0
+DE,Claymont,regular,non_elite,2,2.5
+IL,Maryville,power,elite,1,4.0
+NJ,Salem,regular,non_elite,1,5.0
+NJ,Pennsville Township,power,elite,1,3.0

@@ -1,0 +1,29 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Zephyrhills,regular,elite,610,3.8033
+IN,Camby,power,non_elite,660,3.2879
+NJ,Willingboro,regular,non_elite,2640,3.1098
+MO,Maryland Heights,regular,non_elite,15240,3.4364
+CA,Isla Vista,power,non_elite,6150,3.678
+NJ,Gibbstown,power,non_elite,340,3.5
+PA,Bristol,occasional,non_elite,14960,3.4552
+NJ,Runnemede,power,elite,2680,3.7575
+MO,Sunset Hills,occasional,non_elite,3060,2.9641
+FL,St. Pete Beach,occasional,elite,4090,3.9511
+NJ,Voorhees,regular,elite,1020,3.8529
+AB,NW Edmonton,power,elite,20,2.5
+IL,O'fallon,regular,non_elite,1440,3.6806
+NJ,Winslow,regular,non_elite,70,3.1429
+MO,Breckenridge Hills,regular,non_elite,410,3.3902
+PA,Linfield,power,non_elite,720,3.7917
+PA,LANSDALE,regular,non_elite,90,4.2222
+NJ,Mt Laurel Township,regular,non_elite,160,3.75
+TN,Kingston Springs,regular,elite,90,3.7778
+FL,Dunnellon,regular,non_elite,20,5.0
+MO,Mehville,power,elite,50,4.0
+PA,YARDLEY,power,non_elite,30,5.0
+LA,St. Rose,occasional,elite,70,4.5714
+NJ,Oldmans,occasional,elite,160,2.3125
+NJ,Pitman,occasional,elite,20,4.5
+AZ,Valencia West,occasional,non_elite,10,4.0
+MO,Town & County,regular,non_elite,10,2.0
+VI,Tortola,occasional,elite,10,4.0

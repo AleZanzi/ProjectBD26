@@ -1,0 +1,41 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AB,Edmonton,regular,elite,17550,3.8672
+NJ,Clementon,regular,non_elite,5160,3.4554
+IL,Shiloh,power,elite,2820,3.5993
+IL,Columbia,regular,non_elite,2730,3.8315
+PA,Coatesville,regular,non_elite,1440,3.375
+PA,Croydon,regular,elite,110,4.0909
+NJ,Evesham Township,power,non_elite,1780,3.6011
+PA,Upper Chichester,occasional,non_elite,1080,3.787
+FL,TAMPA,power,elite,1140,3.3772
+PA,Ivyland,power,elite,730,3.9041
+NJ,Monroeville,occasional,elite,40,3.5
+LA,Arabi,regular,non_elite,2110,4.1232
+PA,Exton,regular,elite,1440,3.8611
+PA,philadelphia,occasional,non_elite,1160,3.8793
+FL,Carrollwood,power,elite,550,3.8364
+NJ,Westampton,occasional,non_elite,4280,2.8154
+PA,Pennsburg,power,non_elite,510,3.1961
+IL,O' Fallon,regular,non_elite,90,2.2222
+PA,Folcroft,power,non_elite,1360,4.0588
+PA,Eddystone,occasional,non_elite,1060,3.5
+PA,UPPR BLCK EDY,power,non_elite,30,4.6667
+PA,Phila,occasional,elite,20,3.0
+AZ,Oracle,power,non_elite,10,1.0
+NJ,Hurffville,regular,non_elite,40,2.5
+NJ,Pennsauken Township,regular,elite,110,4.0909
+MO,St  Louis,occasional,non_elite,200,4.6
+FL,CLEARWATER BEACH,occasional,non_elite,10,1.0
+XMS,Liverpool,occasional,non_elite,50,3.8
+NJ,Rancocas,occasional,non_elite,20,5.0
+LA,Algiers,power,non_elite,30,2.3333
+DE,Centreville,occasional,non_elite,30,5.0
+PA,Chichester,power,non_elite,130,3.4615
+FL,Hernando Bch,occasional,non_elite,100,3.8
+FL,St Pete,occasional,non_elite,670,3.4478
+MO,Bellefontaine,regular,elite,10,5.0
+CA,SANTA BARBARA,regular,non_elite,60,5.0
+NJ,maple shade nj,power,elite,10,1.0
+FL,St.Pete Beach,occasional,non_elite,10,5.0
+NJ,Woolwich Twp.,regular,non_elite,30,3.6667
+NJ,Washington Twp,power,non_elite,50,3.8

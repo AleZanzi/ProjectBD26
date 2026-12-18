@@ -1,0 +1,34 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Collegeville,power,elite,11300,3.8398
+PA,Langhorne,regular,non_elite,25570,3.2413
+TN,Franklin,occasional,elite,6200,4.0935
+MO,Affton,power,non_elite,1650,3.7273
+FL,Kenneth City,occasional,non_elite,3980,3.7864
+FL,Palm Harbor,regular,elite,2360,4.1398
+NJ,Bellmawr,power,elite,1570,3.7452
+PA,Secane,power,elite,470,3.8511
+MO,Bellefontaine Neighbors,power,non_elite,20,3.5
+IN,Plainfiled,power,non_elite,60,2.8333
+NJ,Medford Lakes,occasional,non_elite,770,4.4416
+MO,Town & Country,power,non_elite,130,3.6923
+NJ,Roebling,power,non_elite,60,3.5
+FL,San Antonio,power,non_elite,870,3.9425
+NJ,Sicklerville,occasional,elite,160,4.1875
+IN,Lebanon,regular,non_elite,100,4.0
+PA,Lower Gwynedd,power,elite,10,1.0
+NJ,Berlin Township,power,non_elite,230,3.3913
+MO,South County,regular,non_elite,20,3.0
+LA,St.Rose,power,elite,10,3.0
+NV,Reno City,occasional,elite,10,4.0
+MO,Mehville,power,non_elite,20,3.0
+NV,RENO AP,regular,non_elite,30,2.6667
+PA,Glenmore,occasional,non_elite,60,4.3333
+FL,River View,occasional,non_elite,80,5.0
+PA,Clifton Heights,occasional,elite,20,4.0
+PA,Concord Township,regular,elite,20,1.5
+PA,Southeastern,power,non_elite,30,4.6667
+PA,Merion,power,non_elite,20,2.5
+PA,Falls,occasional,non_elite,40,1.0
+MO,St.Ann,regular,non_elite,150,4.6667
+MO,St.Ann,power,non_elite,110,3.1818
+PA,NORRISTOWN,regular,elite,10,4.0

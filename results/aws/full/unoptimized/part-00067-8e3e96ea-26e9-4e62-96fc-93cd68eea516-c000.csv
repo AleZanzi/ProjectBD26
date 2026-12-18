@@ -1,0 +1,29 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,West Berlin,regular,non_elite,4510,3.3392
+NJ,Deptford,occasional,non_elite,14070,2.8294
+PA,Langhorne,power,non_elite,18370,3.2836
+TN,Hendersonville,regular,non_elite,38380,3.6923
+NJ,Deptford,power,elite,6840,3.5965
+PA,Bala Cynwyd,power,elite,10070,3.5501
+NJ,Mount Ephraim,power,elite,550,3.6727
+MO,University City,power,non_elite,9530,3.8153
+NJ,Florence,occasional,non_elite,970,3.4227
+NJ,Southampton Township,power,non_elite,90,2.7778
+NV,Washoe Valley,occasional,non_elite,550,4.2
+FL,Madiera Beach,regular,non_elite,20,5.0
+PA,Richboro,occasional,elite,30,5.0
+PA,Phila,power,elite,420,3.1429
+PA,E. Norristown,regular,non_elite,240,2.6667
+NJ,West Mount Holly,regular,non_elite,170,3.5882
+PA,horsham,occasional,non_elite,30,5.0
+PA,horsham,power,non_elite,10,5.0
+PA,MIDDLE CITY WEST,occasional,non_elite,40,5.0
+NJ,Oaklyn,occasional,elite,20,3.5
+AB,Downtown,power,non_elite,10,4.0
+MO,ST LOUIS,power,elite,1060,3.566
+NJ,Moorestown-Lenola,regular,non_elite,30,3.3333
+IL,Bethalto,regular,elite,10,4.0
+PA,Fairmount Park,power,non_elite,10,1.0
+NJ,New Jersey,power,elite,30,5.0
+FL,Belleair Blufs,regular,non_elite,20,5.0
+NJ,Fieldsboro,power,elite,10,2.0

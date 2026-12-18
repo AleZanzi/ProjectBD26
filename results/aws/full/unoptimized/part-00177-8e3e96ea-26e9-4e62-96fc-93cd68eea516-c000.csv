@@ -1,0 +1,35 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,St Petersburg,occasional,non_elite,91290,3.7191
+MO,Saint Louis,power,non_elite,345150,3.7992
+NJ,West Berlin,power,elite,1850,3.5892
+NJ,West Deptford,regular,non_elite,2700,3.2259
+FL,Bayonet Point,regular,non_elite,190,3.0526
+FL,Tierra Verde,power,non_elite,2300,4.0174
+MO,Ladue,occasional,non_elite,2530,3.6166
+FL,RIVERVIEW,power,non_elite,80,2.75
+ID,Kuna,occasional,non_elite,970,3.5876
+PA,Phonixville,occasional,non_elite,30,3.6667
+PA,Berwyn,regular,elite,660,4.1364
+PA,Mendenhall,power,non_elite,250,2.68
+NJ,Glendora,power,non_elite,1750,4.0229
+MO,Mehlville,regular,elite,20,4.0
+AZ,Tuscon,regular,non_elite,1810,3.6575
+PA,Concordville,occasional,elite,30,1.6667
+NJ,West Trenton,regular,elite,60,4.1667
+LA,Algiers,power,elite,10,3.0
+PA,spring city,occasional,non_elite,50,4.0
+PA,Zieglerville,power,elite,50,3.2
+NV,Stead,regular,non_elite,60,2.6667
+PA,AMBLER,regular,non_elite,20,5.0
+AZ,Summerhaven,power,non_elite,20,3.0
+MO,St. Louis County,regular,non_elite,380,3.6316
+PA,Gulph Mills,occasional,non_elite,650,3.1846
+PA,Meadowbrook,power,elite,60,4.1667
+PA,Blooming Glen,power,non_elite,80,4.5
+FL,MacDill AFB,regular,elite,20,4.0
+MO,St.louis,power,elite,10,5.0
+LA,French Quarter - CBD,regular,non_elite,10,4.0
+FL,New Orleans,occasional,non_elite,160,2.75
+NJ,Oldmans Township,occasional,elite,20,3.0
+DE,Yorklyn,regular,elite,10,4.0
+PA,Ridley Township,occasional,non_elite,20,5.0

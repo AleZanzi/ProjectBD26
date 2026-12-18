@@ -1,0 +1,37 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Philadelphia,power,elite,2373110,3.8939
+AZ,Tucson,regular,non_elite,978270,3.7142
+NV,Reno,regular,elite,88090,3.9063
+FL,Lutz,power,elite,35970,4.0386
+MO,Saint Ann,power,elite,2470,3.8583
+NJ,Philadelphia,power,elite,190,3.6842
+FL,St Pete Beach,regular,elite,3830,3.9948
+NJ,Lawnside,regular,non_elite,1280,3.125
+MO,Olivette,power,elite,3260,4.0368
+DE,Arden,occasional,non_elite,50,5.0
+NJ,Westampton,occasional,elite,190,3.4211
+FL,SPRINGHILL,regular,non_elite,70,3.2857
+NJ,Deptford Township,power,elite,1470,3.9184
+LA,Elmwood,power,elite,1220,3.9098
+NJ,Jobstown,power,elite,100,4.3
+NJ,Riverside,power,elite,460,3.8913
+PA,Telford,occasional,elite,60,4.6667
+NJ,Mount Laurel Township,power,elite,570,4.3509
+PA,Mendenhall,regular,non_elite,420,3.5
+NV,Nevada,occasional,non_elite,130,5.0
+NJ,Mount Royal,regular,non_elite,160,4.3125
+NJ,MARLTON,regular,non_elite,30,5.0
+PA,Stowe,power,non_elite,290,2.931
+FL,CLEARWATER BEACH,power,elite,10,3.0
+PA,"Feasterville-Trevose, PA",power,elite,60,4.5
+FL,Greater Northdale,power,elite,120,3.8333
+PA,Upland,occasional,non_elite,620,2.9194
+NJ,Mt.Laurel,occasional,elite,10,5.0
+PA,Upper Merion Township,occasional,non_elite,30,3.6667
+FL,MacDill AFB,regular,non_elite,30,4.3333
+MO,St.louis,occasional,non_elite,40,4.0
+FL,Citrus Park,occasional,elite,20,4.5
+NJ,Washington,regular,non_elite,20,3.0
+PA,Chester Township,regular,non_elite,20,3.5
+PA,Fallsington,power,elite,100,4.8
+PA,Ridley Township,regular,non_elite,40,4.0

@@ -1,0 +1,46 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Philadelphia,regular,elite,324840,3.9876
+FL,Riverview,power,non_elite,35890,3.6252
+NJ,Mount Laurel,regular,non_elite,31780,3.4849
+FL,Palm Harbor,occasional,non_elite,84240,3.5654
+FL,Holiday,power,non_elite,3730,3.496
+PA,Oaks,occasional,non_elite,6860,2.7303
+PA,Conshohocken,power,elite,27260,3.7605
+PA,Havertown,occasional,non_elite,28840,3.5718
+NJ,Gibbstown,regular,non_elite,490,3.7755
+CA,Montecito,occasional,non_elite,27990,4.0007
+PA,Bristol,regular,non_elite,8770,3.9008
+MO,Des Peres,power,non_elite,7000,3.5343
+TN,Lakewood,occasional,non_elite,70,4.4286
+MO,Valley Park,power,elite,5310,4.1902
+NJ,Haddon Township,regular,elite,430,4.2093
+NJ,Evesham,regular,elite,40,4.5
+PA,Villanova,power,non_elite,2230,3.6547
+NJ,Hamilton Township,occasional,elite,130,4.4615
+PA,Harleysville,regular,elite,170,4.0
+MO,Green Park,regular,non_elite,140,1.5714
+LA,St. Rose,regular,non_elite,470,3.6383
+DE,Christiana,power,elite,410,3.4634
+NJ,Pine Hill,power,non_elite,380,2.7105
+MO,Creve Couer,occasional,non_elite,300,3.6667
+NJ,Springfield,occasional,elite,10,3.0
+LA,Metarie,regular,elite,40,3.5
+NJ,Mt. Holly,regular,non_elite,60,2.8333
+NJ,Roebling,occasional,non_elite,290,4.0
+NJ,Malaga,regular,elite,10,1.0
+PA,Hartsville,occasional,non_elite,30,3.6667
+MO,Marlborough,power,non_elite,90,4.1111
+FL,Tampa - North,regular,non_elite,10,1.0
+DE,Elsmere,regular,non_elite,120,3.9167
+MO,St Louis County,regular,elite,40,4.5
+PA,PHILA,occasional,non_elite,320,3.5
+NJ,Mickleton,power,non_elite,60,4.5
+IN,"Indianapolis,",regular,non_elite,90,1.5556
+FL,Ybor City,regular,non_elite,200,4.0
+TN,Ashland,occasional,elite,10,4.0
+AZ,Tuson,power,elite,40,5.0
+PA,Hollywood,power,non_elite,30,3.6667
+MO,Dellwood,regular,elite,10,5.0
+NJ,Lawrenceville,occasional,elite,30,4.6667
+CA,Santa Ynez,regular,non_elite,50,5.0
+PA,Center City Philadelphia,regular,non_elite,30,5.0

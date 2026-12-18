@@ -1,0 +1,32 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Wesley Chapel,power,non_elite,36120,3.5509
+PA,Elkins Park,occasional,elite,150,4.2667
+PA,Glen Mills,occasional,non_elite,34560,3.478
+FL,Indian Shores,power,non_elite,3430,4.0146
+MO,Fenton,occasional,non_elite,31840,2.6891
+NJ,Lambertville,regular,elite,2810,4.1139
+DE,Hockessin,occasional,non_elite,11790,3.6132
+IN,Carmel,occasional,elite,2680,4.0485
+NJ,Haddonfield,occasional,elite,170,4.2941
+TN,Mt Juliet,regular,non_elite,3420,3.4211
+NJ,Bordentown,occasional,elite,830,4.012
+NV,Virginia City,occasional,non_elite,8330,4.2725
+PA,Yardley,occasional,elite,500,4.22
+LA,Chalmette,occasional,elite,230,4.0
+PA,Garnet Valley,power,elite,1050,4.0952
+NV,Spanish Springs,occasional,elite,20,5.0
+IL,Scott AFB,power,elite,110,3.6364
+PA,Mendenhall,regular,elite,100,4.2
+FL,Pasadena,occasional,non_elite,260,1.9231
+NV,Nevada,regular,non_elite,100,4.2
+MO,Marlborough,regular,non_elite,100,3.6
+FL,Land o lakes,regular,non_elite,130,2.9231
+MO,Kimmswick,occasional,elite,30,4.3333
+TN,MADISON,occasional,non_elite,40,2.0
+PA,Landsale,occasional,non_elite,60,4.1667
+NV,Reno City,power,elite,40,4.25
+PA,Carversville,power,non_elite,230,4.2174
+NJ,Alloway,occasional,non_elite,30,4.6667
+FL,Ozona,regular,elite,100,4.3
+PA,Secane,regular,elite,10,2.0
+LA,Mississauga,power,non_elite,40,4.75

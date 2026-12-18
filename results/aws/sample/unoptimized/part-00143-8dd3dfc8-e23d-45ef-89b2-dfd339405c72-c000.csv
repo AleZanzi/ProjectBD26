@@ -1,0 +1,17 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Plainfield,power,non_elite,6,2.8333
+MO,Hazelwood,occasional,non_elite,10,2.8
+PA,Morrisville,occasional,non_elite,8,3.125
+IL,Belleville,power,non_elite,2,4.5
+PA,Langhorne,power,elite,6,4.1667
+PA,Feasterville Trevose,occasional,non_elite,11,3.7273
+FL,Apollo Beach,occasional,non_elite,15,3.5333
+PA,Lansdale,power,elite,4,4.0
+MO,Chesterfield,regular,non_elite,10,4.1
+MO,Chesterfield,occasional,non_elite,22,3.1364
+TN,Goodlettsville,power,non_elite,3,3.3333
+IL,Caseyville,regular,non_elite,1,5.0
+LA,Arabi,occasional,non_elite,1,5.0
+PA,Newtown Sq,power,non_elite,1,5.0
+NJ,Camden,power,elite,5,3.4
+NJ,Voorhees,occasional,elite,1,4.0

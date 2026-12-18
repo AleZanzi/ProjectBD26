@@ -1,0 +1,33 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IL,Troy,regular,elite,110,3.6364
+PA,King of Prussia,power,elite,48340,3.7096
+AZ,Tucson,regular,elite,92840,4.0598
+FL,Tampa,regular,elite,116270,4.0123
+PA,Exton,power,elite,11810,3.6986
+LA,Kenner,occasional,non_elite,92780,3.0168
+LA,Belle Chase,occasional,non_elite,100,2.5
+CA,Summerland,power,non_elite,1780,3.8652
+NJ,Pitman,power,elite,2260,4.0
+TN,Greenbrier,power,elite,190,3.7895
+NJ,Palmyra,power,elite,1060,3.8962
+LA,Meraux,power,elite,150,3.6667
+MO,Normandy,regular,non_elite,150,1.8667
+IL,East St. Louis,occasional,elite,40,4.75
+TN,Belle Meade,power,elite,680,3.8676
+NJ,Harrison Township,power,elite,260,3.6538
+FL,Lithia,regular,elite,140,4.0714
+FL,Carrollwood,regular,elite,10,1.0
+NJ,Pedricktown,power,non_elite,80,4.25
+LA,Saint Rose,regular,non_elite,590,4.0169
+NJ,West Mount Holly,occasional,non_elite,220,3.3182
+PA,Erdenheim Pa,power,non_elite,10,2.0
+FL,TRINITY,regular,elite,10,4.0
+ID,boise,regular,non_elite,70,4.5714
+AB,Alberta Park Industrial,regular,non_elite,10,5.0
+IN,AVON,occasional,non_elite,80,3.0
+PA,LANGHORNE,occasional,non_elite,450,4.7778
+CA,Costa Mesa,occasional,non_elite,80,3.125
+PA,Upper Pottsgrove,regular,non_elite,190,3.3158
+MO,Saint louis,regular,elite,10,5.0
+PA,Swedeland,power,elite,10,3.0
+DE,Edgemoor,power,elite,10,5.0

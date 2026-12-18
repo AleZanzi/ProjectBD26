@@ -1,0 +1,37 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Camby,power,elite,1690,3.503
+IL,Columbia,occasional,non_elite,4440,3.6712
+NJ,Voorhees,power,non_elite,14710,3.5717
+FL,Gibsonton,regular,elite,160,3.5
+FL,Port Richey,power,elite,8150,3.7853
+PA,Chester Springs,power,non_elite,3480,3.6552
+PA,Perkasie,regular,elite,290,4.4138
+NJ,Mt. Laurel,power,non_elite,1980,3.0556
+PA,Gilbertsville,power,elite,620,3.4516
+PA,Villanova,occasional,non_elite,5290,3.4348
+TN,Mt.Juliet,power,elite,30,3.3333
+NJ,Westampton,power,non_elite,880,3.0114
+FL,Ruskin,regular,elite,1120,3.8839
+PA,Chesterbrook,power,elite,390,4.0256
+PA,Dresher,power,elite,1760,3.6705
+IL,OFallon,power,elite,70,3.5714
+AZ,TUCSON,regular,non_elite,400,3.375
+NJ,Medford,occasional,elite,270,3.7778
+AB,Southeast Edmonton,regular,non_elite,60,4.1667
+MO,Peerless Park,regular,non_elite,40,1.5
+NJ,Franklinville,power,elite,610,4.1803
+LA,Waggaman,power,elite,50,3.6
+PA,Bryn Athyn,regular,elite,40,4.5
+DE,NEWARK,occasional,non_elite,170,4.4706
+FL,St.Petersburg,power,elite,310,4.3871
+DE,Glen Mills,power,non_elite,40,2.75
+FL,Hillsborough County,power,non_elite,390,4.0256
+NJ,Pemberton,power,elite,80,3.5
+PA,Linwood,regular,non_elite,160,2.6875
+PA,Lower Merion,occasional,non_elite,60,1.6667
+NJ,Pittsgrove Township,power,elite,10,4.0
+NV,Reno City,regular,elite,20,3.0
+FL,Belleair Beach,regular,non_elite,80,4.125
+AB,EdMonton,regular,non_elite,190,3.6842
+PA,WEST CHESTER,power,elite,50,4.2
+PA,Norritown,power,elite,30,5.0

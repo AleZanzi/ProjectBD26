@@ -1,0 +1,32 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Mount Laurel,power,non_elite,19900,3.4251
+MO,Affton,power,elite,1690,4.0178
+PA,Narberth,occasional,non_elite,10050,3.8328
+PA,Narberth,regular,non_elite,8530,3.8851
+PA,Narberth,regular,elite,280,3.75
+PA,Hatfield,power,non_elite,3520,3.5426
+PA,Erdenheim,regular,non_elite,880,3.4659
+FL,St. Pete Beach,power,non_elite,14670,3.7376
+PA,Ivyland,power,non_elite,1640,3.8293
+PA,Havertown,regular,elite,350,4.2
+LA,St. Rose,power,non_elite,230,3.9565
+IL,Caseyville,occasional,non_elite,2750,3.04
+NJ,Hammonton,power,elite,950,4.0
+IN,Lawrence,power,elite,880,3.5909
+DE,Talleyville,regular,non_elite,530,3.434
+FL,Belleair,power,elite,100,4.0
+FL,Pasadena,regular,elite,30,3.0
+NJ,Westampton,regular,elite,100,3.7
+MO,Kimmswick,regular,non_elite,1140,3.7895
+PA,Newtown square,occasional,non_elite,90,1.5556
+FL,Town 'N' Country,power,non_elite,100,4.0
+NJ,Delran Township,power,non_elite,120,2.9167
+FL,Land o Lakes,power,elite,60,4.5
+FL,land o lakes,power,non_elite,10,4.0
+MO,Warson Woods,occasional,elite,10,3.0
+NJ,Willingboro,occasional,elite,10,5.0
+NV,RENO,power,elite,70,3.5714
+FL,St. Pete,power,non_elite,50,5.0
+MO,Maryland Height,regular,elite,10,4.0
+AB,Old Strathcona,power,elite,30,4.6667
+FL,North Redington Bch,occasional,elite,180,4.3333

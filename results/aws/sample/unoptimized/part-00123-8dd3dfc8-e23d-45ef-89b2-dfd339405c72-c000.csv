@@ -1,0 +1,18 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Spring Hill,occasional,non_elite,20,4.2
+NJ,Medford,occasional,non_elite,14,3.3571
+MO,Brentwood,power,elite,4,3.5
+NJ,Haddonfield,regular,non_elite,11,3.9091
+TN,Pleasant View,occasional,non_elite,3,2.3333
+MO,Blvd,occasional,non_elite,1,5.0
+TN,Hendersonville,power,elite,8,4.5
+MO,Olivette,power,non_elite,2,4.0
+TN,Goodletsville,power,elite,1,5.0
+FL,Tampla,occasional,non_elite,1,5.0
+FL,Belleair Bluffs,power,elite,1,5.0
+MO,Ladue,power,non_elite,3,1.6667
+PA,Upper Darby,regular,elite,1,1.0
+NJ,Vincentown,occasional,non_elite,1,5.0
+IL,O Fallon,regular,non_elite,1,2.0
+DE,Hockessin,power,non_elite,1,5.0
+NV,Spanish Springs,regular,non_elite,1,1.0

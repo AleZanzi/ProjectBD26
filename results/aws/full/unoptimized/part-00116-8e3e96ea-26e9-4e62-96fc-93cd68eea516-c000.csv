@@ -1,0 +1,38 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Plant City,regular,non_elite,17390,3.6607
+MO,Kirkwood,occasional,non_elite,30990,3.4824
+IN,Avon,occasional,non_elite,33640,3.1998
+FL,Plant City,regular,elite,2220,3.9144
+NJ,Williamstown,occasional,elite,170,4.0588
+PA,Southampton,power,non_elite,10380,3.8536
+FL,Plant City,power,non_elite,9610,3.5515
+IN,New Palestine,regular,non_elite,1120,3.6696
+IL,Waterloo,power,non_elite,1160,4.0431
+NJ,Mansfield,occasional,elite,30,4.0
+PA,Primos,occasional,non_elite,650,3.2308
+IL,Caseyville,power,elite,520,3.9423
+NJ,Riverton,occasional,non_elite,2120,3.6557
+FL,Dade City,regular,elite,150,4.1333
+NJ,Waterford Works,power,elite,90,3.3333
+NJ,Penns Grove,occasional,elite,200,3.05
+MO,Hazelwood,occasional,elite,200,2.9
+IN,Wanamaker,power,elite,170,4.4706
+PA,Thornton,occasional,non_elite,540,3.7037
+IL,Scott AFB,regular,non_elite,60,3.3333
+NJ,Winslow,power,elite,30,4.6667
+NJ,Pilesgrove,regular,non_elite,850,3.7882
+NV,New Washoe City,occasional,non_elite,460,4.8261
+PA,Zieglerville,power,non_elite,140,3.1429
+FL,Safety  Harbor,occasional,elite,10,5.0
+PA,Cheltenham Township,occasional,elite,10,5.0
+PA,Lenni,regular,elite,10,5.0
+MO,St  Louis,occasional,elite,10,4.0
+FL,St. Leo,regular,non_elite,380,3.8947
+MO,St. Louis County,power,non_elite,240,3.875
+WA,Spokane,occasional,non_elite,60,2.3333
+NJ,Moorestown-Lenola,power,non_elite,50,3.4
+FL,New Orleans,power,elite,130,2.6154
+NJ,Richwood,regular,non_elite,40,5.0
+CA,Cerritos,regular,elite,30,4.6667
+LA,Gentilly,occasional,non_elite,80,1.875
+PA,Newton,power,non_elite,90,2.7778

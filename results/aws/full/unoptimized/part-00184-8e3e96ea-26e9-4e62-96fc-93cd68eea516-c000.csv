@@ -1,0 +1,39 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IL,Troy,occasional,non_elite,4710,3.5138
+FL,Clearwater Beach,regular,elite,12920,3.9915
+NJ,Edgewater Park,power,non_elite,390,3.4359
+NJ,West Deptford,power,non_elite,1610,3.4969
+PA,Morton,power,elite,800,3.75
+TN,Lakewood,regular,non_elite,30,3.0
+NJ,Paulsboro,occasional,non_elite,1530,3.3856
+PA,Devon,occasional,non_elite,6310,3.4469
+IN,Zionsville,regular,elite,1900,4.1579
+MO,Town And Country,regular,elite,60,2.8333
+PA,Haverford,occasional,non_elite,4510,3.561
+IN,Mooresville,power,non_elite,1740,3.8218
+MO,University City,occasional,elite,410,4.0244
+LA,Meraux,regular,non_elite,340,4.0
+NJ,Hamilton Township,power,elite,650,3.9692
+PA,Phila,regular,non_elite,320,3.5938
+TN,Cane Ridge,occasional,non_elite,250,2.64
+IN,Lawrence,occasional,non_elite,1800,2.5389
+PA,Red Hill,occasional,elite,10,5.0
+NJ,Laurel Springs,regular,elite,20,5.0
+MO,KIRKWOOD,regular,non_elite,50,2.4
+FL,Southwest Tampa,regular,non_elite,150,3.1333
+DE,Montchanin,power,non_elite,390,4.1795
+PA,Cedars,regular,elite,10,4.0
+NJ,Monroe,power,non_elite,10,2.0
+DE,Dover,occasional,non_elite,80,1.625
+FL,ClearWater,regular,non_elite,60,2.3333
+NJ,Flanders,power,elite,10,2.0
+TN,East Nashville,regular,elite,350,4.3143
+ID,Nampa,occasional,elite,10,3.0
+PA,Festerville,regular,elite,10,5.0
+NJ,Vincentown,occasional,elite,30,4.0
+NJ,Gloucester,power,non_elite,10,3.0
+FL,Redingtn Shores,power,elite,30,5.0
+MO,Dellwood,occasional,non_elite,10,4.0
+PA,Kirklyn,regular,elite,10,5.0
+AZ,Santa Rita,power,non_elite,30,5.0
+TN,South Madison,regular,elite,10,4.0

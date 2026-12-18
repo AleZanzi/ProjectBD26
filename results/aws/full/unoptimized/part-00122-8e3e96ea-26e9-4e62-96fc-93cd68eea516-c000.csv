@@ -1,0 +1,43 @@
+state,city,band,elite_status,num_reviews,avg_stars
+CA,Santa Barbara,occasional,non_elite,1500550,3.9845
+MO,Maplewood,occasional,non_elite,23320,3.6805
+PA,Wayne,occasional,non_elite,54420,3.5206
+FL,Clearwater,occasional,non_elite,377420,3.6875
+FL,Tampa Bay,power,non_elite,4120,3.9199
+PA,Ridley Park,regular,elite,220,3.5455
+IL,Edwardsville,power,elite,16080,3.9664
+TN,Springfield,power,elite,760,3.6316
+PA,Folsom,power,non_elite,5760,3.7413
+LA,Marrero,occasional,non_elite,17340,3.8074
+NJ,Mt Laurel,occasional,non_elite,2480,2.1855
+TN,Antioch,regular,elite,1600,4.025
+IL,Godfrey,power,non_elite,480,4.2708
+PA,Dresher,regular,non_elite,3900,3.5564
+MO,Jennings,power,non_elite,120,3.0
+MO,Imperial,occasional,non_elite,3320,3.262
+PA,Rosemont,regular,elite,30,4.3333
+IN,"Beech Grove,",regular,non_elite,10,5.0
+NJ,Franklin,power,elite,130,3.3846
+PA,Holicong,regular,non_elite,440,4.5909
+LA,Violet,regular,non_elite,290,4.1034
+IN,Martinsville,regular,elite,20,4.0
+NJ,Lindenwold,occasional,elite,50,3.2
+PA,Concordville,regular,non_elite,560,2.6786
+DE,Wilmington Manor,power,elite,50,4.6
+FL,Land o lakes,occasional,non_elite,210,3.0476
+ID,BOISE,power,elite,10,3.0
+FL,Wesley Chapel  FL,occasional,non_elite,60,4.3333
+NJ,Berlin Township,regular,elite,40,4.75
+PA,quakertown,regular,non_elite,20,1.0
+FL,Wesley chapel,power,elite,50,3.8
+CA,Oxnard,occasional,non_elite,130,4.3077
+NJ,Wenonah,regular,elite,20,4.5
+NJ,Westampton Township,power,elite,10,3.0
+NJ,Woolwich Township,regular,elite,30,4.0
+PA,Roxborough,regular,non_elite,230,3.0
+PA,Devon-Berwyn,occasional,non_elite,90,2.6667
+PA,Feastville,power,non_elite,10,5.0
+MO,Dellwood,regular,non_elite,20,4.5
+NV,reno,regular,elite,10,4.0
+NJ,Hamiltion,power,elite,30,4.0
+NJ,South Cinnaminson,occasional,non_elite,20,3.0

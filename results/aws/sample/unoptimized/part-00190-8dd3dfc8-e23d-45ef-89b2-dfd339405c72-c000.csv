@@ -1,0 +1,8 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AZ,Vail,power,elite,11,4.1818
+PA,North Wales,occasional,non_elite,22,3.9091
+PA,Havertown,regular,non_elite,9,3.2222
+IL,O'Fallon,regular,non_elite,4,3.25
+PA,Essington,regular,elite,1,4.0
+CA,Summerland,regular,elite,4,4.0
+PA,Morton,power,non_elite,2,2.0

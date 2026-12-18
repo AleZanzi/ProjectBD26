@@ -1,0 +1,7 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NV,Reno,regular,non_elite,661,3.7065
+PA,Southampton,regular,non_elite,10,4.3
+PA,Folsom,occasional,non_elite,4,2.25
+NJ,Deptford,regular,non_elite,5,3.2
+LA,Gretna,regular,elite,1,4.0
+NJ,Barrington,power,elite,1,5.0

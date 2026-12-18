@@ -1,0 +1,14 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Drexel Hill,regular,non_elite,3,1.6667
+PA,East Norriton,occasional,non_elite,12,3.25
+NJ,Columbus,occasional,non_elite,4,3.75
+FL,Belleair Bluffs,power,non_elite,6,3.1667
+FL,Trinity,power,elite,10,3.1
+PA,Schwenksville,power,non_elite,2,2.5
+IL,Maryville,regular,non_elite,2,4.0
+PA,Lansdale,regular,elite,3,3.3333
+PA,Parker Ford,occasional,non_elite,1,5.0
+PA,Telford,regular,non_elite,1,2.0
+TN,Kingston Springs,regular,non_elite,1,5.0
+NJ,Pennsauken,regular,elite,1,5.0
+NJ,Columbus,regular,non_elite,1,1.0

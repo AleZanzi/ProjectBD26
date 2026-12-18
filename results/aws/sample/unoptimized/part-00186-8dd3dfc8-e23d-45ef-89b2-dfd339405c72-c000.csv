@@ -1,0 +1,7 @@
+state,city,band,elite_status,num_reviews,avg_stars
+TN,Franklin,regular,non_elite,111,3.973
+PA,Downingtown,regular,non_elite,28,3.25
+AB,St. Albert,occasional,non_elite,5,2.8
+LA,Harvey,power,elite,2,3.5
+NV,Verdi,occasional,non_elite,2,1.5
+PA,Boothwyn,occasional,non_elite,4,5.0

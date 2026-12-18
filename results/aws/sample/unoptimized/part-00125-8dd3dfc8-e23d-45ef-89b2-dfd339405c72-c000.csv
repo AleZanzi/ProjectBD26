@@ -1,0 +1,9 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Bristol,occasional,non_elite,9,3.4444
+MO,Maryland Heights,regular,non_elite,9,2.4444
+MO,Sunset Hills,occasional,non_elite,4,3.75
+CA,Isla Vista,power,non_elite,11,4.8182
+PA,Linfield,power,non_elite,1,4.0
+IN,Camby,power,non_elite,4,3.25
+NJ,Runnemede,power,elite,1,4.0
+IL,O'fallon,regular,non_elite,1,1.0

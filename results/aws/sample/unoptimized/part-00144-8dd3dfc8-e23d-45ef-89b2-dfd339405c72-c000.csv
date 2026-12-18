@@ -1,0 +1,13 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Pinellas Park,occasional,non_elite,52,3.6538
+MO,St. Charles,regular,non_elite,6,3.0
+NJ,Voorhees,regular,non_elite,14,2.8571
+LA,Metairie,occasional,elite,7,4.2857
+PA,Willow Grove,power,non_elite,8,3.625
+LA,River Ridge,occasional,non_elite,3,4.0
+FL,Odessa,occasional,non_elite,12,3.3333
+FL,Plant City,occasional,elite,1,2.0
+LA,Arabi,power,non_elite,1,5.0
+NJ,Westville,occasional,non_elite,2,3.5
+NJ,Palmyra,occasional,non_elite,1,4.0
+CA,Summerland,occasional,elite,1,5.0

@@ -1,0 +1,36 @@
+state,city,band,elite_status,num_reviews,avg_stars
+LA,Metairie,power,elite,142560,3.8504
+NJ,Blackwood,occasional,non_elite,11170,3.1764
+MO,Saint Charles,power,elite,15860,3.9407
+IL,Shiloh,occasional,non_elite,5980,3.0736
+TN,Mount Juliet,occasional,non_elite,36830,3.5113
+NJ,Monroe Township,occasional,non_elite,480,3.9583
+PA,Ambler,regular,elite,630,3.9524
+NJ,Ewing Township,regular,non_elite,3210,3.7508
+MO,Manchester,regular,non_elite,6530,3.3032
+IL,Waterloo,regular,non_elite,2660,3.9962
+PA,Villanova,regular,non_elite,3340,3.479
+FL,Westchase,power,elite,1010,4.1089
+PA,West Conshohocken,power,elite,1060,3.6321
+PA,Chesterbrook,regular,non_elite,690,3.7681
+NJ,Elmer,power,non_elite,360,3.1111
+NJ,Penns Grove,power,elite,490,4.0612
+AB,Sherwood Park,occasional,elite,140,3.8571
+TN,Mt. Juliet,occasional,non_elite,10070,3.3515
+FL,RIVERVIEW,regular,elite,20,3.0
+NJ,Pennington,power,elite,390,4.1538
+PA,Lower Gwynedd,regular,non_elite,100,3.7
+FL,Southwest Tampa,power,elite,290,3.5862
+PA,Sassamansville,regular,non_elite,40,2.0
+NJ,Mercerville,power,elite,120,3.0
+FL,Tampa Florida,power,non_elite,30,2.3333
+PA,Kimberton,regular,elite,20,4.5
+NJ,Carney's Point,power,elite,10,5.0
+PA,Eddystone,regular,elite,30,4.6667
+LA,Meraux,occasional,elite,10,3.0
+IN,Boone,power,non_elite,20,3.0
+NJ,Folsom,occasional,non_elite,10,5.0
+MO,ST LOUIS,regular,elite,120,3.9167
+FL,"Saint Petersburg,",power,elite,10,5.0
+PA,Swedeland,regular,non_elite,10,4.0
+IN,INpolis,regular,non_elite,30,4.3333

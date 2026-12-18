@@ -1,0 +1,5 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Philadelphia,regular,non_elite,1432,3.78
+LA,Marrero,regular,non_elite,4,4.5
+NJ,Berlin,occasional,non_elite,3,2.6667
+NV,Virginia City,occasional,elite,1,5.0

@@ -1,0 +1,33 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Mount Laurel,occasional,non_elite,57540,3.1034
+FL,Hudson,power,non_elite,7850,3.4191
+MO,Florissant,power,elite,11450,3.8961
+IN,Plainfield,regular,non_elite,17360,3.4741
+PA,Holland,regular,elite,50,3.0
+PA,Phoenixville,occasional,elite,570,4.0351
+PA,Newtown Square,regular,non_elite,16750,3.714
+TN,Ashland City,power,elite,630,3.6032
+TN,Ashland City,occasional,non_elite,2260,3.4469
+CA,Truckee,regular,non_elite,170,4.5294
+PA,West Philadelphia,occasional,non_elite,10,5.0
+DE,Talleyville,regular,elite,50,3.8
+FL,clearwater,power,non_elite,40,4.0
+FL,Treasure Is,power,non_elite,60,4.0
+PA,Linfield,power,elite,320,3.875
+FL,Sun City Center,occasional,elite,100,3.4
+FL,riverview,power,elite,40,5.0
+FL,Treasure Is,occasional,elite,20,2.0
+FL,St.Petersburg,occasional,elite,40,5.0
+FL,Land o Lakes,power,non_elite,90,4.2222
+PA,LOWER MERION,power,elite,10,4.0
+PA,DOWNINGTOWN,power,elite,10,5.0
+NJ,Tren,occasional,non_elite,70,3.1429
+PA,Concord Township,regular,non_elite,240,2.4583
+PA,Kulpsville,occasional,elite,40,2.0
+NJ,Franklinville,occasional,elite,30,4.6667
+AZ,Drexel Heights,power,non_elite,10,2.0
+CA,Santa Ynez,occasional,non_elite,80,5.0
+AB,EdMonton,regular,elite,10,4.0
+NJ,Cedarbrook,power,non_elite,10,2.0
+FL,St.Pete Beach,regular,elite,10,4.0
+PA,Bethel Township,occasional,non_elite,90,2.6667

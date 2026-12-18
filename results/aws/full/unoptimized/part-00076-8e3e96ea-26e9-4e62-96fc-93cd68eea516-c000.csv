@@ -1,0 +1,19 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Jenkintown,regular,non_elite,21960,3.6093
+NJ,Cinnaminson,regular,non_elite,9000,3.6289
+MO,Town and Country,power,elite,4470,4.0917
+PA,Hulmeville,power,elite,440,3.8409
+PA,Chesterbrook,occasional,elite,10,5.0
+AB,Beaumont,occasional,non_elite,1050,4.3333
+FL,Saint Pete Beach,occasional,elite,840,3.9405
+NJ,Carneys Point,power,non_elite,280,3.6071
+PA,Warminster,regular,elite,400,3.925
+PA,Center Square,power,elite,90,4.2222
+PA,Saint Peters,occasional,non_elite,550,2.9091
+MO,Glendale,occasional,non_elite,60,3.6667
+IN,Lebanon,power,non_elite,30,2.6667
+PA,Newton Square,occasional,non_elite,100,3.0
+DE,Winterthur,occasional,elite,40,3.25
+PA,Concord Township,occasional,elite,10,5.0
+NJ,Berlin Boro,power,non_elite,10,5.0
+PA,Sanatoga,occasional,elite,10,4.0

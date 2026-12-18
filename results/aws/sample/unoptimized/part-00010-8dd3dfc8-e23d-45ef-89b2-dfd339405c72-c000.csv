@@ -1,0 +1,7 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,New Hope,occasional,non_elite,48,3.2083
+LA,Kenner,regular,non_elite,21,3.2381
+PA,Ardmore,power,non_elite,15,3.6667
+NJ,Westmont,power,non_elite,7,4.1429
+NJ,Laurel Springs,regular,non_elite,1,2.0
+PA,Gilbertsville,power,non_elite,1,3.0

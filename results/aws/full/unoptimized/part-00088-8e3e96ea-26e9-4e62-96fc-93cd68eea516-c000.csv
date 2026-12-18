@@ -1,0 +1,40 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,New Hope,power,non_elite,16820,3.6361
+FL,St Petersburg,regular,non_elite,60110,3.7535
+CA,Santa Barbara,regular,non_elite,508190,4.0018
+PA,Lahaska,regular,non_elite,4280,3.3645
+PA,Woodlyn,power,non_elite,1380,3.8478
+PA,Lansdowne,regular,non_elite,5190,3.8035
+AZ,Oro Valley,occasional,elite,840,4.1548
+IN,New Whiteland,regular,non_elite,170,3.2353
+FL,North Redington Bch,regular,non_elite,3400,4.0059
+CA,Los Angeles,regular,elite,10,5.0
+LA,Chalmette,occasional,non_elite,8960,3.3393
+IL,Millstadt,occasional,non_elite,1240,3.3468
+FL,Largo (Walsingham),regular,non_elite,70,2.4286
+PA,Essington,regular,non_elite,3580,3.2709
+PA,Tinicum Township,power,non_elite,150,2.6667
+FL,Westchase,power,non_elite,670,3.6866
+PA,Hulmeville,power,non_elite,510,4.0
+NJ,Springfield,occasional,non_elite,320,2.9688
+LA,Metarie,regular,non_elite,650,3.3077
+PA,Manayunk,regular,elite,250,3.88
+PA,Westtown,regular,non_elite,130,4.3846
+FL,Hernando Beach,occasional,elite,150,4.2667
+LA,French Quarter,occasional,elite,20,3.5
+NJ,Carneys Point,occasional,non_elite,660,2.9091
+NJ,Riverside,occasional,non_elite,2020,3.7426
+NJ,Clarksboro,power,elite,790,3.9367
+NJ,Logan Township,occasional,non_elite,930,3.871
+IN,Greenfield,regular,elite,50,3.8
+NJ,Deptford Township,regular,elite,50,4.2
+NJ,West Trenton,power,non_elite,360,3.0833
+MO,Saint John,regular,elite,10,4.0
+NJ,Pittsgrove Township,occasional,non_elite,20,5.0
+FL,Palm harbor,occasional,non_elite,1240,4.371
+PA,Honey Brook,regular,non_elite,40,5.0
+NV,Fernley,occasional,non_elite,10,5.0
+NJ,Pennsville Township,regular,elite,10,5.0
+PA,WEST CHESTER,regular,elite,10,5.0
+IL,Madison,power,elite,100,4.3
+IN,indianopolis,power,elite,30,5.0

@@ -1,0 +1,14 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Ballwin,occasional,non_elite,30,3.0667
+IN,Brownsburg,occasional,non_elite,11,3.0909
+LA,Gretna,power,elite,10,3.5
+NJ,Voorhees Township,power,non_elite,5,3.0
+PA,Montgomeryville,power,non_elite,2,4.5
+PA,Brookhaven,power,non_elite,5,2.8
+FL,Belleair Bluffs,regular,non_elite,5,4.4
+MO,Manchester,power,elite,10,3.6
+PA,Limerick,regular,non_elite,3,3.0
+NJ,Woodbury,regular,non_elite,6,2.5
+NJ,"Mt Laurel Twp, NJ",regular,non_elite,1,5.0
+PA,Pipersville,power,elite,1,4.0
+IL,Mascoutah,power,non_elite,1,5.0

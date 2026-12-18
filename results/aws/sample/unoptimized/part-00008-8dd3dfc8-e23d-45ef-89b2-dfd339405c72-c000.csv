@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Carmel,occasional,non_elite,106,3.4151
+MO,Creve Coeur,occasional,non_elite,33,3.1515
+NJ,Voorhees,occasional,non_elite,25,3.68
+AZ,Green Valley,power,elite,1,3.0
+FL,South Pasadena,regular,non_elite,2,3.0
+FL,Seminole,power,elite,6,4.3333
+FL,Lithia,occasional,non_elite,8,3.5
+PA,Kulpsville,regular,elite,2,3.0
+IN,McCordsville,regular,non_elite,1,1.0
+AB,Staint Albert,occasional,non_elite,1,1.0

@@ -1,0 +1,10 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,East Norriton,regular,non_elite,9,3.8889
+MO,Maryland Heights,power,elite,3,4.3333
+MO,Clayton,power,elite,25,3.88
+FL,Odessa,power,elite,7,4.1429
+IL,Belleville,power,elite,15,3.6667
+MO,St. Louis,power,non_elite,53,3.7358
+FL,Land O Lakes,occasional,non_elite,7,4.2857
+MO,Arnold,regular,non_elite,7,4.1429
+PA,Skippack Village,regular,non_elite,1,5.0

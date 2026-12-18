@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,St. Louis,occasional,non_elite,187,3.4759
+PA,Quakertown,regular,non_elite,5,1.0
+TN,Hendersonville,occasional,non_elite,47,3.6809
+NJ,Sicklerville,occasional,non_elite,19,3.4211
+MO,Webster Groves,power,elite,8,4.375
+FL,Plant City,occasional,non_elite,29,3.4138
+FL,Dunedin,occasional,elite,2,5.0
+NJ,Magnolia,power,non_elite,2,4.5
+PA,Collegeville,occasional,elite,1,2.0
+MO,Hazelwood,regular,non_elite,2,2.5
+PA,Penndel,regular,non_elite,1,1.0

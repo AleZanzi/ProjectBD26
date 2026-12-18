@@ -1,0 +1,29 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Woodlyn,regular,non_elite,2190,3.9224
+PA,Ambler,occasional,non_elite,28200,3.789
+FL,Holiday,occasional,non_elite,11800,3.4347
+PA,Bridgeport,power,elite,2630,3.9125
+NJ,Swedesboro,regular,non_elite,7320,3.5888
+NJ,Ewing Township,power,non_elite,1450,3.5241
+NJ,Swedesboro,occasional,non_elite,13650,3.1963
+FL,Valrico,occasional,non_elite,27900,3.5523
+PA,Trooper,regular,non_elite,1130,3.6549
+LA,Jefferson Parish,occasional,non_elite,10,1.0
+PA,Haverford,power,non_elite,2020,3.5248
+PA,Trevose,power,elite,3230,3.5913
+LA,Elmwood,regular,non_elite,1090,3.4771
+MO,Sappington,occasional,non_elite,1920,3.6823
+FL,LARGO,power,non_elite,130,2.5385
+MO,Berkeley,occasional,non_elite,1020,2.3431
+FL,Pasco,regular,non_elite,100,4.9
+NJ,Pine HIll,power,elite,50,3.4
+PA,Lower Gwynedd,regular,elite,10,3.0
+PA,Bensalem Township,regular,non_elite,260,3.4231
+PA,West Point,power,non_elite,370,3.8649
+FL,Hillsborough County,occasional,elite,10,4.0
+PA,Rose Valley,regular,elite,10,3.0
+FL,saint petersburg,power,non_elite,20,4.5
+PA,LANGHORNE,regular,non_elite,280,4.2857
+NJ,Mt Ephraim,regular,non_elite,50,3.2
+FL,New Pt Richey,power,elite,10,2.0
+IN,Franklin,occasional,non_elite,30,2.3333

@@ -1,0 +1,8 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Clearwater,power,non_elite,95,4.0526
+PA,Media,power,non_elite,26,3.8462
+NV,Sparks,regular,elite,6,3.3333
+ID,Garden City,power,elite,10,4.4
+PA,Lahaska,power,non_elite,3,3.6667
+FL,Indian Rocks Beach,power,non_elite,19,3.8947
+PA,Huntingdon Valley,power,non_elite,1,5.0

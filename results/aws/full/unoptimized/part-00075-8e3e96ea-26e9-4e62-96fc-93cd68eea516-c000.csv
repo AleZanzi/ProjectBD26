@@ -1,0 +1,33 @@
+state,city,band,elite_status,num_reviews,avg_stars
+LA,Metairie,regular,non_elite,148940,3.5869
+FL,Tampa,occasional,non_elite,1726140,3.5717
+MO,Richmond Heights,power,non_elite,4690,3.3902
+PA,Lansdowne,occasional,non_elite,6730,3.5542
+PA,Feasterville,occasional,non_elite,9370,3.1206
+PA,Jenkintown,occasional,elite,190,3.8947
+NJ,Evshm Twp,regular,non_elite,180,4.6111
+PA,Boyertown,occasional,non_elite,4230,3.8865
+MO,Ladue,power,elite,1420,3.8451
+IN,Plainfiled,occasional,non_elite,80,2.375
+PA,Milmont Park,occasional,non_elite,510,3.7647
+NJ,Gibbsboro,power,elite,850,3.9529
+PA,Pennsylvania,power,non_elite,90,4.6667
+NV,Mount Laurel,occasional,non_elite,60,2.0
+PA,Drexel Hil,occasional,non_elite,70,4.2857
+TN,NASHVILLE,power,non_elite,170,3.4118
+NJ,Chesterfield,regular,non_elite,70,2.5714
+NJ,Titusville,occasional,elite,30,4.6667
+FL,East Tampa,occasional,non_elite,330,2.6364
+FL,TAMPA,regular,elite,60,2.5
+PA,Fox Street,regular,elite,10,4.0
+FL,Palm harbor,occasional,elite,10,4.0
+PA,Buckingham Township,occasional,non_elite,130,3.6154
+LA,Riveridge,occasional,non_elite,110,1.8182
+PA,Mont Clare,regular,elite,10,3.0
+PA,W.Chester,regular,non_elite,30,1.0
+FL,Crystal Beach,power,non_elite,50,5.0
+ID,meridian,regular,non_elite,30,5.0
+FL,HUdson,power,non_elite,30,4.3333
+PA,Glenmoore,occasional,elite,20,3.5
+NJ,pennsauken,occasional,non_elite,50,1.6
+FL,Bradenton Beach,power,elite,10,3.0

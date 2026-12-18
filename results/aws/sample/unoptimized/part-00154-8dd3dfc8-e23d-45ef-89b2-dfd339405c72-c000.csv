@@ -1,0 +1,9 @@
+state,city,band,elite_status,num_reviews,avg_stars
+ID,Boise,occasional,non_elite,424,3.6698
+PA,Glen Mills,power,elite,3,3.6667
+PA,Narberth,power,non_elite,7,3.8571
+PA,Huntingdon Valley,power,elite,4,4.75
+PA,Spring House,occasional,non_elite,2,3.0
+PA,King Of Prussia,occasional,elite,2,4.5
+FL,Sun City Center,occasional,non_elite,2,5.0
+MO,Frontenac,regular,non_elite,2,4.5

@@ -1,0 +1,38 @@
+state,city,band,elite_status,num_reviews,avg_stars
+ID,Boise,power,non_elite,107380,3.6992
+PA,Kennett Square,occasional,non_elite,27330,3.7559
+PA,Jenkintown,power,elite,11040,3.7871
+PA,Sumneytown,power,non_elite,70,4.4286
+PA,East Norriton,power,non_elite,8910,3.7273
+LA,Boutte,occasional,non_elite,80,1.75
+PA,Wayne,occasional,elite,1350,3.8815
+NJ,Southampton,occasional,non_elite,2370,3.6329
+FL,SPRINGHILL,occasional,non_elite,160,2.4375
+AB,Saint Albert,power,non_elite,420,3.7857
+PA,Pennsylvania,regular,non_elite,110,4.4545
+MO,St Ann,regular,non_elite,100,2.7
+IN,Danville,regular,elite,40,4.75
+PA,Linwood,occasional,elite,20,3.5
+NJ,Harrison Township,occasional,non_elite,1100,3.4636
+NJ,Cherry Hil,occasional,non_elite,50,4.2
+PA,Linfield,regular,non_elite,1210,4.1653
+MO,KIRKWOOD,occasional,non_elite,70,3.2857
+MO,KIRKWOOD,power,non_elite,20,1.0
+NJ,Echelon,occasional,non_elite,80,2.875
+DE,wilmington,regular,non_elite,130,4.1538
+DE,wilmington,regular,elite,20,5.0
+AZ,Catalina Foothills,regular,non_elite,80,5.0
+DE,Montchanin,regular,non_elite,390,3.7949
+FL,spring hill,occasional,non_elite,20,1.0
+MO,St. Peters,power,elite,100,4.2
+PA,Eddington,occasional,non_elite,60,4.8333
+LA,New orleans,regular,non_elite,40,3.5
+FL,Safety  Harbor,occasional,non_elite,150,4.4667
+NJ,Florence Township,regular,non_elite,70,3.0
+ID,Meridan,regular,non_elite,110,2.7273
+NJ,Elk Township,occasional,non_elite,10,4.0
+FL,wimauma,regular,non_elite,20,5.0
+PA,Fallsington,occasional,elite,30,4.6667
+LA,Gentilly,regular,non_elite,90,2.7778
+PA,Newton,power,elite,40,3.75
+ID,GARDEN CITY,occasional,non_elite,50,1.8

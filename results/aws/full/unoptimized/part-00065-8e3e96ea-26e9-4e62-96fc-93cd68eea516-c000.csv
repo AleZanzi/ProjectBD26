@@ -1,0 +1,22 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,West Chester,power,elite,26630,3.9035
+PA,Willow Grove,regular,non_elite,32230,3.4735
+FL,Lutz,regular,elite,2140,4.0654
+PA,Berwyn,power,non_elite,8670,3.6644
+IL,O'Fallon,power,non_elite,6530,3.5314
+PA,Croydon,power,non_elite,2380,3.8992
+ID,Eagle,power,non_elite,10390,3.6083
+FL,Land O' Lakes,regular,non_elite,10300,3.9039
+PA,Chadds Ford,regular,non_elite,9720,3.8045
+PA,Spring City,occasional,non_elite,4380,3.6872
+PA,Tinicum Township,power,elite,150,3.4667
+IL,Bethalto,regular,non_elite,250,3.52
+NJ,Winslow,occasional,non_elite,120,2.5
+LA,Saint Bernard,occasional,elite,20,4.0
+IL,Lebanon,regular,elite,150,3.8
+NJ,Thorofare,regular,elite,50,4.2
+NJ,Mt Ephraim,regular,elite,10,4.0
+TN,Pegram,power,elite,10,4.0
+NJ,West  Deptford,regular,non_elite,40,2.75
+FL,St Pete beach,occasional,elite,10,5.0
+MO,Town & County,power,elite,10,4.0

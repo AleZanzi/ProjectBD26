@@ -1,0 +1,40 @@
+state,city,band,elite_status,num_reviews,avg_stars
+CA,Goleta,power,elite,50980,3.9035
+PA,Perkasie,occasional,non_elite,9650,3.6197
+FL,Tarpon Springs,occasional,non_elite,67680,3.8237
+DE,Newark,power,elite,15150,3.695
+PA,Telford,occasional,non_elite,4070,3.6216
+NJ,Pennsauken,power,non_elite,6130,3.5188
+FL,Bayonet Point,occasional,elite,20,5.0
+PA,Spring House,regular,non_elite,3510,3.9288
+NJ,Maple Shade Township,power,elite,820,4.061
+PA,Parker Ford,power,non_elite,30,5.0
+MO,"Saint Louis,",regular,non_elite,90,4.2222
+NJ,Gloucester City,power,elite,620,3.5484
+PA,Eagleville,occasional,non_elite,3530,3.8017
+DE,Newport,power,non_elite,450,2.9778
+NJ,Ewing Township,regular,elite,350,3.8571
+IL,East St Louis,occasional,non_elite,190,4.2105
+PA,"Havertown, PA",regular,non_elite,10,1.0
+PA,Wrightstown,occasional,non_elite,600,4.2
+NJ,Glendora,occasional,elite,50,4.6
+IL,East Saint Louis,regular,elite,40,2.5
+MO,Glendale,regular,non_elite,40,4.0
+NJ,Clayton,regular,elite,30,4.0
+PA,Unionville,power,non_elite,290,3.8276
+PA,Swarthmore,regular,elite,140,3.9286
+IL,Scott Air Force Base,occasional,non_elite,300,4.1667
+PA,Ridley,occasional,non_elite,130,1.7692
+PA,Mechanicsville,power,elite,20,4.0
+PA,Feasterville-trevose,power,non_elite,30,3.0
+PA,LANGHORNE,power,elite,170,4.1765
+TN,East Nashville,regular,non_elite,1520,3.9539
+PA,Glenn Mills,power,non_elite,20,3.5
+NJ,Riverton,occasional,elite,10,4.0
+PA,Edgmont,power,elite,50,3.8
+NJ,Hadden,regular,non_elite,20,5.0
+PA,W.Chester,power,non_elite,10,3.0
+FL,Lakeland,regular,elite,10,4.0
+NV,Reno Sparks,power,non_elite,60,4.0
+MO,Rock Hill,occasional,elite,10,2.0
+NJ,Washington,power,non_elite,10,5.0

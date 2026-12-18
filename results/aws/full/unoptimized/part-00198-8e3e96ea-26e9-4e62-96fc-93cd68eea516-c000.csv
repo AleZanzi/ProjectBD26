@@ -1,0 +1,47 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Drexel Hill,occasional,non_elite,15350,3.5609
+PA,Collegeville,regular,non_elite,26220,3.6194
+IL,Collinsville,power,non_elite,4880,3.3299
+NJ,Delran,occasional,non_elite,8110,2.8767
+IN,Speedway,regular,non_elite,5280,3.6856
+AZ,Catalina,occasional,non_elite,3670,3.7084
+ID,Meridian,regular,elite,6180,4.0469
+PA,Hatboro,power,non_elite,8500,3.7871
+IL,Troy,power,non_elite,1000,3.41
+NJ,Burlington,regular,non_elite,12380,3.4709
+PA,Penndel,power,non_elite,1260,3.7143
+PA,Conshohocken,occasional,elite,860,4.0581
+CA,Los Angeles,occasional,non_elite,20,4.5
+TN,Pleasant View,power,elite,820,3.8293
+IL,Millstadt,power,elite,290,4.2414
+TN,Pleasant View,regular,elite,230,3.8696
+NJ,Pennsauken Township,power,elite,1520,3.9408
+NJ,Camden,regular,elite,1030,3.9806
+FL,San Antonio,power,elite,970,3.9691
+FL,largo,occasional,elite,20,4.5
+FL,Kenneth City,regular,elite,90,3.1111
+IL,Fairview Hts.,occasional,non_elite,180,1.8889
+IL,Pontoon Beach,regular,elite,80,4.0
+CA,Salinas,occasional,non_elite,270,3.4074
+FL,East Tampa,regular,non_elite,150,2.1333
+PA,Holland Southampton,regular,non_elite,30,5.0
+IN,Bargersville,regular,non_elite,260,3.8846
+NJ,Vineland,power,elite,20,3.0
+PA,Chalfont,occasional,elite,100,3.8
+MO,St Louis County,regular,non_elite,480,4.0625
+NJ,Cherry Hill Mall,power,non_elite,20,4.5
+PA,Green Lane,regular,non_elite,240,4.0417
+FL,Sarasota,occasional,non_elite,50,1.8
+NJ,Winslow Township,power,non_elite,160,3.8125
+PA,Gladwyne,regular,elite,30,3.3333
+PA,Abington Township,regular,elite,30,4.6667
+IN,"Indianapolis,",power,elite,70,3.1429
+PA,Gradyville,power,non_elite,40,4.5
+FL,Land-O-Lakes,occasional,non_elite,80,2.625
+FL,"Saint Petersburg,",regular,non_elite,20,3.0
+NJ,Mantua Township,regular,elite,10,5.0
+PA,Carversville,power,elite,70,4.2857
+NJ,Almonesson,regular,elite,10,4.0
+FL,BRANDON,regular,non_elite,130,2.6923
+SD,Tampa,power,non_elite,60,5.0
+PA,Blooming Glen,regular,elite,30,5.0

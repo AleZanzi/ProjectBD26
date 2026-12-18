@@ -1,0 +1,13 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Indianapolis,power,elite,640,4.1563
+TN,Madison,power,elite,4,3.5
+PA,Warrington,power,non_elite,3,3.0
+PA,Eddystone,power,non_elite,5,3.8
+PA,Limerick,power,non_elite,2,1.0
+IN,Noblesville,regular,non_elite,4,3.0
+FL,"Clearwater,",occasional,non_elite,1,1.0
+FL,Tarpon springs,power,elite,1,4.0
+CA,Truckee,occasional,non_elite,3,5.0
+NJ,Barrington,regular,non_elite,2,2.5
+NJ,Maple Shade,occasional,elite,1,5.0
+FL,North Redington Bch,power,non_elite,1,3.0

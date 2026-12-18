@@ -1,0 +1,45 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IL,Fairview Heights,power,non_elite,9800,3.3724
+DE,Newark,regular,elite,4440,3.795
+ID,Boise,occasional,elite,16510,4.1466
+PA,Bensalem,occasional,non_elite,52390,3.0607
+PA,Pennsburg,occasional,non_elite,2590,2.9189
+NJ,Eastampton,regular,non_elite,1400,3.9643
+PA,Horsham,power,elite,9460,3.8235
+FL,Riverview,regular,elite,2550,4.0118
+FL,Saint Leo,power,elite,60,4.6667
+TN,Brentwood - Cool Springs,regular,non_elite,60,3.8333
+PA,Colmar,power,non_elite,2000,3.505
+NJ,Voorhees Township,power,elite,3080,3.8539
+NJ,Magnolia,occasional,non_elite,2490,3.1566
+FL,Safety Harbor,occasional,non_elite,22760,4.0431
+NJ,Voorhees Township,regular,elite,250,3.8
+PA,Merion Station,regular,non_elite,2070,3.9662
+NJ,Gloucester Township,regular,non_elite,2180,4.1422
+AZ,TUCSON,occasional,non_elite,800,3.6625
+PA,Hatfield,regular,elite,90,3.2222
+NJ,Washington Township,occasional,non_elite,1130,3.5841
+FL,Wyndlake Condominium,power,non_elite,10,2.0
+PA,Linwood,power,non_elite,100,3.3
+FL,Ste C,power,non_elite,10,1.0
+NJ,Carneys Point,power,elite,170,3.6471
+FL,Belleair Blf,power,non_elite,460,2.8478
+FL,Masaryktown,occasional,elite,10,5.0
+PA,East Greenville,regular,non_elite,40,3.25
+MO,Barnhart,occasional,non_elite,130,1.9231
+NJ,Haddon Township,occasional,elite,210,4.2381
+IN,Lawrence,occasional,elite,30,3.0
+PA,Crum Lynne,occasional,elite,20,1.0
+MO,Lemay,occasional,non_elite,170,1.2353
+PA,Pottsgrove,regular,non_elite,80,1.875
+PA,Wycombe,power,non_elite,200,3.65
+PA,Montgomery Township,regular,non_elite,20,3.5
+NJ,Rancocas,regular,non_elite,30,5.0
+PA,West Chester PA,regular,elite,10,3.0
+DE,Stanton,regular,non_elite,30,1.0
+PA,Ivyland,occasional,elite,10,3.0
+NJ,South Harrison Township,power,non_elite,10,4.0
+PA,Huntingdon Valley PA,occasional,non_elite,40,4.0
+PA,Yardley Boro,regular,non_elite,30,5.0
+PA,Norriton,power,non_elite,20,5.0
+TN,"Old Hickory, TN",occasional,non_elite,140,4.7143

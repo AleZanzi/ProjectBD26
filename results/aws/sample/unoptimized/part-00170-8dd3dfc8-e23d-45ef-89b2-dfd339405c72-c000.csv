@@ -1,0 +1,14 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Ambler,occasional,non_elite,17,3.5294
+FL,Valrico,occasional,non_elite,29,4.0
+PA,Trooper,regular,non_elite,3,1.6667
+NJ,Swedesboro,occasional,non_elite,7,3.8571
+NJ,Swedesboro,regular,non_elite,9,3.5556
+MO,Berkeley,occasional,non_elite,3,3.6667
+PA,Haverford,power,non_elite,1,4.0
+MO,Sappington,occasional,non_elite,3,4.6667
+PA,Bridgeport,power,elite,4,4.5
+PA,Trevose,power,elite,2,2.5
+PA,Woodlyn,regular,non_elite,4,5.0
+FL,New Pt Richey,power,elite,1,2.0
+FL,Holiday,occasional,non_elite,5,4.4

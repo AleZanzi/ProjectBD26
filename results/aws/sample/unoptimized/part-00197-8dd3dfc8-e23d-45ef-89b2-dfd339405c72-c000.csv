@@ -1,0 +1,5 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Cheltenham,occasional,non_elite,4,4.75
+PA,Pipersville,occasional,non_elite,3,4.6667
+TN,Nolensville,power,non_elite,6,4.5
+NJ,Cedar Brook,occasional,non_elite,1,1.0

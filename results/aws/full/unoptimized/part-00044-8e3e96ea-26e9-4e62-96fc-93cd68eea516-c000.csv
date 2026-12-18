@@ -1,0 +1,26 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NV,Reno,regular,non_elite,798760,3.7568
+NJ,Deptford,regular,non_elite,8180,3.1015
+PA,Folsom,occasional,non_elite,9020,3.5765
+PA,Southampton,regular,non_elite,15360,3.847
+LA,Gretna,regular,elite,1950,3.9026
+FL,Carrollwood,occasional,non_elite,490,2.7143
+MO,Earth City,occasional,elite,40,2.75
+NJ,Barrington,power,elite,910,3.8132
+FL,Claerwater,occasional,non_elite,130,3.1538
+NJ,Newfield,occasional,elite,20,4.5
+PA,Cornwells Heights,occasional,non_elite,80,1.625
+PA,Penn Valley,power,elite,40,3.5
+PA,Parker Ford,power,elite,20,4.5
+PA,Schwenksville,regular,elite,80,3.875
+MO,Sappington,regular,elite,90,4.4444
+NJ,Westhampton,occasional,non_elite,10,1.0
+AZ,Rillito,occasional,non_elite,120,3.3333
+PA,Warrington Township,power,elite,100,3.9
+FL,Land-O-Lakes,power,elite,10,5.0
+CA,Real Goleta,power,non_elite,10,2.0
+PA,Upper Southampton,regular,non_elite,40,4.75
+MO,St. Ann,occasional,elite,40,5.0
+PA,Belmont Hills,power,non_elite,150,3.8667
+CA,Cerritos,occasional,elite,20,4.0
+MO,Concord Village,power,elite,20,4.5

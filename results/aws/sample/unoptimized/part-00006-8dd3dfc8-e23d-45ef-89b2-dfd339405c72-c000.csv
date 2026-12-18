@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Frontenac,occasional,non_elite,5,2.8
+PA,Fort Washington,power,elite,1,5.0
+PA,New Hope,occasional,elite,2,4.0
+IL,Swansea,regular,non_elite,1,5.0
+PA,Feasterville-Trevose,occasional,non_elite,5,3.2
+PA,Fort Washington,occasional,elite,1,5.0
+IL,Glen Carbon,occasional,non_elite,6,2.8333
+PA,Berwyn,power,elite,2,5.0
+NJ,Pennington,occasional,non_elite,2,3.5
+PA,Lederach,regular,non_elite,1,4.0

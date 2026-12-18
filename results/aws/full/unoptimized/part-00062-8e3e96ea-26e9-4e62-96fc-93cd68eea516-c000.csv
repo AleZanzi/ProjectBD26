@@ -1,0 +1,31 @@
+state,city,band,elite_status,num_reviews,avg_stars
+LA,New Orleans,regular,elite,515720,4.0625
+NJ,Blackwood,power,elite,3840,3.9427
+IL,Shiloh,regular,non_elite,3820,3.2749
+FL,Indian Shores,occasional,non_elite,14980,4.032
+TN,Greenbrier,regular,non_elite,550,3.3636
+MO,Ferguson,regular,elite,230,4.2174
+AZ,Green Valley,power,non_elite,2440,3.2008
+PA,Woodlyn,occasional,elite,80,4.5
+AZ,Cortaro,power,elite,40,3.5
+CA,Spring Hill,occasional,non_elite,280,1.0
+MO,Bridgeton,occasional,elite,510,3.1373
+PA,Westtown,power,non_elite,130,4.3077
+PA,UPPR BLCK EDY,regular,non_elite,10,5.0
+PA,gilbertsville,occasional,non_elite,30,5.0
+MO,KIRKWOOD,power,elite,20,1.0
+PA,Hilltown,regular,elite,10,5.0
+FL,wesley chapel,regular,non_elite,40,3.25
+PA,Newton Square,power,elite,260,3.7692
+FL,tampa,regular,non_elite,130,4.1538
+PA,Landsale,regular,non_elite,50,1.8
+PA,Mechanicsville,regular,non_elite,20,5.0
+PA,Glenn Mills,occasional,non_elite,20,1.0
+PA,MIDDLE CITY WEST,power,elite,10,5.0
+NJ,New Jersey,power,non_elite,20,4.5
+MO,​Clayton,occasional,non_elite,20,3.5
+NJ,Oldmans,power,non_elite,30,2.0
+CO,Vail,occasional,non_elite,10,4.0
+PA,Milmont Park,occasional,elite,10,5.0
+MO,Woodson Terrace,power,non_elite,40,3.75
+ID,GARDEN CITY,regular,non_elite,20,3.0

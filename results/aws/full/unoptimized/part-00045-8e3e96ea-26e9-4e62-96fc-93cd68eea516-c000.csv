@@ -1,0 +1,40 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Indianapolis,power,elite,1240820,4.0925
+TN,Madison,power,elite,10230,3.8211
+IN,Noblesville,regular,non_elite,2790,3.6344
+MO,"Saint Louis,",occasional,non_elite,330,4.1818
+PA,Limerick,power,non_elite,3590,3.2284
+PA,Warrington,power,non_elite,13200,3.3189
+CA,Truckee,occasional,non_elite,1600,4.5063
+MO,Earth City,power,elite,300,3.5667
+PA,Parkside,power,elite,180,3.9444
+NJ,Barrington,regular,non_elite,1860,3.8011
+FL,"Clearwater,",occasional,non_elite,80,1.0
+DE,Talleyville,power,elite,420,3.7143
+FL,North Redington Beach,power,elite,2320,4.0991
+PA,Eddystone,power,non_elite,690,3.2609
+IL,Hartford,power,non_elite,30,3.0
+MO,SAINT LOUIS,regular,non_elite,40,3.0
+FL,Lithia,occasional,elite,70,3.1429
+NJ,Maple Shade,occasional,elite,440,3.9545
+AZ,Maran,occasional,non_elite,260,2.8077
+FL,Tarpon springs,power,elite,530,3.9245
+PA,Lower Gwynedd,power,non_elite,50,4.8
+PA,Glenolden,regular,elite,60,3.6667
+IL,Fairmont City,power,elite,270,3.963
+IL,Brooklyn,power,elite,90,2.1111
+FL,wesley chapel,occasional,non_elite,20,5.0
+MO,Lemay,regular,non_elite,80,2.0
+NJ,Rancocas,power,non_elite,10,5.0
+TN,Green Hills,power,non_elite,10,5.0
+FL,tampa,power,elite,30,5.0
+CA,"Santa Barbara,",regular,non_elite,10,5.0
+IN,AVON,power,elite,80,3.875
+MO,St.Charles,regular,elite,40,3.5
+FL,Hernando Bch,power,elite,10,5.0
+NJ,South Cherry Hill,occasional,non_elite,50,1.8
+NJ,Monroe Township,occasional,elite,10,4.0
+NJ,Haddon township,regular,non_elite,10,1.0
+FL,North Redington Bch,power,non_elite,1160,3.8621
+PA,Bethel Township,regular,non_elite,100,2.9
+PA,Ridley Township,power,non_elite,40,4.75

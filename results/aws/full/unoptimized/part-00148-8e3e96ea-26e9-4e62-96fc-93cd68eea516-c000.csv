@@ -1,0 +1,31 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AB,Edmonton,regular,non_elite,192390,3.5968
+PA,Kennett Square,regular,non_elite,15960,3.948
+TN,Springfield,regular,non_elite,2210,3.2941
+LA,Harahan,power,non_elite,7930,3.5675
+AZ,Marana,occasional,non_elite,16680,3.4862
+NJ,Mount Holly,power,non_elite,5640,3.6223
+FL,Madeira Beach,regular,elite,4490,3.9176
+NJ,Grenloch,power,elite,20,5.0
+PA,Milmont Park,regular,non_elite,370,3.4054
+TN,Bellevue,regular,elite,130,4.0769
+TN,Mt  Juliet,occasional,non_elite,180,2.0556
+AZ,tucson,power,non_elite,390,3.1795
+NV,Washoe Valley,power,non_elite,180,4.0556
+NJ,Clarksboro,regular,non_elite,1500,4.02
+LA,Violet,power,elite,230,4.087
+NJ,Mt.Laurel,power,non_elite,120,1.75
+NJ,Hurffville,occasional,non_elite,20,1.0
+NJ,Eastampton Township,power,non_elite,290,3.4483
+MO,Sullivan,power,elite,10,3.0
+LA,St Rose,regular,non_elite,20,5.0
+FL,Safety  Harbor,regular,non_elite,210,4.4286
+PA,Cynwyd,occasional,non_elite,40,2.75
+FL,Boulevard,occasional,non_elite,30,3.3333
+FL,Temple Terr,regular,non_elite,30,4.3333
+PA,Southhampton,occasional,non_elite,40,5.0
+FL,Bellair,power,non_elite,20,5.0
+UT,Eagle,regular,non_elite,10,5.0
+FL,Tampla,power,non_elite,140,3.5
+FL,Ybor City,occasional,elite,10,5.0
+IL,St. Louis,power,elite,30,5.0

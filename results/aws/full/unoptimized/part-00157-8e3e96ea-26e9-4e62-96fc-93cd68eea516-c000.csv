@@ -1,0 +1,34 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Hudson,regular,non_elite,13420,3.5455
+FL,New Port Richey,occasional,non_elite,65280,3.4231
+NJ,Haddon Heights,occasional,non_elite,4510,3.8758
+MO,Clayton,occasional,non_elite,47410,3.765
+IN,McCordsville,power,non_elite,760,3.6447
+PA,Exton,occasional,elite,550,3.7091
+FL,North Redington Bch,regular,elite,410,3.9512
+LA,Belle Chasse,power,elite,2670,4.0262
+PA,Prospect Park,regular,non_elite,3440,3.9157
+TN,Mt.Juliet,occasional,non_elite,60,1.0
+NJ,Delanco,occasional,non_elite,220,3.4545
+PA,Radnor,regular,non_elite,3980,3.7186
+NJ,Oaklyn,power,elite,1560,3.9487
+MO,Creve Couer,power,non_elite,80,4.625
+DE,Newport,power,elite,170,3.9412
+PA,Meadowbrook,occasional,non_elite,280,2.1786
+IL,Hartford,power,elite,120,3.5833
+NJ,Washington Township,regular,elite,20,3.5
+PA,Skippack,occasional,elite,60,3.0
+FL,Bradenton,occasional,non_elite,120,4.4167
+MO,Mehlville,regular,non_elite,270,3.9259
+DE,Wilmington Manor,occasional,non_elite,460,4.6522
+PA,Southwest Philadelphia,regular,elite,90,3.1111
+PA,Linfield,occasional,elite,30,4.3333
+NJ,Haddon,regular,non_elite,60,4.3333
+PA,North Coventry,power,non_elite,20,3.0
+PA,LOWER MERION,power,non_elite,50,3.0
+TN,Ashland,power,elite,60,3.1667
+PA,Devon-Berwyn,power,elite,20,3.0
+MI,Roseville,occasional,non_elite,90,2.3333
+IN,Indiana,power,elite,60,3.3333
+PA,Stowe,occasional,elite,10,1.0
+ID,East Boise,power,elite,20,5.0

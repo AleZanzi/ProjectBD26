@@ -1,0 +1,28 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Brandon,power,elite,77310,3.839
+FL,Zephyrhills,regular,non_elite,9190,3.9336
+IL,Alton,occasional,elite,300,4.0333
+PA,Coatesville,power,non_elite,760,3.3684
+IL,Waterloo,power,elite,1890,4.1693
+PA,Glenmoore,power,non_elite,410,3.5366
+IL,Godfrey,power,elite,900,4.0556
+PA,Perkiomenville,power,non_elite,300,2.5
+PA,Tullytown,regular,non_elite,30,5.0
+AB,AB Edmonton,occasional,non_elite,30,3.6667
+NJ,Tabernacle,occasional,non_elite,1800,3.7722
+PA,Garnet Valley,regular,non_elite,1050,3.8762
+PA,Furlong,occasional,elite,50,4.4
+FL,Masaryktown,power,non_elite,350,4.4571
+NJ,Hainesport,occasional,elite,90,4.1111
+PA,Newtown square,power,non_elite,10,2.0
+FL,Tampa Florida,regular,non_elite,70,4.0
+PA,Hulmeville,occasional,elite,10,3.0
+FL,Wimauma,occasional,elite,40,5.0
+CA,Kings Beach,occasional,elite,10,5.0
+PA,Edgmont,power,non_elite,70,3.1429
+PA,Newtown Township,regular,non_elite,20,5.0
+NJ,Gloucester,regular,non_elite,20,1.0
+FL,Land O'lakes,regular,elite,10,3.0
+PA,Pilgrim Gardens,power,non_elite,30,3.3333
+WA,College Place,power,elite,50,4.0
+WA,College Place,power,non_elite,10,5.0

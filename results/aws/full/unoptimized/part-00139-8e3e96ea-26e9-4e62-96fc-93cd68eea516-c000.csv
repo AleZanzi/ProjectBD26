@@ -1,0 +1,35 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Indian Shores,regular,elite,1160,4.1207
+NV,Sparks,occasional,elite,7120,3.9986
+ID,Garden City,regular,non_elite,10160,3.7805
+FL,St Pete Beach,power,non_elite,9790,3.8621
+PA,Wynnewood,power,elite,8970,3.7815
+LA,Belle Chasse,occasional,non_elite,5870,3.7768
+PA,Fairless Hills,regular,elite,520,3.5577
+PA,Abington,power,non_elite,10190,3.3837
+PA,Devon,power,non_elite,3160,3.7848
+PA,Primos,power,non_elite,600,3.5167
+NJ,Willingboro Township,regular,non_elite,370,3.7568
+MO,Jennings,regular,non_elite,200,2.65
+MO,Manchester,regular,elite,360,3.8889
+PA,Sharon Hill,power,non_elite,450,3.1111
+IL,East St Louis,regular,elite,80,3.875
+PA,Perkiomenville,occasional,elite,20,3.0
+MO,St Ann,power,elite,140,3.9286
+PA,Crum Lynne,power,elite,100,3.5
+PA,Upper Southampton Township,regular,non_elite,40,4.75
+PA,Gwynedd,power,non_elite,780,3.8205
+IL,Fairmont City,occasional,non_elite,480,3.875
+IL,Pontoon Beach,regular,non_elite,330,2.6667
+PA,Aston,occasional,elite,70,3.7143
+IL,Washington Park,regular,non_elite,160,3.3125
+TN,Belle Meade,regular,elite,80,4.375
+LA,Algiers,occasional,non_elite,200,1.05
+NJ,Pennsville Township,occasional,non_elite,560,4.2321
+PA,Gradyville,occasional,non_elite,60,2.0
+FL,Hillsborough,power,non_elite,10,5.0
+IL,Scott Afb,occasional,non_elite,20,3.0
+AZ,Picture Rocks,power,non_elite,10,5.0
+AZ,Green Valle,occasional,non_elite,80,3.125
+PA,WEST CHESTER,occasional,non_elite,230,3.3043
+PA,clifton heights,occasional,non_elite,20,1.0

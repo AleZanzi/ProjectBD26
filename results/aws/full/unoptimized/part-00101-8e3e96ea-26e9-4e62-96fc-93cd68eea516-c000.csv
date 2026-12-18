@@ -1,0 +1,28 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Somerdale,occasional,elite,80,4.25
+IN,Fishers,occasional,elite,1580,4.1709
+PA,Southampton,power,elite,6730,3.8871
+PA,Springfield,regular,elite,950,3.6421
+IN,New Palestine,power,elite,820,4.0854
+MO,Sunset Hills,occasional,elite,20,2.0
+NJ,Delanco,power,elite,100,4.5
+PA,Pipersville,regular,elite,40,3.75
+FL,Palm Harbor,occasional,elite,1000,4.06
+NJ,Waterford Works,regular,non_elite,220,4.2273
+AB,St Albert,regular,elite,140,4.2143
+MO,Afton,power,elite,220,4.2273
+NJ,Pennington,regular,non_elite,320,3.875
+PA,Brookhaven,regular,elite,110,4.0
+FL,Belleair Blf,occasional,non_elite,830,2.7711
+FL,Crystal Springs,occasional,non_elite,10,1.0
+IL,Fairview Hts.,occasional,elite,20,3.0
+PA,Center Square,regular,elite,10,4.0
+IN,Lebanon,occasional,non_elite,220,3.2273
+NJ,Mt. Laurel,regular,elite,300,3.8333
+NJ,Oaklyn,regular,elite,70,4.4286
+FL,Apopka,occasional,non_elite,50,2.4
+PA,Lower Merion,regular,elite,10,4.0
+TX,Mount Juliet,regular,non_elite,10,5.0
+FL,Land O'Lakes,regular,elite,10,4.0
+IN,Whiteland,occasional,elite,10,4.0
+FL,Clearwater/ Countryside,occasional,non_elite,1320,4.3333

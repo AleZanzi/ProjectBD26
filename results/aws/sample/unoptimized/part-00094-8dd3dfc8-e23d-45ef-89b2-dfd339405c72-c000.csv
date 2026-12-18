@@ -1,0 +1,10 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Gibsonton,regular,non_elite,3,3.3333
+TN,Franklin,power,non_elite,83,3.759
+PA,Richboro,occasional,non_elite,4,3.5
+PA,Wynnewood,occasional,elite,1,5.0
+TN,White House,occasional,non_elite,3,3.0
+PA,LOWER PROVIDENCE,power,elite,1,4.0
+FL,Sun City Center,power,non_elite,2,2.0
+PA,Harleysville,power,elite,2,4.0
+LA,St. Rose,occasional,non_elite,1,5.0

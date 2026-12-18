@@ -1,0 +1,10 @@
+state,city,band,elite_status,num_reviews,avg_stars
+DE,Wilmington,occasional,non_elite,153,3.2941
+FL,Saint Petersburg,regular,non_elite,156,3.7564
+DE,New Castle,occasional,non_elite,25,2.96
+PA,Lansdowne,power,elite,5,4.0
+FL,Tampa Bay,power,elite,7,4.7143
+FL,Hernando Beach,power,elite,1,4.0
+IL,Alton,occasional,non_elite,16,4.625
+PA,Feasterville-Trevose,power,elite,3,3.0
+PA,Chester,occasional,non_elite,11,2.2727

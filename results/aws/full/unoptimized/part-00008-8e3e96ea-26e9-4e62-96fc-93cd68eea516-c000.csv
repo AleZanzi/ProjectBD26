@@ -1,0 +1,28 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Creve Coeur,occasional,non_elite,39050,3.4046
+IN,Carmel,occasional,non_elite,141470,3.4801
+FL,Seminole,power,elite,15260,4.0138
+NJ,Woolwich Twp,power,non_elite,210,3.0476
+IN,Danville,power,elite,670,4.1493
+NJ,Voorhees,occasional,non_elite,29690,3.3395
+FL,Lithia,occasional,non_elite,6350,3.4079
+IN,McCordsville,regular,non_elite,2900,4.0241
+AZ,Green Valley,power,elite,2960,3.6689
+MO,Webster Groves,occasional,elite,260,4.1923
+FL,South Pasadena,regular,non_elite,5720,3.7867
+NJ,Blackwood,regular,elite,170,3.4706
+PA,Wrightstown,power,elite,430,4.3721
+MO,Warson Woods,power,non_elite,290,3.1724
+PA,Worcester,power,elite,140,3.2143
+PA,Kulpsville,regular,elite,110,3.8182
+PA,Sassamansville,occasional,non_elite,150,2.8667
+NJ,Stone Harbor,power,elite,10,1.0
+PA,Philly,power,elite,50,3.8
+AB,Staint Albert,occasional,non_elite,30,1.3333
+TN,nashville,occasional,non_elite,50,4.6
+PA,ARDMORE,regular,non_elite,10,1.0
+TN,Lavergne,occasional,non_elite,60,1.8333
+CA,Santa Barbara & Ventura Counties,regular,non_elite,60,3.0
+NJ,Woolwich Twp.,power,non_elite,10,4.0
+MO,West Alton,power,elite,10,5.0
+MO,West Alton,power,non_elite,10,4.0

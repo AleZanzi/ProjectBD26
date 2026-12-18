@@ -1,0 +1,40 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Horsham,power,non_elite,15820,3.4671
+NJ,Turnersville,power,elite,3210,3.7196
+PA,Glenside,regular,elite,440,3.9318
+PA,Harleysville,power,non_elite,5450,3.7761
+MO,St Louis,regular,non_elite,56900,3.9482
+MO,Ferguson,occasional,elite,150,4.2667
+NJ,Woodbury,power,elite,5940,3.7172
+NJ,Burlington Township,power,non_elite,280,2.2857
+NJ,Elmer,regular,non_elite,850,3.7176
+IN,Indianpolis,occasional,non_elite,680,2.5
+MO,St. Charles,occasional,non_elite,24510,3.3607
+FL,Tierra Verde,power,elite,3100,4.3258
+IN,Castleton,occasional,non_elite,1000,3.08
+NJ,Swedesboro,occasional,elite,280,4.3214
+TN,Mt. Juliet,regular,non_elite,6350,3.5606
+IN,Mooresville,regular,elite,420,4.0952
+PA,Rockledge,power,non_elite,940,3.7979
+PA,Boothwyn,power,non_elite,1710,3.5439
+IL,Millstadt,regular,elite,50,4.2
+PA,Red Hill,regular,non_elite,170,4.5294
+NV,Sun Valley,occasional,non_elite,4060,3.3054
+IN,Mccordsville,regular,non_elite,210,4.2381
+CA,West Hill,regular,non_elite,20,5.0
+MO,St.  Charles,occasional,non_elite,330,4.9394
+DE,Pike Creek,power,elite,160,3.3125
+NJ,Hilltop,occasional,non_elite,100,4.6
+FL,Tampa Palms,power,non_elite,650,3.9692
+FL,wesley chapel,power,non_elite,10,5.0
+PA,Pottsgrove,power,non_elite,120,2.9167
+AZ,Rillito,power,elite,30,5.0
+NJ,Winslow Township,regular,non_elite,270,3.5926
+PA,Skippack Village,power,non_elite,740,3.7027
+LA,Bywater,regular,elite,30,3.6667
+TN,Nixa,occasional,non_elite,240,2.2917
+FL,Redingtn Shores,power,non_elite,20,3.5
+NJ,DELRAN,occasional,elite,20,5.0
+NJ,Haddon township,occasional,non_elite,20,1.0
+ID,East Boise,regular,elite,30,2.0
+PA,Chichester,power,elite,80,3.75

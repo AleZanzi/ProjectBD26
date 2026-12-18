@@ -1,0 +1,41 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Clearwater Beach,power,non_elite,16160,3.7754
+NV,Reno,occasional,elite,63270,3.847
+FL,Saint Petersburg,power,non_elite,116840,3.8437
+PA,Plymouth Meeting,occasional,non_elite,28840,2.9639
+NJ,Woolwich Twp,occasional,elite,40,3.5
+PA,Levittown,power,non_elite,12160,3.4194
+LA,Jefferson,power,non_elite,3670,3.4441
+AZ,Sahuarita,occasional,non_elite,8750,3.144
+FL,Temple Terrace,power,non_elite,6050,3.7174
+IL,OFallon,regular,elite,30,3.0
+LA,Saint Rose,occasional,non_elite,1410,3.4468
+TN,Bellevue,power,elite,1630,3.5951
+TN,Smyrna,occasional,elite,840,3.6905
+NJ,Westmont,power,elite,4670,3.7987
+PA,Skippack,occasional,non_elite,6800,3.5956
+NJ,Stratford,occasional,non_elite,3550,3.431
+DE,Christiana,occasional,elite,50,3.4
+NJ,Oaklyn,power,non_elite,1730,3.9595
+NJ,Erial,power,elite,60,3.3333
+FL,Pasadena,regular,non_elite,130,2.2308
+PA,Roslyn,occasional,non_elite,1280,2.9531
+NJ,Oldmans Township,regular,non_elite,10,3.0
+NJ,Hilltop,power,elite,50,4.4
+NJ,Eastampton Township,occasional,non_elite,1040,3.6442
+NJ,Mt. Laurel,occasional,elite,20,4.0
+PA,Unionville,occasional,non_elite,760,3.4474
+PA,Lower Southampton,power,non_elite,10,5.0
+NJ,Florence,power,non_elite,310,3.3226
+PA,Jeffersonville,regular,non_elite,380,3.2895
+PA,NORTH WALES,power,elite,90,3.7778
+AB,Eaux Claires,power,elite,30,2.3333
+FL,S.Pasadena,power,elite,50,2.2
+NJ,Florence Township,occasional,non_elite,220,2.5455
+TN,Goodletsville,occasional,non_elite,660,3.8636
+DE,Aston,occasional,elite,20,4.5
+PA,New Berlinville,power,non_elite,10,4.0
+NJ,Hatboro,regular,non_elite,30,5.0
+PA,WILLOW GROVE,power,non_elite,70,1.8571
+MO,MANCHESTER,occasional,non_elite,70,2.1429
+NJ,Pennsville Township,occasional,elite,10,5.0

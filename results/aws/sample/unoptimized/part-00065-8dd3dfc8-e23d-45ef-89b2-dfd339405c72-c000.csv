@@ -1,0 +1,10 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Spring City,occasional,non_elite,3,2.3333
+PA,Chadds Ford,regular,non_elite,8,4.0
+IL,O'Fallon,power,non_elite,2,3.0
+PA,Willow Grove,regular,non_elite,22,3.2727
+FL,Lutz,regular,elite,2,4.0
+PA,West Chester,power,elite,8,3.5
+PA,Berwyn,power,non_elite,11,4.0909
+FL,Land O' Lakes,regular,non_elite,11,3.9091
+ID,Eagle,power,non_elite,2,2.5

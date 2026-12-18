@@ -1,0 +1,15 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Norristown,power,non_elite,17,3.8824
+FL,New Port Richey,regular,non_elite,26,3.5769
+MO,St Louis,power,elite,36,4.2778
+ID,Eagle,occasional,non_elite,22,2.9545
+PA,New Hope,power,elite,6,3.5
+PA,Doylestown,power,non_elite,5,4.6
+LA,Jefferson,power,elite,6,4.8333
+MO,Olivette,regular,non_elite,2,3.0
+NJ,Mantua,regular,non_elite,2,1.5
+PA,Maple Glen,power,non_elite,1,2.0
+IL,Freeburg,occasional,non_elite,3,3.3333
+FL,Brandon,regular,elite,2,5.0
+FL,Brandon,occasional,elite,1,4.0
+PA,Flourtown,power,elite,2,4.5

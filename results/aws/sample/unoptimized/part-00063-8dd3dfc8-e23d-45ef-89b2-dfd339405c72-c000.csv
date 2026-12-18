@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,New Port Richey,power,elite,95,3.3053
+IN,Avon,power,non_elite,17,3.2941
+MO,Crestwood,regular,non_elite,2,5.0
+PA,Folcroft,regular,non_elite,4,5.0
+PA,King of Prussia,regular,non_elite,40,3.4
+LA,Terrytown,regular,non_elite,5,4.0
+PA,Washington,occasional,non_elite,1,5.0
+PA,Norristown,regular,elite,1,5.0
+FL,St Petersburg,occasional,elite,3,2.6667
+PA,Chester,power,elite,2,3.5
+NJ,Clayton,power,elite,2,5.0

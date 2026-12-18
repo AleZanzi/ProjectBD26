@@ -1,0 +1,30 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IL,Glen Carbon,occasional,non_elite,6110,3.0507
+PA,New Hope,occasional,elite,2630,4.0038
+PA,Feasterville-Trevose,occasional,non_elite,8450,3.5219
+PA,Lederach,regular,non_elite,310,3.871
+IL,Swansea,regular,non_elite,2860,3.7238
+PA,Berwyn,power,elite,6790,3.9013
+PA,Fort Washington,power,elite,3610,3.9806
+PA,Fort Washington,occasional,elite,580,3.8276
+FL,St Pete Beach,occasional,elite,1890,4.1481
+NJ,Paulsboro,regular,non_elite,720,3.3056
+MO,Frontenac,occasional,non_elite,5290,3.5822
+IL,OFallon,regular,non_elite,10,1.0
+TN,Donelson,regular,non_elite,150,2.2667
+FL,RIVERVIEW,power,elite,150,3.2
+NJ,Pennington,occasional,non_elite,1730,3.0405
+FL,Saint Petersburg Beach,power,non_elite,40,3.25
+FL,Pasco,power,non_elite,10,5.0
+NJ,Cinnaminson,occasional,elite,180,4.0556
+PA,Warwick,occasional,non_elite,60,5.0
+NJ,Stone Harbor,regular,non_elite,10,5.0
+FL,Saintt Petersburg,regular,non_elite,40,4.25
+PA,Landsale,power,non_elite,30,3.3333
+MO,St. Ann,regular,elite,50,3.6
+NJ,Chesilhurst,power,elite,90,3.8889
+NJ,Haddon township,power,elite,20,2.5
+CA,Santa Ynez,power,non_elite,20,5.0
+AZ,Picture Rocks,power,elite,20,4.5
+MO,SAINT LOUIS AP,power,non_elite,40,2.0
+NJ,North Maple Shade,regular,non_elite,30,2.6667

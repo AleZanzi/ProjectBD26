@@ -1,0 +1,37 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Horsham,regular,non_elite,20710,3.6717
+PA,Lahaska,power,elite,3390,3.8171
+DE,Wilmington,regular,elite,10180,3.8939
+NJ,Moorestown,power,elite,13160,3.9005
+ID,Garden City,occasional,non_elite,19850,3.8358
+NJ,Mount Ephraim,regular,elite,100,4.3
+NJ,Had Twp,power,non_elite,40,5.0
+NJ,Pennsville,power,elite,680,3.8235
+PA,Marcus Hook,occasional,elite,20,5.0
+PA,Eagleville,occasional,elite,60,4.6667
+PA,Gladwyne,power,non_elite,270,4.0
+AZ,Cortaro,occasional,non_elite,100,3.7
+PA,Sharon Hill,regular,non_elite,550,3.5091
+NV,Virginia City,regular,non_elite,1850,4.1405
+NJ,Medford Lakes,occasional,elite,10,4.0
+IN,Fortville,regular,non_elite,90,2.4444
+FL,Masaryktown,regular,non_elite,490,4.2449
+PA,Lower Gwynedd Township,regular,non_elite,120,4.0833
+PA,Phila,regular,elite,20,3.0
+PA,Cedars,occasional,non_elite,1650,4.1818
+PA,Ivyland,regular,elite,30,4.6667
+LA,Saint Rose,occasional,elite,50,4.2
+MO,St Louis County,occasional,non_elite,690,3.8406
+PA,CONSHOHOCKEN,power,non_elite,30,3.3333
+FL,Redingtn Shor,power,non_elite,530,3.9623
+PA,Bensalem Township,power,elite,160,4.0625
+FL,University Park,regular,non_elite,30,5.0
+ID,MERIDIAN,occasional,non_elite,70,5.0
+PA,Norwood,regular,elite,40,4.0
+PA,Haverton,power,elite,60,3.8333
+PA,West Bradford Township,occasional,non_elite,160,2.9375
+AZ,Arizona,regular,non_elite,20,5.0
+FL,Bellair,occasional,non_elite,20,5.0
+NV,Fernley,power,elite,40,5.0
+FL,Pass-a-Grille Beach,occasional,elite,30,4.0
+FL,Redingtn Shor,occasional,elite,40,4.0

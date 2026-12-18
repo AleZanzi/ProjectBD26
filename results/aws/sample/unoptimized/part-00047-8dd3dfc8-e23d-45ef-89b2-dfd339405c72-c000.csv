@@ -1,0 +1,19 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AB,St Albert,occasional,non_elite,7,3.5714
+IN,Greenwood,regular,non_elite,24,3.7083
+MO,Clayton,power,non_elite,29,3.8276
+LA,Chalmette,power,elite,7,4.1429
+IN,Fishers,regular,non_elite,58,3.7069
+IL,Collinsville,regular,non_elite,11,4.0909
+LA,Harvey,occasional,non_elite,20,3.35
+FL,Dunedin,power,non_elite,22,4.3636
+TN,Nolensville,occasional,non_elite,10,3.5
+FL,Belleair Bluffs,occasional,non_elite,3,2.6667
+FL,Temple Terrace,power,elite,7,3.8571
+PA,Hatboro,occasional,non_elite,8,2.375
+FL,MacDill AFB,power,elite,1,3.0
+MO,Bridgeton,power,elite,4,3.5
+PA,Brookhaven,regular,non_elite,1,5.0
+MO,Town And Country,power,elite,1,4.0
+NJ,Trenton,regular,elite,6,4.8333
+TN,White House,regular,non_elite,3,2.6667

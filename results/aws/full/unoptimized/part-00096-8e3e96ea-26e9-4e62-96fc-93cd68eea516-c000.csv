@@ -1,0 +1,39 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Plainfield,occasional,non_elite,34320,3.0507
+FL,Zephyrhills,occasional,non_elite,15100,3.796
+PA,Blue Bell,power,non_elite,14940,3.5341
+FL,St. Pete Beach,occasional,non_elite,98870,3.7592
+NJ,Hammonton,regular,non_elite,1370,3.9124
+PA,Croydon,occasional,non_elite,3960,3.7172
+PA,Trevose,power,non_elite,3480,3.5029
+PA,Silverdale,occasional,non_elite,480,3.1875
+NJ,Maple Shade Township,occasional,elite,40,4.25
+MO,St. Charles,occasional,elite,560,3.8571
+TN,White House,power,elite,1180,3.9915
+MO,Affton,regular,elite,80,4.5
+PA,Westtown,occasional,non_elite,160,5.0
+TN,NASHVILLE,occasional,non_elite,450,2.4667
+MO,St. Loius,occasional,non_elite,180,3.6111
+IN,Southport,regular,elite,60,3.8333
+MO,Mehlville,power,non_elite,100,3.8
+NJ,Hilltop,power,non_elite,70,5.0
+FL,Tampa Palms,regular,elite,70,3.2857
+PA,Darby,regular,elite,10,5.0
+DE,Wilmington Manor,power,non_elite,70,5.0
+FL,NEW PORT RICHEY,regular,non_elite,30,3.0
+MO,Sullivan,occasional,non_elite,190,3.1579
+LA,Metarie,occasional,elite,50,3.4
+FL,Terra Ceia,power,elite,50,4.2
+NJ,South Burlington,power,non_elite,10,1.0
+PA,West Point,occasional,non_elite,650,3.8615
+FL,Dunnellon,occasional,non_elite,90,4.5556
+IN,Camby,occasional,elite,30,4.6667
+FL,LITHIA,power,elite,40,4.5
+DE,Aston,occasional,non_elite,70,4.4286
+PA,Upper Pottsgrove,power,elite,30,3.6667
+TN,View,occasional,non_elite,140,3.6429
+TN,View,power,non_elite,10,2.0
+NJ,DELRAN,power,non_elite,160,4.1875
+PA,Fairmount Park,occasional,non_elite,40,1.0
+NV,VC Highlands,regular,non_elite,40,4.75
+MO,Town & County,power,non_elite,10,4.0

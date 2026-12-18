@@ -1,0 +1,5 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Brandon,power,elite,41,3.7317
+FL,Zephyrhills,regular,non_elite,6,4.1667
+PA,Perkiomenville,power,non_elite,1,5.0
+IL,Godfrey,power,elite,1,5.0

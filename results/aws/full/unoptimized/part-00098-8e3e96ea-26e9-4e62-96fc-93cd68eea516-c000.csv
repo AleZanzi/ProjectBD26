@@ -1,0 +1,38 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Bridgeport,power,non_elite,3790,3.8364
+IL,Alton,power,non_elite,3690,3.8509
+FL,Dover,power,non_elite,380,3.2105
+MO,Rock Hill,occasional,non_elite,2200,3.3545
+NJ,Pennsauken,regular,non_elite,7700,3.5948
+NJ,Maple Shade,power,non_elite,10460,3.4685
+PA,Newtown,regular,elite,1560,4.0513
+PA,Coatesville,occasional,non_elite,2550,2.749
+TN,Madison,occasional,non_elite,30300,3.2287
+FL,Safety Harbor,regular,elite,1130,4.4071
+FL,lutz,occasional,non_elite,80,3.875
+LA,Westwego,occasional,non_elite,8310,4.2395
+PA,Lafayette Hill,power,non_elite,5480,3.7755
+NJ,Thorofare,regular,non_elite,830,3.759
+MO,Creve Coeur,occasional,elite,610,4.0656
+PA,Worcester,occasional,non_elite,490,3.2857
+PA,Kulpsville,power,elite,520,3.8462
+FL,RIVERVIEW,occasional,non_elite,150,1.7333
+CA,West Hill,power,non_elite,10,5.0
+PA,Line Lexington,occasional,non_elite,860,2.2558
+LA,Violet,regular,elite,10,4.0
+CA,Santa  Barbara,occasional,non_elite,620,4.0484
+LA,Belle Chasse,regular,elite,410,4.0732
+AZ,Casa Adobes,power,elite,200,3.35
+PA,Trappe,power,non_elite,1140,3.7807
+FL,Wesley chapel,power,non_elite,20,2.0
+PA,PHILA,regular,non_elite,210,3.8095
+PA,Wycombe,regular,non_elite,230,3.6522
+FL,S Pasadena,regular,elite,10,5.0
+PA,Delaware County,regular,non_elite,40,5.0
+MO,ST LOUIS,occasional,elite,20,4.0
+PA,Fairless,occasional,non_elite,10,1.0
+IN,Bargersville,power,non_elite,60,4.1667
+NV,Spark,occasional,non_elite,40,5.0
+NJ,New Jersey,occasional,non_elite,30,2.3333
+PA,North Coventry Township,power,elite,10,4.0
+PA,Newtown Sq.,occasional,non_elite,20,5.0

@@ -1,0 +1,38 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NV,Sparks,power,non_elite,117840,3.5928
+ID,Meridian,power,non_elite,39220,3.5691
+PA,Feasterville-Trevose,power,non_elite,2820,3.5603
+NJ,Hopewell Township,occasional,elite,20,4.5
+PA,Levittown,power,elite,7070,3.9165
+AZ,Oro Valley,regular,elite,2220,4.0856
+PA,Holmes,power,non_elite,1530,3.2222
+NJ,Hi-Nella,occasional,non_elite,150,3.4667
+DE,Claymont,power,elite,2210,3.8914
+FL,Belleair Bluffs,occasional,elite,100,4.3
+TN,Ashland City,regular,non_elite,1760,3.392
+NJ,Oaklyn,occasional,non_elite,3560,3.6039
+LA,Jefferson,occasional,elite,110,4.2727
+NJ,Thorofare,power,elite,640,3.7344
+LA,Marrero,occasional,elite,660,4.3788
+FL,Ste C,power,elite,10,5.0
+PA,St. Davids,power,non_elite,650,3.7077
+FL,SEMINOLE,occasional,non_elite,20,3.0
+TN,goodlettsville,occasional,non_elite,220,2.5455
+PA,Saint Peters,power,non_elite,220,3.7273
+FL,"Palm Harbor, FL",power,elite,30,4.3333
+FL,Tarpon springs,occasional,elite,80,4.5
+IN,Cumberland,occasional,non_elite,90,3.0
+PA,E. Norristown,occasional,non_elite,120,3.0833
+PA,Philadephia,power,non_elite,480,2.5417
+MO,Twin oaks,regular,non_elite,10,5.0
+NJ,Roebling,power,elite,60,4.5
+FL,NEW PRT RCHY,power,non_elite,10,5.0
+PA,Collingdale,regular,elite,10,5.0
+FL,Sun City,regular,non_elite,80,2.25
+FL,Sun City,regular,elite,10,3.0
+NV,Sparks NV,regular,elite,10,5.0
+NJ,Riverton,regular,elite,50,4.2
+SD,Tampa,regular,non_elite,110,4.2727
+NJ,South Cinnaminson,power,non_elite,150,3.3333
+ID,Nampa,regular,elite,10,4.0
+NJ,Crosswicks,power,elite,10,2.0

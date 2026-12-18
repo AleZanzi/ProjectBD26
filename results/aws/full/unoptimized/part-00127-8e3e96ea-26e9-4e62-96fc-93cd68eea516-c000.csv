@@ -1,0 +1,36 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Hudson,occasional,non_elite,21600,3.2611
+CA,Santa Barbara,occasional,elite,116150,4.1134
+IL,Collinsville,occasional,elite,530,3.7925
+LA,Kenner,occasional,elite,5640,3.2784
+FL,Port Richey,occasional,non_elite,31620,3.3884
+MO,St Louis,power,non_elite,31020,3.8591
+PA,Fairless Hills,power,non_elite,6670,3.2219
+FL,North Redington Beach,regular,elite,910,3.967
+DE,Claymont,power,non_elite,2310,3.329
+NJ,Willingboro Township,occasional,non_elite,680,3.2647
+PA,Souderton,regular,elite,170,4.4706
+NJ,Riverton,regular,non_elite,1530,3.8824
+NJ,Titusville,regular,non_elite,760,3.5395
+PA,Wallingford,power,elite,150,4.6
+PA,Crum Lynne,regular,non_elite,180,3.4444
+DE,Greenville,power,elite,660,3.697
+PA,Gwynedd Valley,power,elite,190,4.3158
+PA,Line Lexington,regular,non_elite,490,3.2857
+NJ,Lawrence Township,power,elite,360,3.9722
+PA,Sumneytown,occasional,elite,10,5.0
+NJ,Freehold,power,non_elite,10,4.0
+DE,Monchanin,occasional,non_elite,70,3.7143
+FL,St Petersurg,power,elite,20,3.0
+ID,boise,occasional,non_elite,180,5.0
+MO,Kimmiswick,occasional,non_elite,20,1.0
+PA,erdenheim,regular,non_elite,120,4.0833
+NV,SPARKS,occasional,non_elite,50,5.0
+NJ,Paulsboro,occasional,elite,20,5.0
+PA,New Berlinville,occasional,non_elite,50,3.0
+NJ,Mt. Ephraim,power,elite,10,4.0
+TN,DONELSON,occasional,non_elite,120,1.5833
+FL,Bellair,regular,non_elite,40,4.75
+FL,Greater Carrollwood,regular,non_elite,50,5.0
+PA,Wallingford,regular,elite,10,5.0
+NJ,Berlin Boro,power,elite,10,1.0

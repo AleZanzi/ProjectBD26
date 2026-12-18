@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Largo,occasional,non_elite,80,4.15
+TN,Hermitage,power,elite,14,3.5
+FL,Tampa Bay,regular,non_elite,7,4.4286
+PA,Drexel Hill,power,non_elite,6,3.3333
+NJ,Medford,power,non_elite,11,3.9091
+FL,Thonotosassa,occasional,non_elite,2,5.0
+FL,Clearwater Beach,occasional,elite,6,4.0
+DE,Hockessin,power,elite,1,4.0
+PA,Middletown,regular,non_elite,1,2.0
+LA,Terrytown,regular,elite,1,3.0

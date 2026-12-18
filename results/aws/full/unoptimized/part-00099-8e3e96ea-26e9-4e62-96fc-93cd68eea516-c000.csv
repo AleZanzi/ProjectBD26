@@ -1,0 +1,27 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Temple Terrace,regular,non_elite,11780,3.6537
+MO,Brentwood,regular,elite,870,4.1149
+PA,Feasterville-Trevose,regular,non_elite,5460,3.9725
+FL,Port Richey,regular,non_elite,19980,3.505
+LA,Terrytown,power,elite,3520,4.0653
+PA,Media,power,elite,25830,3.8366
+NJ,Elmer,power,elite,260,3.8462
+PA,Newportville,power,non_elite,260,4.1154
+DE,Christiana,power,non_elite,660,3.2273
+IL,East St Louis,power,elite,200,4.1
+FL,Odessa,occasional,elite,100,4.2
+NJ,Cherry Hil,power,non_elite,20,3.0
+DE,Pike Creek,occasional,non_elite,1180,3.7542
+PA,Bensalem. Pa,regular,elite,10,5.0
+FL,Land o Lakes,regular,non_elite,160,4.0625
+NJ,Mt Holly,power,elite,40,4.0
+IN,Boone,occasional,non_elite,10,1.0
+PA,Philiadelphia,regular,non_elite,20,2.5
+TN,Inglewood,power,elite,20,3.0
+IL,Fairview Hts,regular,elite,10,5.0
+CA,Real Goleta,regular,non_elite,50,2.6
+PA,Middletown,power,non_elite,250,2.72
+IN,Indiana,regular,non_elite,90,2.1111
+FL,Pass-a-Grille Beach,regular,non_elite,270,4.7407
+AB,EdMonton,occasional,non_elite,190,3.2632
+PA,UPPER MORELAND,power,elite,100,3.9

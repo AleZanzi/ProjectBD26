@@ -1,0 +1,9 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AZ,Tucson,occasional,elite,27,3.8148
+PA,Flourtown,regular,non_elite,9,2.7778
+PA,Ardmore,occasional,elite,1,1.0
+NJ,Hainesport,power,non_elite,3,5.0
+NJ,Riverside,regular,elite,1,4.0
+PA,Souderton,power,non_elite,2,3.5
+PA,Dublin,regular,non_elite,1,1.0
+NJ,Washington Twp,regular,non_elite,1,5.0

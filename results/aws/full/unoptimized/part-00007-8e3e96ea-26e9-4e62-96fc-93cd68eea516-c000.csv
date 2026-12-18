@@ -1,0 +1,37 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Ambler,power,non_elite,17570,3.8184
+PA,Brookhaven,power,elite,2090,3.6268
+TN,Smyrna,occasional,non_elite,48430,3.3448
+MO,Webster Groves,occasional,non_elite,18610,3.8109
+PA,King of Prussia,occasional,elite,2650,3.7396
+FL,Gulfport,regular,non_elite,12440,4.0949
+NJ,Evesham Township,occasional,non_elite,4620,3.6515
+PA,Wyndmoor,occasional,non_elite,2610,4.0
+MO,Overland,occasional,non_elite,3100,2.9452
+NJ,Delanco,regular,elite,30,5.0
+NJ,Mantua,power,elite,750,3.8533
+PA,West Philadelphia,power,elite,20,5.0
+IL,Sauget,regular,non_elite,240,3.4583
+NJ,Gibbsboro,regular,non_elite,1200,3.7
+PA,East Norriton,regular,elite,510,4.0392
+NJ,Pittsgrove,power,elite,160,3.875
+NV,Sun Valley,power,elite,1170,3.8718
+MO,Olivette,regular,elite,180,4.2222
+FL,Town n Country,regular,non_elite,90,4.8889
+DE,Montchanin,occasional,elite,30,4.3333
+FL,University Park,occasional,non_elite,70,3.7143
+IN,Pleasant Township,power,elite,110,4.1818
+PA,Cedars,occasional,elite,30,5.0
+PA,PHILA,power,non_elite,220,3.5
+PA,Wrightstown,power,non_elite,540,4.2407
+FL,Brooksville,power,non_elite,10,5.0
+AZ,Corona de Tucson,power,non_elite,10,5.0
+PA,Elverson,regular,non_elite,70,2.5714
+FL,Crystal Beach,regular,non_elite,60,5.0
+NJ,DELRAN,regular,non_elite,120,4.8333
+PA,Barto,regular,non_elite,20,1.0
+CA,Reno,power,non_elite,20,5.0
+LA,St. Rose,regular,elite,130,3.7692
+PA,Perkiomenville,regular,elite,10,5.0
+PA,Kirklyn,regular,non_elite,40,2.0
+WA,College Place,occasional,non_elite,40,4.0

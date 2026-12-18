@@ -1,0 +1,34 @@
+state,city,band,elite_status,num_reviews,avg_stars
+LA,New Orleans,occasional,non_elite,2867180,3.8945
+FL,Indian Rocks Beach,regular,elite,3440,4.2064
+MO,Bridgeton,occasional,non_elite,21120,2.8655
+IN,Danville,occasional,non_elite,560,3.6429
+PA,Buckingham,occasional,non_elite,2730,3.5421
+FL,Pinellas Park,regular,elite,3140,3.9745
+PA,Collingdale,occasional,non_elite,1980,3.3081
+PA,Warminster,power,elite,6990,3.7969
+TN,Hendersonville,regular,elite,2280,3.9298
+FL,Valrico,power,elite,9650,3.8964
+FL,Valrico,power,non_elite,11560,3.8166
+TN,Lebanon,regular,non_elite,600,3.3167
+FL,South Pasadena,power,non_elite,3100,3.6613
+TN,Donelson,power,elite,50,3.0
+IL,Ofallon,power,elite,10,1.0
+PA,Overbrook,occasional,non_elite,50,5.0
+NJ,Carneys Point,regular,non_elite,280,3.75
+FL,Saint Petersburg Beach,occasional,non_elite,90,4.2222
+FL,Wesley Ccapel,regular,non_elite,20,3.0
+FL,Pinellas park,power,non_elite,40,4.0
+FL,East Tampa,power,elite,180,3.7778
+FL,East Tampa,power,non_elite,110,3.2727
+NJ,Shade,power,elite,10,5.0
+FL,Tampa Florida,occasional,elite,10,1.0
+DE,Monchanin,power,elite,10,4.0
+NJ,Mantua,occasional,elite,10,5.0
+FL,Sun City,power,non_elite,80,3.375
+PA,Fox Street,regular,non_elite,120,4.0833
+TN,Ashland,power,non_elite,40,2.5
+PA,Buckingham Township,power,elite,10,4.0
+NV,Sparks NV,power,non_elite,140,4.9286
+PA,Wayne/Radnor,regular,non_elite,90,3.6667
+ID,BOISE AP,regular,elite,10,3.0

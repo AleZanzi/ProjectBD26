@@ -1,0 +1,33 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Elkins Park,power,elite,7580,4.0488
+FL,Clearwater,regular,elite,20110,4.0443
+NJ,Haddonfield,power,elite,12430,4.0362
+PA,Thorndale,occasional,non_elite,4560,3.0329
+NJ,Collingswood,regular,non_elite,27070,3.9535
+NJ,Brooklawn,regular,non_elite,1180,3.1525
+NJ,Marlton,regular,elite,1920,3.9479
+PA,King Of Prussia,regular,non_elite,19960,3.1212
+FL,lutz,power,non_elite,30,5.0
+MO,Manchester,occasional,elite,50,5.0
+TN,Mt.Juliet,power,non_elite,30,3.3333
+NJ,Cherry Hill,occasional,elite,3230,3.8762
+TN,Nolensville,power,elite,5940,3.9108
+NJ,Grenloch,regular,non_elite,30,3.6667
+NJ,Atco,occasional,non_elite,1530,3.2288
+FL,Belleair,regular,non_elite,120,3.0833
+PA,Aldan,occasional,non_elite,730,3.5342
+PA,Eddystone,regular,non_elite,710,3.4225
+NJ,Erial,power,non_elite,70,4.2857
+PA,Bensalem. Pa,power,non_elite,90,3.8889
+LA,New orleans,occasional,non_elite,100,4.6
+PA,Wales,occasional,non_elite,40,1.25
+TN,Nixa,power,non_elite,40,2.75
+AZ,Corona De Tucson,occasional,elite,10,5.0
+MO,Bellefontaine,power,elite,60,3.6667
+FL,​Lithia,occasional,non_elite,30,1.0
+FL,TAMPA AP,regular,non_elite,20,1.0
+NJ,Deptford Twp,regular,non_elite,10,1.0
+PA,CLIFTON HEIGHTS,power,non_elite,170,2.1765
+PA,Lionville,occasional,elite,10,5.0
+MO,Winchester,occasional,elite,10,2.0
+CA,Cerritos,occasional,non_elite,1260,2.8571

@@ -1,0 +1,36 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Creve Coeur,regular,non_elite,23150,3.4441
+PA,Glen Mills,power,non_elite,16200,3.687
+IL,Alton,regular,elite,830,3.9277
+PA,Lower Southampton Township,regular,non_elite,80,4.375
+NJ,Pennsauken,occasional,non_elite,13110,3.2334
+PA,Feasterville Trevose,regular,non_elite,5150,3.5184
+FL,St Pete Beach,regular,non_elite,22550,3.9366
+PA,Upper Darby,occasional,non_elite,21830,3.383
+NJ,Mount Holly,occasional,non_elite,14840,3.5593
+CA,Montecito,power,non_elite,4310,4.0232
+LA,Westwego,regular,non_elite,3230,3.8978
+MO,High Ridge,power,elite,1580,3.9241
+PA,Eagleville,power,elite,1180,3.9831
+IL,St Louis,power,elite,70,4.5714
+PA,Fairless Hills,occasional,elite,190,3.7368
+IL,Bethalto,power,non_elite,110,2.3636
+PA,Bethel,power,elite,80,3.625
+AZ,tucson,occasional,non_elite,600,3.6333
+IL,East St. Louis,regular,elite,10,5.0
+TN,NASHVILLE,regular,non_elite,320,3.4688
+FL,San Antonio,regular,non_elite,1340,4.2836
+PA,Phonixville,power,non_elite,10,1.0
+PA,New Britain,power,non_elite,400,3.625
+PA,Strafford,power,non_elite,120,1.9167
+MO,Winchester,power,non_elite,250,4.48
+ID,St Boise,regular,non_elite,10,1.0
+AZ,Los Ranchitos,regular,non_elite,10,1.0
+PA,East Lansdowne,occasional,elite,20,5.0
+NJ,Mantua,regular,elite,20,3.5
+NC,Boone,regular,non_elite,10,1.0
+FL,Central Tampa,regular,non_elite,20,5.0
+AB,Sturgeon Couny,regular,non_elite,10,1.0
+PA,YARDLEY,regular,non_elite,60,4.0
+IN,Indiana,occasional,non_elite,70,2.1429
+PA,WEST CHESTER,power,non_elite,150,3.7333

@@ -1,0 +1,36 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Turnersville,occasional,non_elite,15410,2.974
+PA,Ridley Park,power,non_elite,2320,3.6552
+FL,Town 'n' Country,power,elite,180,4.6111
+MO,Kirkwood,power,non_elite,14610,3.629
+FL,Saint Petersburg,occasional,elite,8420,4.1306
+NJ,Mullica Hill,regular,non_elite,5340,3.6367
+PA,Harleysville,regular,non_elite,7440,3.6774
+FL,St. Pete Beach,power,elite,19600,3.9071
+PA,Montgomeryville,power,elite,3460,3.6532
+PA,Southampton,occasional,non_elite,21010,3.6168
+IL,Ofallon,regular,non_elite,40,2.75
+NJ,Bellmawr,power,non_elite,1830,3.6612
+PA,Chadds Ford,occasional,non_elite,18220,3.3161
+NJ,Hamilton,power,non_elite,2230,3.87
+PA,Abington,occasional,non_elite,18270,3.3454
+PA,Upper Chichester,power,elite,180,3.8333
+MO,Town And Country,occasional,non_elite,870,3.8276
+TN,White House,power,non_elite,1590,3.7107
+PA,Blue Bell,occasional,elite,450,3.6667
+NJ,Lumberton,regular,elite,90,2.8889
+NJ,Harrison Township,regular,non_elite,790,3.7848
+IN,Castleton,power,elite,1340,3.709
+CA,Santa  Barbara,regular,elite,70,4.5714
+NJ,Mount Royal,power,non_elite,60,3.6667
+FL,riverview,regular,non_elite,70,4.0
+IN,Mc Cordsville,power,non_elite,20,4.5
+PA,Edgemont,power,elite,10,5.0
+NJ,Upper Pittsgrove,regular,non_elite,20,4.0
+MO,St. Ann,power,elite,310,3.0
+LA,Elmwood,occasional,elite,30,4.3333
+PA,Cheltenham Township,power,non_elite,80,4.75
+MO,St. Louis County,power,elite,380,3.6579
+FL,chicago,occasional,non_elite,30,3.6667
+IN,New Whiteland,power,non_elite,10,1.0
+FL,Redington Shore,power,non_elite,90,3.2222

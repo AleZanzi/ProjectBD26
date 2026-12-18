@@ -1,0 +1,41 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,New Hope,power,elite,16280,3.8182
+PA,Norristown,power,non_elite,25290,3.6785
+FL,New Port Richey,regular,non_elite,43040,3.6708
+FL,Brandon,regular,elite,5980,4.0418
+IN,Greenwood,occasional,elite,820,3.8902
+PA,Lederach,power,elite,160,3.8125
+PA,Doylestown,power,non_elite,27050,3.7017
+LA,Jefferson,power,elite,6070,3.7051
+MO,St Louis,power,elite,55720,4.0312
+ID,Eagle,occasional,non_elite,45870,3.8457
+PA,Maple Glen,power,non_elite,1570,3.6561
+PA,Tylersport,regular,non_elite,20,3.5
+FL,Brandon,occasional,elite,2790,4.0215
+LA,Bridge City,occasional,non_elite,140,3.0714
+MO,Olivette,regular,non_elite,2970,3.734
+AZ,Vail,regular,elite,370,4.2703
+IL,Glen Carbon,regular,elite,100,4.3
+NJ,Mantua,regular,non_elite,1470,3.4558
+PA,Chesterbrook,occasional,non_elite,990,3.2626
+PA,Parkside,occasional,elite,10,5.0
+MO,Earth City,regular,elite,80,3.0
+PA,Flourtown,power,elite,2260,3.3982
+PA,Perkiomenville,regular,non_elite,570,3.3158
+PA,Bridgeport,regular,elite,90,3.1111
+PA,Trainer,power,elite,50,4.6
+IL,Freeburg,occasional,non_elite,610,3.7705
+PA,Trappe,power,elite,650,3.7385
+AZ,Vail,occasional,elite,180,4.1667
+IL,East Alton,regular,non_elite,620,3.8387
+NJ,Flanders,regular,elite,20,3.0
+NJ,Westampton Township,power,non_elite,10,5.0
+MO,saint ann,occasional,non_elite,20,5.0
+AZ,Tuson,regular,non_elite,20,3.0
+PA,Wales,power,elite,30,4.0
+PA,Festerville,power,non_elite,120,4.0
+FL,Crystal Beach,occasional,non_elite,30,5.0
+NJ,Salem,regular,elite,10,5.0
+DE,Trolley Square,occasional,non_elite,180,4.0556
+NV,reno,power,elite,330,4.5758
+PA,langhorne,power,non_elite,40,2.25

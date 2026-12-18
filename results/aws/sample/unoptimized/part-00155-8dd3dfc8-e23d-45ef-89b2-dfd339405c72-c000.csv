@@ -1,0 +1,13 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Clayton,regular,non_elite,1,5.0
+FL,Pinellas Park,occasional,elite,1,5.0
+MO,St. Louis,regular,elite,13,3.5385
+IN,Zionsville,occasional,non_elite,12,3.6667
+FL,Ruskin,power,non_elite,5,4.0
+IN,Brownsburg,power,elite,4,5.0
+NJ,Cherry Hill,regular,elite,10,4.1
+PA,Essington,occasional,elite,1,2.0
+NJ,Winslow Township,occasional,non_elite,1,5.0
+LA,NEW ORLEANS,regular,non_elite,2,5.0
+PA,Southampton,regular,elite,1,5.0
+MO,Lake Saint Louis,occasional,non_elite,1,1.0

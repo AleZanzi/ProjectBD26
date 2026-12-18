@@ -1,0 +1,38 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Monroe Township,power,non_elite,250,3.44
+IN,Carmel,power,elite,135720,4.103
+IN,Avon,power,elite,25140,3.86
+PA,Yardley,power,elite,8260,3.9504
+NJ,Gibbstown,power,elite,190,3.5789
+LA,Marrero,power,non_elite,4370,3.4073
+PA,Dublin,regular,elite,40,3.75
+PA,Skippack,regular,non_elite,5290,3.8015
+TN,Lebanon,power,non_elite,300,3.3
+FL,Dade City,occasional,non_elite,2140,3.2243
+MO,Oakville,power,elite,320,4.1563
+MO,Normandy,power,elite,60,3.6667
+CA,SANTA BARBARA AP,regular,non_elite,20,1.0
+FL,TAMPA,occasional,elite,100,3.5
+AZ,tucson,regular,non_elite,520,3.6923
+NV,Cold Springs,regular,non_elite,200,4.15
+PA,Gradyville,power,elite,70,3.1429
+IN,Greenfield,occasional,non_elite,1750,2.7829
+MA,Boston,occasional,non_elite,80,1.0
+FL,"Land o' Lakes,",occasional,non_elite,70,2.7143
+NJ,Pilesgrove,occasional,non_elite,1340,3.5821
+DE,Wilmington Manor,regular,non_elite,200,4.7
+IN,Noblesville,occasional,elite,20,4.5
+FL,Redington Beach,regular,non_elite,110,4.6364
+NJ,Eastampton Township,regular,non_elite,680,3.7206
+NJ,Roebling,occasional,elite,20,5.0
+NJ,Riverside,occasional,elite,30,5.0
+NJ,Haddon Twp,power,non_elite,130,2.0769
+IL,East Alton,regular,elite,40,4.0
+TX,Mount Juliet,occasional,non_elite,60,5.0
+PA,Yeadon,regular,elite,10,4.0
+NJ,Vincentown,power,elite,600,4.0833
+DE,Winterthur,occasional,non_elite,300,3.7667
+FL,Lakeland,occasional,non_elite,440,2.8409
+PA,Trappe,occasional,elite,20,3.5
+NJ,Woodbury Hts.,regular,non_elite,10,1.0
+FL,Redington Shore,regular,elite,10,4.0

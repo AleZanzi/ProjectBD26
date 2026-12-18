@@ -1,0 +1,8 @@
+state,city,band,elite_status,num_reviews,avg_stars
+CA,Santa Barbara,power,elite,273,4.2271
+FL,Treasure Island,power,elite,9,3.2222
+PA,Collegeville,occasional,non_elite,25,3.64
+NJ,Pedricktown,occasional,non_elite,1,5.0
+PA,Gilbertsville,occasional,non_elite,7,3.5714
+NJ,Maple Shade,regular,elite,1,3.0
+NV,Spanish Springs,power,elite,1,3.0

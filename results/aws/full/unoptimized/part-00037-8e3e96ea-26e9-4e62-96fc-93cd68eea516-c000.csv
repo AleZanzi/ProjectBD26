@@ -1,0 +1,37 @@
+state,city,band,elite_status,num_reviews,avg_stars
+CA,Goleta,occasional,non_elite,229930,3.7189
+DE,Wilmington,power,non_elite,68870,3.6003
+AZ,Oro Valley,power,elite,23920,3.9879
+PA,Buckingham,power,elite,1080,3.9167
+NJ,Evesham Township,power,elite,1760,4.142
+NJ,Had Twp,regular,non_elite,20,3.0
+PA,Jamison,regular,non_elite,3490,3.6963
+MO,Sunset Hills,regular,non_elite,1470,3.068
+PA,West Conshohocken,regular,non_elite,1660,3.9398
+NJ,Burlington,regular,elite,550,3.7818
+PA,Secane,occasional,non_elite,1080,3.5833
+DE,Claymont,occasional,elite,120,3.6667
+IL,O'fallon,occasional,non_elite,2430,3.4321
+TN,Joelton,occasional,non_elite,2320,3.3103
+NJ,Runnemede,regular,elite,570,3.8421
+NJ,Springfield,regular,non_elite,30,2.6667
+PA,Birchrunville,occasional,non_elite,420,4.3333
+NV,Virginia City,power,non_elite,790,3.7595
+PA,Audubon,regular,elite,210,3.7619
+IL,Freeburg,regular,elite,30,3.0
+FL,PINELLAS PARK,occasional,non_elite,200,1.95
+PA,Southwest Philadelphia,power,non_elite,40,3.0
+MO,Valley Park,occasional,elite,310,4.2903
+PA,Chestnut Hill,occasional,non_elite,440,4.6818
+MO,CREVE COEUR,power,non_elite,30,2.3333
+NJ,Haddon,power,non_elite,40,4.0
+PA,Lenni,regular,non_elite,80,4.75
+PA,St. Davids,regular,non_elite,550,2.8545
+MO,Mehville,occasional,non_elite,20,1.0
+FL,saint petersburg,occasional,non_elite,90,4.5556
+PA,LANGHORNE,power,non_elite,200,3.95
+TN,Nixa,regular,non_elite,90,1.6667
+FL,Macdill Afb,occasional,non_elite,80,1.875
+FL,Terra Ceia,occasional,non_elite,80,5.0
+LA,Mississauga,occasional,non_elite,90,4.2222
+NJ,Burlington Township,occasional,elite,10,3.0

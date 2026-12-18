@@ -1,0 +1,26 @@
+state,city,band,elite_status,num_reviews,avg_stars
+TN,Nashville,regular,elite,249360,4.0738
+PA,Wayne,power,non_elite,30080,3.7035
+PA,Souderton,regular,non_elite,8490,4.0141
+AB,Sherwood Park,power,elite,12260,3.8662
+NJ,Sicklerville,regular,non_elite,11340,3.3025
+PA,Newtown Square,occasional,non_elite,22820,3.4505
+PA,Huntingdon Valley,occasional,non_elite,18860,3.6554
+FL,Valrico,regular,elite,560,4.1071
+IL,OFallon,occasional,non_elite,370,2.4865
+NJ,Thorofare,occasional,non_elite,1320,3.1364
+TN,Berry Hill,regular,elite,90,4.0
+MO,Saint Ann,regular,elite,500,3.74
+MO,Sappington,power,non_elite,760,3.7237
+NJ,W. Berlin,power,non_elite,130,2.9231
+TN,Mt  Juliet,regular,non_elite,40,2.5
+DE,Hockessin,regular,elite,310,4.1613
+IN,"Beech Grove,",occasional,non_elite,80,4.5
+TN,Mt Juliet,regular,elite,290,3.7931
+PA,Yeadon,occasional,non_elite,1260,3.254
+IL,East Alton,occasional,non_elite,1000,3.1
+AZ,Catalina Foothills,power,elite,160,5.0
+DE,Monchanin,power,non_elite,10,4.0
+NJ,Mt Ephraim,power,elite,20,4.0
+AB,Downtown,regular,non_elite,10,2.0
+PA,Charlotte,occasional,non_elite,30,2.3333

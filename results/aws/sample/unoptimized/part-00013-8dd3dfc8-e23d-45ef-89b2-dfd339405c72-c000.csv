@@ -1,0 +1,10 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Bensalem,power,elite,17,3.0
+MO,Crestwood,power,elite,1,5.0
+FL,North Redington Beach,regular,non_elite,7,3.1429
+TN,Brentwood,regular,elite,7,3.2857
+MO,Arnold,power,non_elite,13,3.7692
+MO,Clayton,regular,elite,6,4.8333
+PA,Villanova,power,elite,4,4.5
+PA,Folsom,power,elite,1,5.0
+AZ,Sahuarita,regular,non_elite,2,5.0

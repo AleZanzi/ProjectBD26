@@ -1,0 +1,33 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Tampa,power,elite,1027330,3.9909
+FL,Lutz,occasional,non_elite,74080,3.5354
+TN,Goodlettsville,regular,non_elite,10830,3.6584
+PA,Elkins Park,regular,elite,620,4.1452
+NJ,Ewing,power,non_elite,4090,3.4963
+NJ,Haddon Heights,power,non_elite,2060,3.8495
+PA,Havertown,power,elite,13600,3.7559
+PA,Huntingdon Valley,regular,non_elite,13600,3.9118
+PA,Ridley Park,occasional,elite,100,3.2
+NJ,Mt Laurel,power,non_elite,480,3.0833
+NJ,Glassboro,occasional,elite,130,3.3077
+PA,Rutledge,power,non_elite,10,5.0
+NV,Virginia City,power,elite,1830,4.2842
+MO,Sappington,regular,non_elite,1030,3.9806
+TN,Old Hickory,power,non_elite,2370,4.0042
+TN,Rural Hill,power,elite,30,4.6667
+MO,Arnold,occasional,elite,200,4.15
+DE,Christiana,regular,elite,110,3.3636
+PA,RADNOR,power,elite,50,3.8
+NJ,Eastampton Township,regular,elite,50,3.8
+TN,HENDERSONVILLE,power,elite,20,5.0
+MO,Sullivan,regular,elite,30,4.3333
+PA,Green Lane,occasional,non_elite,430,3.8837
+NJ,Haddon Twp,regular,elite,10,1.0
+ID,boise,regular,elite,10,5.0
+NV,sparks,regular,elite,10,5.0
+FL,Hillsborough,regular,non_elite,30,5.0
+FL,Lutz fl,power,non_elite,10,5.0
+NJ,New Jersey,regular,non_elite,30,2.3333
+NJ,North Marlton,regular,non_elite,10,1.0
+FL,St Pete beach,regular,non_elite,20,5.0
+IL,Roxana,occasional,non_elite,60,3.3333

@@ -1,0 +1,34 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Doylestown,regular,non_elite,45470,3.7851
+AB,Edmonton,power,elite,369740,3.826
+PA,Bensalem,regular,non_elite,34410,3.2967
+NJ,Hamilton,occasional,non_elite,14600,3.7897
+PA,Chalfont,occasional,non_elite,12360,3.6197
+MO,Rock Hill,regular,non_elite,1490,3.6644
+NJ,Philadelphia,power,non_elite,20,4.0
+TN,Antioch,occasional,elite,650,3.9077
+FL,Trinity,regular,non_elite,10430,3.8562
+PA,Abington,regular,non_elite,14740,3.5563
+NJ,Edgewater Park,occasional,elite,20,3.0
+MO,Saint John,occasional,non_elite,160,1.9375
+FL,Saint Pete Beach,power,non_elite,3930,3.9135
+FL,Treasure Is,occasional,non_elite,980,3.5204
+PA,Hilltown,occasional,non_elite,210,4.1905
+IN,Wanamaker,regular,elite,10,5.0
+PA,Linwood,occasional,non_elite,240,2.2917
+PA,Radnor,power,elite,2860,3.8566
+MO,SAINT LOUIS,power,non_elite,30,2.3333
+PA,Solebury,regular,non_elite,80,3.5
+PA,Concordville,power,non_elite,340,2.4412
+PA,Washington Crossing,power,non_elite,720,3.9028
+PA,Holmes,occasional,elite,30,4.6667
+IL,Fairmont City,power,non_elite,210,3.5714
+PA,Glenoldan,occasional,non_elite,270,4.4444
+FL,Brooksville,regular,elite,20,5.0
+PA,Abington Township,occasional,non_elite,670,3.6866
+LA,Covington,power,non_elite,10,5.0
+FL,St. Leo,occasional,non_elite,550,3.8182
+FL,ST. PETE BEACH,regular,elite,30,4.0
+NJ,Titusville,regular,elite,120,3.5
+PA,Yardley Boro,power,non_elite,20,5.0
+FL,BRANDON,occasional,non_elite,200,1.8

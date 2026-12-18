@@ -1,0 +1,10 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,St. Petersburg,occasional,non_elite,141,3.9149
+FL,Pinellas Park,power,non_elite,20,3.85
+NJ,Runnemede,occasional,non_elite,4,4.5
+IN,Brownsburg,regular,elite,4,4.25
+TN,Madison,power,non_elite,12,4.25
+NJ,Camden,power,non_elite,4,2.5
+PA,Downingtown,power,non_elite,13,3.6923
+NV,South Reno,power,elite,1,5.0
+NJ,Vincentown,regular,non_elite,2,5.0

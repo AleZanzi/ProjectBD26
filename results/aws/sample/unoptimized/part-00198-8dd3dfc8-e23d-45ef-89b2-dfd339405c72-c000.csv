@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Speedway,regular,non_elite,9,4.5556
+PA,Collegeville,regular,non_elite,25,3.48
+PA,Drexel Hill,occasional,non_elite,8,4.875
+TN,Pleasant View,power,elite,1,5.0
+PA,Conshohocken,occasional,elite,1,4.0
+NJ,Burlington,regular,non_elite,9,3.3333
+NJ,Delran,occasional,non_elite,3,5.0
+AZ,Catalina,occasional,non_elite,8,3.0
+PA,Hatboro,power,non_elite,6,3.6667
+MO,St Louis County,regular,non_elite,1,5.0
+NJ,Camden,regular,elite,1,4.0

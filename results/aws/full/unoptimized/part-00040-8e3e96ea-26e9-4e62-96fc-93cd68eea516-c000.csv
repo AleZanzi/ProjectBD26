@@ -1,0 +1,35 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Saint Louis,regular,non_elite,555800,3.8782
+FL,Clearwater Beach,occasional,non_elite,117520,3.7325
+FL,Indian Rocks Beach,power,elite,11850,4.0203
+IN,Camby,regular,non_elite,1360,3.1471
+TN,Antioch,power,non_elite,9580,3.4207
+TN,Antioch,power,elite,10600,3.8557
+PA,King of Prussia,regular,elite,5420,3.7509
+AZ,Green Valley,occasional,non_elite,10640,2.8759
+LA,Marrero,regular,elite,1470,4.3197
+PA,Newtown Square,occasional,elite,250,3.64
+PA,Chesterbrook,power,non_elite,620,4.0806
+NJ,Mt. Ephraim,power,non_elite,20,3.0
+TN,Berry Hill,regular,non_elite,1070,4.4019
+PA,Lafayette Hill,regular,elite,170,4.2941
+TN,Whites Creek,power,elite,370,4.0541
+DE,Hockessin,occasional,elite,220,4.3182
+PA,Phonixville,regular,non_elite,10,5.0
+NJ,Audubon,regular,elite,120,4.1667
+PA,Center Square,occasional,non_elite,20,1.5
+MO,Mehlville,power,elite,130,3.5385
+MO,Winchester,power,elite,380,4.2632
+PA,Radnor,occasional,elite,120,4.0
+PA,Villanova,regular,elite,180,4.1111
+ID,Boise City,occasional,elite,10,2.0
+PA,Lower Merion,power,non_elite,90,4.3333
+NJ,Pennington,power,non_elite,190,3.7368
+LA,Meraux,regular,elite,40,5.0
+PA,Wallingford,occasional,elite,10,4.0
+DE,Bellefonte,power,elite,50,4.2
+LA,Downtown,regular,non_elite,60,4.6667
+PA,Roxborough,occasional,non_elite,150,2.0667
+FL,Redingtn Shores,regular,elite,10,4.0
+PA,Blooming Glen,regular,non_elite,80,4.5
+PA,Merion,regular,non_elite,170,4.7059

@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+TN,Gallatin,regular,non_elite,13,3.0
+IN,Mooresville,occasional,non_elite,7,3.8571
+NJ,Audubon,occasional,non_elite,7,2.8571
+PA,Spring House,power,non_elite,3,3.6667
+CA,Valencia,occasional,non_elite,1,5.0
+IN,Avon,regular,non_elite,9,3.7778
+PA,Eagleville,power,non_elite,2,5.0
+NJ,Clayton,occasional,non_elite,1,1.0
+NJ,Carneys Point,regular,elite,1,5.0
+NJ,Brooklawn,occasional,non_elite,1,1.0
+IN,Southport,power,non_elite,1,4.0

@@ -1,0 +1,16 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AB,Edmonton,occasional,non_elite,247,3.2713
+NJ,Collingswood,power,non_elite,33,4.1515
+PA,Hatboro,regular,non_elite,11,3.7273
+MO,St. Louis,regular,non_elite,88,4.0114
+NJ,West Deptford,power,elite,2,4.5
+IN,Greenwood,power,elite,22,4.7727
+PA,Gilbertsville,regular,non_elite,8,2.375
+LA,Chalmette,regular,non_elite,9,3.5556
+VI,Tortola,occasional,non_elite,1,3.0
+PA,Marcus Hook,power,non_elite,2,5.0
+PA,Folsom,regular,elite,1,4.0
+MO,Crestwood,regular,elite,1,1.0
+FL,Zephyrhills,power,elite,1,5.0
+PA,Plymouth Township,occasional,non_elite,1,4.0
+PA,Fairview Village,occasional,non_elite,1,5.0

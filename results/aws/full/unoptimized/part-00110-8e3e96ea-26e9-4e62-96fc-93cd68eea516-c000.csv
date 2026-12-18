@@ -1,0 +1,41 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,St. Louis,occasional,non_elite,254700,3.5591
+FL,Plant City,occasional,non_elite,32120,3.4113
+PA,Collegeville,occasional,elite,280,3.8214
+MO,Webster Groves,power,elite,13790,4.1211
+FL,Dunedin,occasional,elite,1860,4.3978
+TN,Hendersonville,occasional,non_elite,62570,3.4846
+NJ,Sicklerville,occasional,non_elite,18150,3.0342
+PA,Narberth,occasional,elite,90,4.0
+NJ,Moorestown,occasional,elite,590,3.9661
+PA,Penndel,regular,non_elite,1990,3.8894
+MO,Chesterfield,regular,elite,1120,3.875
+MO,St Charles,occasional,elite,430,3.6744
+NJ,Magnolia,power,non_elite,1290,3.155
+PA,Quakertown,regular,non_elite,3890,3.7866
+IN,Noblesville,regular,elite,250,3.6
+NJ,Mansfield,power,elite,260,4.1538
+MO,Hazelwood,regular,non_elite,4810,3.3347
+PA,Prospect Park,power,elite,1750,3.8114
+NJ,Tabernacle,regular,non_elite,1100,3.5818
+MO,ST. Louis,regular,non_elite,100,4.5
+DE,Wilimington,occasional,non_elite,200,2.35
+PA,Newtown Sq,occasional,non_elite,30,3.6667
+NJ,Audubon,occasional,elite,60,3.6667
+PA,Southwest Philadelphia,regular,non_elite,110,3.0
+NJ,Beverly,regular,non_elite,680,3.3676
+MO,Kimmswick,power,non_elite,530,4.0
+CA,Mission Canyon,occasional,elite,10,5.0
+FL,Town n Country,power,non_elite,60,3.8333
+MO,CREVE COEUR,occasional,non_elite,20,5.0
+NJ,sewell,occasional,non_elite,100,4.7
+PA,Lenni,power,elite,100,4.2
+PA,AMBLER,power,non_elite,20,2.5
+MO,Webster Grvs,occasional,non_elite,10,5.0
+NJ,South Cherry Hill,power,non_elite,20,3.0
+PA,Erdenheim,occasional,elite,10,5.0
+AZ,Arizona,regular,elite,10,5.0
+MO,St.louis,regular,non_elite,20,5.0
+PA,YARDLEY,regular,elite,10,5.0
+LA,Mandeville,regular,non_elite,20,3.0
+PA,Primos-Secane,power,elite,100,3.7

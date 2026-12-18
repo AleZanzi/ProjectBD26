@@ -1,0 +1,9 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NV,Sparks,regular,non_elite,149,3.5235
+FL,Riverview,regular,non_elite,60,3.85
+IN,Plainfield,regular,elite,4,4.25
+LA,Kenner,power,elite,34,3.6176
+MO,Town and Country,power,non_elite,1,1.0
+LA,Harahan,regular,non_elite,1,5.0
+PA,Valley Forge,regular,non_elite,1,5.0
+NJ,Southampton,power,non_elite,2,4.5

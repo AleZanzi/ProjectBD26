@@ -1,0 +1,36 @@
+state,city,band,elite_status,num_reviews,avg_stars
+LA,Kenner,power,elite,38700,3.5444
+NV,Sparks,regular,non_elite,183350,3.6076
+FL,Riverview,regular,non_elite,61260,3.644
+IN,Plainfield,regular,elite,1860,3.6505
+FL,Bayonet Point,power,elite,80,3.75
+LA,Harahan,regular,non_elite,12740,3.6829
+MO,Town and Country,power,non_elite,2830,3.7527
+NJ,Southampton,power,non_elite,800,3.6625
+FL,Trinity,power,non_elite,6360,3.7814
+NJ,Malaga,power,elite,170,4.0588
+LA,Violet,occasional,non_elite,770,4.1039
+IL,Rosewood Heights,power,elite,50,5.0
+FL,Belleair,regular,elite,30,4.3333
+PA,Wyndmoor,power,elite,660,4.1515
+IL,Fairview Hts.,regular,non_elite,80,2.625
+IN,Hancock,regular,non_elite,20,4.5
+NJ,Winslow,power,non_elite,20,3.0
+PA,LANSDALE,power,elite,40,4.25
+TN,Murfreesboro,occasional,non_elite,140,3.9286
+PA,Lower Gwynedd,occasional,non_elite,360,3.3611
+NJ,Gibbsboro,regular,elite,110,4.2727
+PA,Lower Southampton,occasional,non_elite,30,5.0
+PA,Valley Forge,regular,non_elite,70,5.0
+PA,Rockledge,regular,elite,30,5.0
+PA,Upland,occasional,elite,10,2.0
+PA,erdenheim,power,non_elite,90,3.8889
+PA,Creamery,regular,non_elite,290,4.5172
+NJ,Folsom,regular,non_elite,40,3.0
+DE,Bellefonte,power,non_elite,20,4.0
+PA,Buckingham Township,power,non_elite,10,5.0
+IL,Fairview Hts,regular,non_elite,370,2.1892
+DE,Aston,power,non_elite,10,4.0
+MO,Saint louis,power,elite,60,4.3333
+FL,chicago,power,non_elite,40,3.5
+IL,St. Louis,occasional,non_elite,70,4.8571

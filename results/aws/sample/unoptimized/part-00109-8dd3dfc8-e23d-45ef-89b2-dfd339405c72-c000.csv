@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Riverview,occasional,non_elite,72,3.5556
+TN,Franklin,power,elite,49,4.1224
+NJ,Sicklerville,power,non_elite,12,3.4167
+IN,Greenwood,power,non_elite,38,2.8684
+FL,Citrus Park,occasional,non_elite,1,5.0
+PA,Churchville,regular,non_elite,1,4.0
+NJ,Deptford,power,non_elite,3,4.0
+NJ,Audubon,power,non_elite,12,4.5
+NJ,Blackwood,power,non_elite,4,4.25
+NJ,Westampton,regular,non_elite,1,5.0

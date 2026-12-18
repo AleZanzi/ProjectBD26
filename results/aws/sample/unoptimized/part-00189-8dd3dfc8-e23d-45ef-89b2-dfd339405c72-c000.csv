@@ -1,0 +1,6 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Des Peres,power,elite,3,4.0
+FL,Wesley Chapel,power,elite,13,4.2308
+PA,Paoli,power,non_elite,6,3.5
+LA,Arabi,power,elite,1,4.0
+PA,Jamison,occasional,non_elite,2,5.0

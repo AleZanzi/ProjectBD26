@@ -1,0 +1,13 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Kirkwood,occasional,non_elite,29,3.1724
+IN,Avon,occasional,non_elite,21,3.5714
+FL,Plant City,power,non_elite,9,3.1111
+FL,Plant City,regular,non_elite,10,3.2
+PA,Primos,occasional,non_elite,2,4.0
+NJ,Penns Grove,occasional,elite,1,1.0
+NJ,Pilesgrove,regular,non_elite,2,5.0
+IN,New Palestine,regular,non_elite,1,1.0
+PA,Southampton,power,non_elite,1,1.0
+PA,Thornton,occasional,non_elite,1,5.0
+NJ,Riverton,occasional,non_elite,1,5.0
+FL,Plant City,regular,elite,1,5.0

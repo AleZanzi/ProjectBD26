@@ -1,0 +1,33 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Saint Petersburg,power,elite,152260,4.0734
+FL,Palm Harbor,regular,non_elite,59290,3.7649
+NJ,Sewell,power,elite,6420,3.9798
+NJ,Haddon Township,occasional,non_elite,9810,3.6738
+NJ,Haddon Township,power,non_elite,5890,3.7402
+MO,Kirkwood,power,elite,20060,3.9382
+PA,King of Prussia,power,non_elite,46600,3.4318
+NJ,Burlington,power,non_elite,7480,3.3182
+FL,Valrico,regular,non_elite,18940,3.7165
+FL,Palmetto,occasional,elite,90,4.1111
+PA,Lahaska,regular,elite,680,3.9118
+CA,Santa Barbra,regular,non_elite,150,4.3333
+NJ,Westville,regular,non_elite,2450,3.9633
+MO,St.Louis,power,elite,440,3.9318
+FL,Thonotosassa,power,elite,820,4.3171
+DE,Smyrna,power,elite,10,5.0
+PA,Folcroft,occasional,elite,220,4.6818
+TN,goodlettsville,occasional,elite,10,3.0
+PA,"Haverford,",power,non_elite,10,5.0
+NJ,West Mount Holly,power,non_elite,120,3.3333
+PA,phoenixville,occasional,non_elite,40,5.0
+FL,TRINITY,power,elite,100,3.2
+PA,Mechanicsville,power,non_elite,10,4.0
+PA,Bristol Twp,power,elite,80,4.25
+NJ,Lawrence,power,non_elite,30,3.3333
+PA,ARDMORE,occasional,non_elite,30,3.6667
+TN,franklin,occasional,non_elite,50,4.8
+PA,Middletown,occasional,elite,10,4.0
+UT,Eagle,occasional,elite,10,3.0
+FL,Ozona,occasional,elite,40,4.0
+FL,St.Pete Beach,power,non_elite,10,2.0
+NJ,Mercerville,occasional,elite,10,5.0

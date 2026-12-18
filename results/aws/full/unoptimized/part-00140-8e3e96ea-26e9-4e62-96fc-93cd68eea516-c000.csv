@@ -1,0 +1,33 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Aston,power,elite,4300,3.8837
+PA,Ardmore,regular,non_elite,43990,3.7445
+MO,Ballwin,power,non_elite,10870,3.5198
+NJ,Swedesboro,regular,elite,430,3.8837
+PA,Frazer,power,non_elite,2480,3.3992
+PA,Colmar,regular,non_elite,3610,3.6898
+PA,Conshohocken,regular,elite,1770,3.7571
+DE,Wilmington,occasional,elite,5470,3.9835
+TN,Mount Juliet,regular,elite,1280,3.9766
+NJ,Maple Shade Township,occasional,non_elite,2650,3.3434
+PA,Jamison,regular,elite,50,4.0
+PA,Wyncote,power,non_elite,2550,2.8863
+IL,Godfrey,regular,elite,140,3.3571
+NJ,Stratford,regular,non_elite,2720,3.8088
+NJ,Willingboro Township,power,non_elite,160,3.0625
+IN,Whiteland,occasional,non_elite,1310,2.8855
+PA,Rosemont,occasional,elite,20,4.0
+IL,E Saint Louis,occasional,non_elite,40,1.25
+DE,Greenville,regular,non_elite,1360,3.4926
+FL,Ozona,power,non_elite,670,3.7313
+AZ,Oracle,occasional,non_elite,70,3.2857
+IL,Pontoon Beach,power,elite,140,4.2143
+PA,Philadephia,occasional,non_elite,2310,2.4935
+AZ,TUCSON AP,power,elite,30,1.6667
+AB,Fort Saskatchewan,occasional,non_elite,30,1.0
+AB,Sherwood,regular,elite,20,4.5
+MO,Overland,occasional,elite,10,5.0
+NJ,"Mt Laurel Twp, NJ",occasional,non_elite,130,3.6154
+PA,Stroudsburg,power,non_elite,10,1.0
+MO,SAINT LOUIS AP,regular,elite,60,2.3333
+PA,East Falls,power,non_elite,780,4.3846
+NJ,Fieldsboro,regular,non_elite,100,3.8

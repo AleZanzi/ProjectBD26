@@ -1,0 +1,8 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Medford,regular,non_elite,8,4.375
+MO,Maplewood,power,elite,5,4.0
+PA,Boyertown,power,elite,1,5.0
+PA,Collingdale,regular,non_elite,1,4.0
+NJ,Berlin,regular,non_elite,1,5.0
+PA,Roslyn,power,non_elite,1,5.0
+PA,Maple Glen,regular,non_elite,1,5.0

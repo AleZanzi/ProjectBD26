@@ -1,0 +1,40 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IL,Belleville,power,elite,12010,3.7893
+MO,Arnold,regular,non_elite,12230,3.5143
+MO,St. Louis,power,non_elite,75850,3.7429
+MO,Maryland Heights,power,elite,13350,3.7378
+FL,Odessa,power,elite,6090,4.0049
+FL,Land O Lakes,occasional,non_elite,10140,3.4606
+MO,Clayton,power,elite,36680,4.0507
+PA,Morrisville,power,non_elite,4140,3.5435
+PA,East Norriton,regular,non_elite,11150,3.7336
+NJ,Eastampton,power,elite,390,4.0
+PA,Trooper,occasional,non_elite,1180,3.3983
+NJ,Mansfield,occasional,non_elite,860,3.8256
+AZ,South Tucson,power,non_elite,60,2.0
+AZ,"Tucson, Arizona",power,elite,90,4.8889
+NJ,Mantua,power,non_elite,840,3.5595
+PA,Parkside,regular,non_elite,120,2.6667
+NJ,W. Berlin,occasional,non_elite,110,2.2727
+TN,NASHVILLE,power,elite,660,4.2727
+ID,Bosie,power,non_elite,30,4.3333
+IN,Beech Grove,regular,elite,110,3.5455
+PA,Glenolden,occasional,elite,20,4.0
+AZ,Catalina Foothills,occasional,non_elite,320,4.8438
+FL,Tampa Florida,power,elite,20,1.5
+AB,Spruce Grove,power,non_elite,30,4.3333
+PA,Skippack Village,regular,non_elite,870,3.6437
+FL,Safety  Harbor,power,non_elite,50,3.6
+PA,Cherry Hill,occasional,non_elite,280,3.2857
+IN,Lawrence Township,occasional,non_elite,60,4.0
+DE,Talleyville,occasional,elite,10,4.0
+PA,Lansdowne,occasional,elite,10,5.0
+DE,Yorklyn,power,elite,110,4.2727
+PA,Honey Brook,occasional,elite,10,1.0
+NV,sparks,power,elite,10,5.0
+MO,St.Charles,power,non_elite,180,3.3333
+CA,South Lake Tahoe,occasional,non_elite,40,5.0
+DE,New castle,occasional,non_elite,30,2.3333
+FL,Ybor City,power,non_elite,100,4.2
+LA,Bucktown,power,non_elite,500,4.16
+FL,Lakeland,power,non_elite,10,1.0

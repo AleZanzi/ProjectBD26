@@ -1,0 +1,9 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Mount Laurel,power,non_elite,13,3.2308
+FL,St. Pete Beach,power,non_elite,20,4.5
+PA,Hatfield,power,non_elite,1,4.0
+PA,Narberth,regular,non_elite,8,4.0
+PA,Narberth,occasional,non_elite,6,3.5
+NJ,Hammonton,power,elite,1,5.0
+MO,Affton,power,elite,1,1.0
+IL,Caseyville,occasional,non_elite,1,1.0

@@ -1,0 +1,36 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Sewell,occasional,non_elite,24550,3.3605
+TN,Hendersonville,power,non_elite,20180,3.6655
+NJ,Laurel Springs,occasional,non_elite,2480,3.879
+PA,Audubon,regular,non_elite,4740,3.1878
+PA,Lansdale,regular,non_elite,35400,3.7751
+IN,Zionsville,regular,non_elite,17910,3.7616
+TN,Springfield,occasional,non_elite,4210,3.0618
+FL,Gulfport,power,non_elite,6280,3.8248
+NJ,Had Twp,power,elite,40,4.25
+NJ,Oaklyn,regular,non_elite,3210,3.9128
+MO,St. Charles,regular,elite,1490,3.7315
+NJ,Malaga,occasional,non_elite,800,3.5125
+NJ,Penns Grove,power,non_elite,650,3.6308
+MO,Bellefontaine Neighbors,power,elite,20,3.0
+FL,Apollo Beach,regular,elite,1060,4.0943
+PA,Avondale,occasional,non_elite,2630,3.384
+NJ,Lawrenceville,occasional,non_elite,1550,3.6839
+IL,Hartford,occasional,non_elite,40,4.5
+IL,Shiloh,occasional,elite,100,3.0
+IL,Maryville,regular,elite,70,4.2857
+CA,Santa  Barbara,power,non_elite,200,4.1
+DE,wilmington,power,elite,40,4.5
+PA,Dresher,occasional,elite,40,4.0
+IN,Fairland,power,non_elite,10,5.0
+NJ,Westmont - Haddon Towsship,power,elite,50,2.8
+NJ,Pittsgrove Township,regular,elite,20,3.5
+NJ,Logan Township,regular,elite,30,4.3333
+FL,S Pasadena,regular,non_elite,30,5.0
+NJ,Glendora,regular,elite,70,4.0
+TN,nolensville,regular,non_elite,30,5.0
+NJ,Lawrenceville,regular,elite,20,4.0
+PA,MEDIA,power,non_elite,390,3.7949
+PA,PLYMOUTH MTNG,occasional,non_elite,50,3.0
+IN,Indianapolis city (balance),power,elite,40,4.75
+FL,Redington Shore,occasional,non_elite,80,2.875

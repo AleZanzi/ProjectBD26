@@ -1,0 +1,16 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Horsham,occasional,non_elite,31,3.2903
+MO,Ballwin,regular,non_elite,8,4.5
+IN,Whitestown,power,non_elite,4,3.25
+LA,Kenner,power,non_elite,10,2.7
+PA,West Chester,occasional,non_elite,69,3.8261
+MO,High Ridge,regular,non_elite,2,2.5
+FL,Redingtn Shor,regular,non_elite,5,3.4
+LA,Terrytown,occasional,non_elite,3,3.6667
+PA,Elkins Park,power,non_elite,6,4.1667
+TN,Old Hickory,power,elite,2,5.0
+NJ,Lumberton,regular,non_elite,6,2.6667
+IL,Wood River,occasional,non_elite,1,5.0
+PA,Spring City,regular,non_elite,1,4.0
+PA,Manayunk,power,elite,1,4.0
+PA,Oreland,occasional,non_elite,1,5.0

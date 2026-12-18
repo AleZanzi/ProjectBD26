@@ -1,0 +1,7 @@
+state,city,band,elite_status,num_reviews,avg_stars
+ID,Boise,power,non_elite,47,3.9362
+PA,Kennett Square,occasional,non_elite,9,3.3333
+PA,East Norriton,power,non_elite,7,4.4286
+NJ,Southampton,occasional,non_elite,2,5.0
+PA,Jenkintown,power,elite,3,2.6667
+PA,Sumneytown,power,non_elite,1,4.0

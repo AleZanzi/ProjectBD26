@@ -1,0 +1,39 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Brentwood,regular,non_elite,11960,3.5209
+PA,Ambler,power,elite,10320,3.9234
+IL,Troy,power,elite,1450,3.5931
+MO,Richmond Heights,power,elite,9010,3.7758
+NJ,Woodbury Heights,regular,non_elite,1500,3.3067
+TN,Gallatin,power,elite,3510,3.8946
+AB,Sherwood Park,regular,elite,430,4.0698
+NJ,Audubon,regular,non_elite,5110,3.8748
+NJ,Maple Shade Township,regular,non_elite,1940,3.6701
+PA,Trooper,regular,elite,20,3.0
+PA,Paoli,regular,elite,470,4.1064
+PA,Zieglersville,occasional,non_elite,100,3.7
+MO,Overland,power,non_elite,1310,3.3359
+NJ,Palmyra,power,non_elite,1240,3.5403
+LA,elmwood,occasional,non_elite,20,5.0
+AB,Beaumont,power,non_elite,150,4.6667
+MO,Afton,occasional,non_elite,110,3.7273
+MO,Bellefontaine Neighbors,regular,non_elite,10,1.0
+NJ,Turnersville,occasional,elite,90,3.8889
+PA,Rosemont,occasional,non_elite,1030,3.6796
+LA,new orleans,power,non_elite,60,4.5
+PA,Garnet Valley,occasional,non_elite,1590,3.8616
+FL,Redington Shores,occasional,elite,260,4.3462
+PA,Tinicum,occasional,non_elite,160,4.875
+MO,Winchester,regular,non_elite,460,4.1739
+NJ,Eastampton Township,occasional,elite,20,4.0
+FL,Pinellas,power,non_elite,40,3.5
+PA,Green Lane,power,non_elite,220,4.2727
+PA,Chestnut Hill,power,elite,210,4.4762
+PA,Creamery,power,elite,90,5.0
+NJ,Beverly,regular,elite,50,4.6
+MO,Lemay Ferry,power,non_elite,10,4.0
+PA,Newtown Sqaure,power,elite,40,3.25
+PA,Chester Heights,occasional,non_elite,190,4.1579
+PA,Philadephia,occasional,elite,50,2.0
+FL,BRANDON,regular,elite,10,2.0
+PA,Fairmount Park,regular,non_elite,10,1.0
+TN,South Madison,regular,non_elite,20,4.0

@@ -1,0 +1,15 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,St Pete Beach,occasional,non_elite,47,3.8936
+NJ,Sewell,power,non_elite,12,4.0833
+MO,Florissant,occasional,non_elite,23,3.6522
+PA,Fairless Hills,regular,non_elite,4,3.75
+FL,Treasure Island,regular,non_elite,23,3.4348
+FL,Tarpon Springs,power,non_elite,3,4.6667
+FL,South Pasadena,power,elite,5,4.2
+TN,La Vergne,occasional,non_elite,7,3.1429
+MO,Lake Saint Louis,power,non_elite,1,1.0
+NJ,Trenton,occasional,elite,1,2.0
+LA,kenner,power,non_elite,1,5.0
+NJ,Monroeville,regular,non_elite,1,1.0
+TN,Nolensville,occasional,elite,1,3.0
+NJ,Delran,power,elite,1,3.0

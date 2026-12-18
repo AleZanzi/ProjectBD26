@@ -1,0 +1,46 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Bridgeton,regular,non_elite,9360,3.0908
+PA,Springfield,regular,non_elite,27820,3.2617
+PA,Perkasie,regular,non_elite,6700,4.0209
+FL,Plant City,power,elite,11050,4.0805
+FL,Ruskin,occasional,non_elite,21210,3.5846
+PA,Thorndale,power,non_elite,1820,3.1319
+AZ,Corona de Tucson,occasional,non_elite,200,4.35
+LA,Harahan,occasional,non_elite,19400,3.517
+PA,King Of Prussia,regular,elite,2210,3.8145
+NJ,Maple Shade Township,power,non_elite,1080,3.6574
+PA,Kng Of Prusia,regular,non_elite,30,1.0
+MO,Maryland Heights,regular,elite,1180,3.5847
+FL,Ruskin,occasional,elite,510,3.8824
+PA,Boyertown,occasional,elite,130,4.6154
+PA,Dresher,power,non_elite,2670,3.4869
+AB,AB Edmonton,power,elite,20,5.0
+PA,Caln,occasional,non_elite,20,4.5
+IL,Freeburg,regular,non_elite,390,3.9487
+PA,Lahaska,occasional,elite,320,3.8438
+FL,Pasco,occasional,non_elite,130,4.0769
+AB,West Edmonton,regular,elite,10,4.0
+FL,"Land o' Lakes,",regular,non_elite,10,3.0
+PA,Gwynedd,regular,non_elite,1200,3.7667
+PA,East Greenville,occasional,non_elite,10,5.0
+IN,Bargersville,regular,elite,40,3.75
+NJ,Pedricktown,power,elite,80,4.625
+MO,Ellisville,power,non_elite,20,5.0
+IL,Dupo,regular,non_elite,50,4.6
+NV,Carson City,occasional,elite,10,4.0
+PA,Sassamansville,occasional,elite,10,5.0
+NJ,Flanders,occasional,non_elite,140,3.0
+MO,Breckenridge Hills,regular,elite,30,3.3333
+NJ,Mt Holly,occasional,elite,10,5.0
+FL,East Lake,occasional,non_elite,10,5.0
+FL,Tampa - South,power,non_elite,40,4.0
+NJ,South Harrison Township,occasional,elite,30,4.3333
+LA,kenner,power,elite,10,4.0
+PA,Green Lane,regular,elite,10,5.0
+FL,Mango,power,non_elite,80,2.625
+CA,santa Barbara,regular,non_elite,10,5.0
+PA,WILLOW GROVE,power,elite,130,3.2308
+PA,WILLOW GROVE,regular,non_elite,110,2.2727
+DE,Trolley Square,regular,non_elite,60,4.3333
+PA,Gardenville,power,elite,60,3.8333
+FL,Redington Shore,occasional,elite,30,4.0

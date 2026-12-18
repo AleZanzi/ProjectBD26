@@ -1,0 +1,6 @@
+state,city,band,elite_status,num_reviews,avg_stars
+CA,Carpinteria,regular,elite,5,4.0
+MO,St Louis,regular,elite,6,3.8333
+PA,Warrington,regular,elite,1,5.0
+MO,Oakville,occasional,non_elite,1,5.0
+IN,Beech Grove,power,elite,7,4.4286

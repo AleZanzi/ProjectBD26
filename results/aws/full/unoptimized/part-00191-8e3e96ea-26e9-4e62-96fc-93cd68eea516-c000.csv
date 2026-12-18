@@ -1,0 +1,29 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Ridley Park,power,elite,1870,3.7326
+PA,Clifton Heights,power,non_elite,3920,3.5153
+NJ,Moorestown,power,non_elite,13860,3.5072
+PA,Newtown,occasional,elite,590,4.3051
+TN,Springfield,regular,elite,100,3.9
+FL,Temple Terrace,occasional,elite,550,3.9818
+PA,Richboro,power,elite,2080,3.6154
+PA,Devon,regular,non_elite,4380,3.4566
+NJ,Mt. Ephraim,regular,non_elite,230,2.6957
+AB,NW Edmonton,regular,elite,10,4.0
+NJ,Magnolia,occasional,elite,20,4.5
+FL,SPRINGHILL,power,non_elite,60,2.3333
+PA,Worcester,power,non_elite,400,3.5
+FL,TEMPLE TERR,regular,non_elite,10,4.0
+PA,Folcroft,occasional,non_elite,5210,4.0595
+NJ,Beverly,occasional,non_elite,860,3.5814
+NJ,Pine HIll,occasional,non_elite,290,3.2759
+AB,East Edmonton,occasional,elite,10,1.0
+PA,Unionville,regular,non_elite,660,3.9394
+ID,BOISE,regular,non_elite,20,1.5
+PA,Brookhaven,occasional,elite,10,5.0
+TN,Clarksville,power,non_elite,10,4.0
+CO,Denver,occasional,non_elite,80,4.5
+NV,reno,regular,non_elite,440,4.3864
+NJ,Oldmans,regular,non_elite,20,2.5
+FL,St. Petersberg,occasional,elite,10,5.0
+PA,Maple Glen,occasional,elite,10,5.0
+PA,Newton,occasional,non_elite,110,2.9091

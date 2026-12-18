@@ -1,0 +1,28 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Crestwood,occasional,non_elite,2050,3.5805
+MO,Ferguson,power,elite,2060,3.9709
+FL,Spring Hill,regular,non_elite,19740,3.656
+NJ,Magnolia,power,elite,1000,3.57
+NJ,Williamstown,regular,elite,340,3.5882
+DE,Newport,regular,non_elite,910,3.6264
+IL,Sauget,occasional,non_elite,880,2.4773
+FL,Belleair,occasional,non_elite,450,4.1333
+NJ,Deptford Township,power,non_elite,1510,3.3245
+PA,Hatboro,occasional,elite,180,3.5556
+MO,St Ann,occasional,non_elite,250,3.0
+TN,Pegram,regular,non_elite,120,4.5
+NJ,Cherry Hil,regular,non_elite,90,4.8889
+FL,Tampa - North,power,elite,20,4.0
+PA,Coatesville,occasional,elite,10,4.0
+AZ,Casas Adobes,power,non_elite,50,3.6
+FL,East Lake,regular,non_elite,30,2.3333
+AB,Sherwood,regular,non_elite,180,3.4444
+NJ,Mt.Laurel,regular,elite,10,1.0
+FL,Mango,occasional,non_elite,180,3.5556
+FL,​Largo,power,elite,30,5.0
+LA,metairie,regular,non_elite,10,5.0
+ID,BOISE AP,occasional,non_elite,140,1.7857
+MO,MANCHESTER,regular,non_elite,20,3.0
+PA,Southeastern,occasional,non_elite,120,1.9167
+FL,Pass-a-Grille Beach,regular,elite,110,4.3636
+IL,Madison,regular,non_elite,140,4.2857

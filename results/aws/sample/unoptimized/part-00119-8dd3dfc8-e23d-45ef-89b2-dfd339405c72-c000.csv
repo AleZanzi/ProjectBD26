@@ -1,0 +1,9 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Conshohocken,occasional,non_elite,40,3.5
+MO,St Louis,occasional,non_elite,85,3.8706
+PA,Montgomeryville,regular,non_elite,7,2.2857
+FL,Wimauma,power,elite,1,2.0
+PA,Merion Station,occasional,non_elite,5,2.4
+NJ,Mullica Hill,power,non_elite,1,1.0
+DE,Newark,occasional,elite,2,3.5
+TN,Bellevue,occasional,non_elite,3,4.6667

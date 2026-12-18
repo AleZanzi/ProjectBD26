@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NV,Sparks,power,non_elite,107,3.6916
+ID,Meridian,power,non_elite,34,3.2647
+FL,Tarpon springs,occasional,elite,1,5.0
+PA,St. Davids,power,non_elite,1,1.0
+PA,Levittown,power,elite,2,4.5
+NJ,Oaklyn,occasional,non_elite,4,2.25
+AZ,Oro Valley,regular,elite,2,4.0
+PA,Holmes,power,non_elite,1,5.0
+PA,Philadephia,power,non_elite,1,1.0
+SD,Tampa,regular,non_elite,1,1.0
+PA,Feasterville-Trevose,power,non_elite,1,5.0

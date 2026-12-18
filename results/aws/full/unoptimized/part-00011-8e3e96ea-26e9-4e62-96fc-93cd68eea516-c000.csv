@@ -1,0 +1,41 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Indianapolis,occasional,non_elite,1169590,3.5397
+FL,Indian Shores,regular,non_elite,6880,4.0247
+FL,Wesley Chapel,regular,elite,2860,3.979
+FL,Tarpon Springs,occasional,elite,2100,4.1905
+FL,Oldsmar,occasional,non_elite,42460,3.7115
+PA,Drexel Hill,regular,elite,160,3.625
+NJ,Gibbstown,occasional,non_elite,770,3.4935
+NJ,Lambertville,occasional,elite,1160,4.1552
+PA,Frazer,power,elite,1500,3.3333
+MO,Maplewood,occasional,elite,510,3.902
+PA,Tylersport,occasional,non_elite,30,3.3333
+PA,Upper Darby,power,elite,10950,3.8183
+PA,Royersford,occasional,elite,190,4.0526
+IL,Millstadt,regular,non_elite,860,3.7907
+IL,Wood River,power,non_elite,480,3.6458
+TN,Old Hickory,regular,non_elite,5190,3.9268
+MO,Earth City,occasional,non_elite,2440,2.4344
+PA,Furlong,regular,non_elite,650,3.8
+LA,elmwood,regular,non_elite,30,5.0
+PA,Bucks,regular,elite,10,4.0
+PA,Oaks,regular,elite,290,3.5172
+LA,Metarie,occasional,non_elite,1070,2.9907
+CA,West Hill,occasional,non_elite,220,4.9545
+NJ,Chesterfield,power,elite,30,3.3333
+IN,Martinsville,occasional,non_elite,370,3.7568
+AZ,Casa Adobes,power,non_elite,50,2.8
+PA,Lenni,power,non_elite,140,4.5714
+PA,Trappe,regular,elite,70,4.4286
+PA,Feasterville Trevose,occasional,elite,170,3.4118
+MO,St  Louis,power,elite,40,4.75
+MO,St Ann,regular,elite,20,5.0
+IN,Boone,power,elite,30,3.3333
+FL,"Tampa,Fl",occasional,non_elite,20,3.0
+LA,Riveridge,regular,non_elite,20,3.5
+PA,Lima,power,non_elite,80,3.125
+FL,Shady Hills,power,non_elite,40,4.5
+NJ,Almonesson,regular,non_elite,20,3.5
+ID,BOISE AP,occasional,elite,10,4.0
+PA,Kirklyn,power,elite,80,3.875
+PA,Feasterville Trev,occasional,non_elite,50,4.2

@@ -1,0 +1,7 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,St. Charles,power,elite,5,4.2
+TN,Mt Juliet,occasional,non_elite,12,3.25
+NJ,Merchantville,occasional,non_elite,8,4.875
+MO,Maplewood,regular,non_elite,13,3.6154
+MO,Arnold,power,elite,3,4.3333
+IL,O'fallon,power,elite,3,3.0

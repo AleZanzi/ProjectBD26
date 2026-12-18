@@ -1,0 +1,30 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Creve Coeur,power,non_elite,15740,3.5324
+PA,Blue Bell,occasional,non_elite,23910,3.3375
+MO,St. Louis,power,elite,138060,4.0493
+PA,Newtown,power,non_elite,19290,3.732
+MO,St Louis,occasional,elite,3910,4.0921
+FL,Redington Shores,power,elite,2600,4.0462
+PA,King Of Prussia,occasional,non_elite,29240,2.8618
+NJ,Franklinville,regular,non_elite,1650,3.8061
+IN,Beech Grove,occasional,non_elite,2370,3.3249
+FL,Dade City,regular,non_elite,940,3.9681
+IN,Plainfiled,regular,non_elite,30,4.6667
+IL,Mascoutah,occasional,non_elite,1700,3.3294
+PA,LOWER PROVIDENCE,power,non_elite,40,5.0
+PA,Trainer,power,non_elite,10,5.0
+NJ,Jobstown,occasional,non_elite,330,4.1212
+IL,East St. Louis,regular,non_elite,190,3.1579
+PA,Strafford,occasional,non_elite,340,2.4706
+MO,Berkeley,regular,elite,110,3.4545
+NJ,Mount Laurel Township,regular,elite,70,4.7143
+IL,East Alton,occasional,elite,10,3.0
+NJ,Harrison Township,regular,elite,20,1.5
+NJ,Glendale,power,elite,30,5.0
+PA,Jeffersonville,occasional,non_elite,540,3.3333
+NJ,Woolwich Township,occasional,elite,30,3.6667
+PA,Wales,power,non_elite,10,5.0
+TN,NASHVILLE AP,power,elite,10,1.0
+FL,Pinecrest West Park,power,elite,20,4.0
+PA,Chester Township,power,non_elite,30,3.6667
+NJ,Fieldsboro,regular,elite,10,4.0

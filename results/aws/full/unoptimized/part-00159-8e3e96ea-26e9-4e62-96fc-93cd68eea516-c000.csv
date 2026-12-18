@@ -1,0 +1,36 @@
+state,city,band,elite_status,num_reviews,avg_stars
+DE,Wilmington,power,elite,57120,3.8025
+FL,Brandon,regular,non_elite,111830,3.6244
+MO,Brentwood,occasional,elite,330,3.5455
+TN,Hermitage,regular,elite,1520,4.0132
+IN,Camby,regular,elite,140,3.7857
+NJ,Southampton,regular,non_elite,1180,3.6017
+IL,Edwardsville,regular,elite,1120,3.9286
+FL,Saint Pete Beach,regular,elite,1570,3.949
+FL,Land O' Lakes,power,elite,6720,4.0476
+MO,Valley Park,power,non_elite,4680,3.9274
+MO,Des Peres,regular,elite,660,3.5606
+NJ,Lindenwold,power,elite,2040,3.8137
+PA,Merion Station,power,elite,1460,4.0753
+TN,Kingston Springs,power,non_elite,420,4.1667
+PA,Fountainville,power,elite,80,3.125
+AB,NW Edmonton,power,non_elite,10,2.0
+IL,Swansea,power,elite,1340,3.7537
+MO,Charlack,regular,non_elite,20,3.5
+FL,Tampa - North,regular,elite,10,5.0
+DE,Marshallton,power,elite,30,3.3333
+PA,Woodbourne,power,non_elite,40,4.0
+PA,Holicong,occasional,elite,30,4.6667
+NJ,South Burlington,occasional,non_elite,210,2.1905
+PA,Jeffersonville,power,elite,110,4.1818
+IL,Maryville,occasional,elite,50,4.6
+MO,Warson Woods,regular,elite,10,1.0
+LA,Covington,occasional,non_elite,160,5.0
+IN,Downtown Indianapolis,occasional,non_elite,50,4.2
+LA,Belle Chase,power,non_elite,40,3.0
+FL,​Largo,power,non_elite,20,4.0
+AB,Sturgeon Couny,occasional,non_elite,40,2.75
+NV,VC Highlands,power,elite,190,4.8421
+FL,Terra Ceia,power,non_elite,20,5.0
+FL,Terra Ceia,regular,non_elite,20,5.0
+PA,kop,regular,elite,10,5.0

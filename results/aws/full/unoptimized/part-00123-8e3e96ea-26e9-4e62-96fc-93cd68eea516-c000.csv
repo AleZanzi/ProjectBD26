@@ -1,0 +1,40 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Brentwood,power,elite,14450,3.8277
+TN,Hendersonville,power,elite,17080,3.8987
+NJ,Medford,occasional,non_elite,21480,3.5973
+NV,Spanish Springs,regular,non_elite,2440,3.373
+FL,Hudson,occasional,elite,360,4.1944
+NJ,Haddonfield,regular,non_elite,16870,3.9769
+DE,Hockessin,power,non_elite,4850,3.6289
+FL,Spring Hill,occasional,non_elite,39700,3.4151
+IL,O Fallon,regular,non_elite,4180,3.4282
+FL,Belleair Bluffs,power,elite,3160,4.2025
+TN,Pleasant View,occasional,non_elite,4050,3.4667
+PA,Upper Darby,regular,elite,780,3.9103
+MO,Olivette,power,non_elite,1970,3.7766
+MO,Arnold,regular,elite,340,3.8529
+MO,Ladue,power,non_elite,1060,3.7642
+ID,Kuna,occasional,elite,10,5.0
+NJ,Mt. Holly,power,elite,40,2.75
+NJ,Cedar Brook,power,non_elite,140,3.8571
+CA,Salinas,occasional,elite,10,5.0
+PA,Cedars,power,elite,450,4.2444
+PA,LANSDALE,occasional,non_elite,110,3.4545
+PA,Delaware,regular,non_elite,20,3.0
+PA,CHELTENHAM,occasional,non_elite,90,3.6667
+PA,E. Norristown,power,non_elite,90,2.1111
+NJ,Westhampton,regular,non_elite,30,2.3333
+NJ,Mercerville,regular,non_elite,180,3.1667
+FL,ClearWater,power,non_elite,70,4.2857
+AZ,Los Ranchitos,regular,elite,10,5.0
+PA,Abington Township,occasional,elite,10,3.0
+NJ,Vincentown,occasional,non_elite,2800,3.3643
+LA,St.Rose,power,non_elite,10,1.0
+MO,Blvd,regular,elite,20,3.5
+MO,Blvd,occasional,non_elite,40,4.5
+TN,Goodletsville,power,elite,370,4.2703
+PA,Bucks County,power,non_elite,60,4.3333
+FL,Tampla,occasional,non_elite,340,3.4118
+NJ,Richwood,power,elite,20,5.0
+NJ,"Mt Laurel Twp, NJ",power,non_elite,70,2.5714
+LA,Avondale,occasional,elite,20,4.5

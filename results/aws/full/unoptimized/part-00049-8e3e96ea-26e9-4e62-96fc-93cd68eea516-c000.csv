@@ -1,0 +1,41 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Fenton,power,elite,9260,3.7732
+IL,Edwardsville,power,non_elite,10580,3.689
+PA,Narberth,power,elite,4370,3.9405
+NJ,West Deptford,occasional,non_elite,5170,3.0329
+NJ,Cinnaminson,power,non_elite,7250,3.5517
+PA,Plymouth Meeting,regular,elite,1330,3.6015
+MO,Clayton,occasional,elite,1860,4.1613
+FL,New Prt Rchy,power,elite,20,5.0
+NJ,Lindenwold,occasional,non_elite,4880,3.3525
+LA,Jefferson Parish,regular,elite,10,5.0
+LA,Elmwood,occasional,non_elite,2000,3.565
+TN,Lebanon,power,elite,430,3.2558
+PA,Oaks,occasional,elite,130,3.6923
+MO,St Louis Downtown,power,non_elite,90,2.2222
+IN,Lawrence,regular,elite,80,4.125
+PA,Overbrook,regular,non_elite,20,5.0
+PA,Lester,occasional,elite,50,2.8
+DE,Smyrna,occasional,non_elite,30,5.0
+PA,Solebury,power,non_elite,70,3.7143
+MO,Kimmswick,power,elite,820,4.0366
+NJ,MARLTON,occasional,non_elite,70,3.8571
+PA,Cornwells Hts,power,non_elite,10,1.0
+TN,Whitehouse,power,elite,20,4.5
+NJ,Glendale,regular,non_elite,40,5.0
+AB,Fort Saskatchewan,regular,non_elite,40,2.5
+ID,Horseshoe Bend,power,non_elite,10,5.0
+NJ,Lumberton,occasional,elite,30,3.0
+AB,Eaux Claires,regular,non_elite,50,1.2
+PA,Bristol Twp,occasional,non_elite,120,3.75
+CA,Kings Beach,regular,non_elite,10,5.0
+FL,Indian Rocks Beach.,power,non_elite,10,5.0
+FL,Riverview Fl,power,non_elite,20,4.5
+LA,Meterie,regular,non_elite,30,5.0
+IN,INDIANAPOLIS,power,elite,60,4.5
+FL,Land O'lakes,regular,non_elite,90,1.1111
+IN,Mccordsville,regular,elite,20,4.0
+DE,Newcastle,regular,non_elite,10,5.0
+TN,Chattanooga,power,elite,10,5.0
+PA,UPPER MORELAND,regular,non_elite,70,4.5714
+PA,Norritown,power,non_elite,10,2.0

@@ -1,0 +1,8 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Brentwood,regular,non_elite,13,3.4615
+MO,Overland,power,non_elite,2,1.5
+MO,Richmond Heights,power,elite,4,4.0
+PA,Ambler,power,elite,2,3.0
+FL,Redington Shores,occasional,elite,1,5.0
+PA,Garnet Valley,occasional,non_elite,4,3.75
+NJ,Audubon,regular,non_elite,1,5.0

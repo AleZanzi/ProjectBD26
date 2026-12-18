@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AZ,Oro Valley,regular,non_elite,16,4.25
+NJ,West Berlin,occasional,non_elite,5,2.4
+NJ,Glassboro,occasional,non_elite,17,3.9412
+AZ,Mount Lemmon,power,non_elite,3,3.6667
+FL,MacDill AFB,occasional,non_elite,1,4.0
+NJ,Magnolia,regular,non_elite,1,3.0
+PA,Montgomery,power,elite,1,4.0
+NJ,Mount Laurel,power,elite,2,4.5
+IL,Waterloo,occasional,non_elite,1,1.0
+PA,Primos,regular,non_elite,1,5.0

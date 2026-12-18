@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Saint Leo,occasional,non_elite,1,5.0
+IL,Edwardsville,occasional,non_elite,21,3.6667
+NV,Cold Springs,occasional,non_elite,1,4.0
+DE,Claymont,occasional,non_elite,4,4.0
+LA,Metairie,regular,elite,6,4.0
+PA,Bala Cynwyd,regular,non_elite,9,2.8889
+AZ,Mount Lemmon,regular,non_elite,1,2.0
+DE,Hockessin,regular,non_elite,5,3.8
+NV,Cold Springs,power,non_elite,1,4.0
+NJ,Edgewater Park,occasional,non_elite,1,5.0

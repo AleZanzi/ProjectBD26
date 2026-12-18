@@ -1,0 +1,9 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,St Charles,occasional,non_elite,11,3.2727
+NJ,Woodstown,occasional,non_elite,3,3.6667
+NJ,Glendora,regular,non_elite,2,5.0
+MO,Florissant,power,non_elite,14,3.8571
+PA,Marcus Hook,occasional,non_elite,1,1.0
+PA,Glenside,power,non_elite,2,4.5
+ID,Garden City,occasional,elite,1,4.0
+PA,Carversville,occasional,non_elite,1,5.0

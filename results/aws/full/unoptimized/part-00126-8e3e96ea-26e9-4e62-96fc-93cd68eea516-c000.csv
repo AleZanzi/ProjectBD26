@@ -1,0 +1,37 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Largo,power,elite,42150,3.9644
+IL,Swansea,occasional,non_elite,4490,3.2739
+DE,New Castle,power,elite,4590,3.8105
+FL,Dunedin,regular,non_elite,60880,4.0199
+LA,Jefferson,regular,elite,410,4.1707
+IL,O Fallon,power,elite,2680,3.597
+PA,Richboro,regular,non_elite,5850,3.5692
+AB,St. Albert,regular,elite,100,3.9
+MO,Richmond Heights,regular,elite,550,3.8182
+TN,Madison,regular,elite,1610,3.8323
+IN,Nashville,regular,elite,30,3.6667
+FL,Tierra Verde,regular,non_elite,4920,3.9614
+PA,philadelphia,regular,non_elite,460,3.8913
+PA,Furlong,occasional,non_elite,980,3.7041
+NJ,Pine Hill,power,elite,320,3.4688
+PA,Trainer,occasional,non_elite,90,3.8889
+FL,Hernando Beach,power,non_elite,840,3.9643
+NJ,Chesilhurst,occasional,non_elite,480,3.75
+PA,Bala Cynwyd,occasional,elite,270,3.7037
+IN,Greenfield,occasional,elite,20,4.5
+PA,East Lansdowne,power,non_elite,130,3.7692
+PA,Fairview Village,regular,non_elite,510,4.1176
+PA,West Norriton,power,non_elite,70,4.1429
+IN,Fairland,regular,elite,10,5.0
+FL,Belleair Blf,power,elite,220,3.2273
+FL,Greater Northdale,regular,non_elite,140,3.5
+NJ,Upper Pittsgrove,occasional,non_elite,100,3.1
+NJ,Carney's Point,power,non_elite,50,4.0
+AZ,tucson,regular,elite,20,3.5
+AB,Sherwood,power,elite,220,3.7273
+NV,SPARKS,regular,non_elite,50,5.0
+MO,St louis,regular,non_elite,10,5.0
+FL,BRANDON,power,elite,90,2.4444
+FL,St. Pete,regular,non_elite,180,4.0
+FL,Belleair Beach,occasional,elite,10,5.0
+FL,Pass-a-Grille Beach,power,elite,730,4.726

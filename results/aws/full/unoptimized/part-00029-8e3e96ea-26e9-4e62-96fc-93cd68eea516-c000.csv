@@ -1,0 +1,25 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Seminole,occasional,non_elite,38760,3.6354
+PA,Drexel Hill,power,elite,5810,3.778
+PA,Telford,power,non_elite,1530,3.7778
+NJ,Pennsville,occasional,non_elite,3100,3.3387
+NJ,Lambertville,power,elite,7870,3.9365
+NJ,Runnemede,power,non_elite,2730,3.4066
+LA,Belle Chasse,regular,non_elite,3650,3.6329
+PA,Newportville,occasional,non_elite,280,4.1071
+PA,Montgomery,occasional,non_elite,190,4.4737
+PA,Bridgeport,occasional,elite,110,4.0
+PA,Wallingford,regular,non_elite,540,4.4815
+PA,Oakford,power,elite,20,2.5
+PA,Abington Township,power,non_elite,680,3.8824
+HI,Lula Lula,regular,elite,20,5.0
+FL,Pinellas,regular,non_elite,60,3.5
+NJ,Cedar Brook,power,elite,70,4.0
+AB,Enoch,power,non_elite,120,3.25
+NJ,Mt Ephraim,occasional,elite,10,5.0
+DE,New castle,power,elite,10,5.0
+PA,Bristol Twp,regular,elite,10,4.0
+ID,meridian,occasional,non_elite,150,4.1333
+TN,NASHVILLE AP,occasional,non_elite,60,1.0
+PA,Center City Philadelphia,power,elite,10,5.0
+PA,CLIFTON HEIGHTS,regular,non_elite,130,2.1538

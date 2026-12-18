@@ -1,0 +1,9 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Oldsmar,power,non_elite,5,2.8
+FL,Oldsmar,regular,elite,1,4.0
+IN,Fishers,power,elite,27,3.8519
+FL,Palm Harbor,power,non_elite,13,3.4615
+NJ,Willingboro,occasional,non_elite,2,5.0
+PA,Essington,occasional,non_elite,6,2.8333
+AZ,Catalina,power,non_elite,2,3.0
+TN,White House,regular,elite,1,4.0

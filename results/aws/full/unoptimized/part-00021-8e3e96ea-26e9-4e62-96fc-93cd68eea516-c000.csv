@@ -1,0 +1,31 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Pinellas Park,power,non_elite,27480,3.6139
+FL,St. Petersburg,occasional,non_elite,200440,3.774
+PA,Yardley,power,non_elite,11090,3.7115
+TN,Madison,power,non_elite,8590,3.468
+TN,Brentwood - Cool Springs,power,non_elite,20,3.0
+PA,Downingtown,power,non_elite,13860,3.5267
+IN,Brownsburg,regular,elite,600,4.05
+NJ,Runnemede,occasional,non_elite,7840,3.1607
+FL,New Port Richey,occasional,elite,550,4.2727
+NJ,Camden,power,non_elite,4220,3.6919
+FL,Safety Harbor,occasional,elite,460,4.2609
+IN,Indianpolis,power,non_elite,60,3.6667
+TN,Joelton,power,non_elite,390,3.5897
+PA,Spring House,regular,elite,160,4.0625
+NJ,Pedricktown,regular,non_elite,90,4.7778
+NJ,Gibbsboro,occasional,elite,50,4.2
+PA,CHELTENHAM,regular,non_elite,100,3.2
+FL,Town n Country,regular,elite,20,5.0
+TN,Whitehouse,power,non_elite,30,3.3333
+IN,Pleasant Township,regular,non_elite,100,3.8
+PA,Conshohoeken,occasional,non_elite,260,3.3077
+FL,TRINITY,occasional,non_elite,160,2.25
+NJ,Vincentown,regular,non_elite,1520,3.5263
+TN,Ashland,occasional,non_elite,50,2.2
+NJ,Florence Township,power,elite,40,3.75
+TN,Lavergne,regular,non_elite,20,5.0
+PA,Elverson,power,non_elite,20,2.5
+MI,Roseville,occasional,elite,20,3.0
+NV,South Reno,power,elite,190,4.4737
+PA,Pilgrim Gardens,occasional,non_elite,40,4.25

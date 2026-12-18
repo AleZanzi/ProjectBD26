@@ -1,0 +1,15 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Cherry Hill,occasional,non_elite,121,3.0661
+FL,clearwater,occasional,non_elite,1,5.0
+MO,Clayton,regular,non_elite,18,4.1667
+TN,Hermitage,occasional,non_elite,24,3.4167
+IN,New Palestine,power,non_elite,2,1.0
+IN,Plainfield,power,elite,23,4.4348
+PA,Quakertown,power,non_elite,2,4.5
+TN,Goodlettsville,occasional,non_elite,13,4.0769
+PA,Audubon,power,non_elite,4,3.0
+IN,Mooresville,power,elite,5,4.8
+PA,Folsom,occasional,elite,1,5.0
+PA,New Hope,regular,elite,7,3.0
+PA,Furlong,power,elite,1,4.0
+MO,Twin Oaks,regular,non_elite,1,1.0

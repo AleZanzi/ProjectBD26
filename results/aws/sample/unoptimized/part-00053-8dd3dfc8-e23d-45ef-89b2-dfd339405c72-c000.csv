@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Tampa,power,elite,1047,4.0277
+PA,Havertown,power,elite,56,4.25
+FL,Lutz,occasional,non_elite,72,3.8333
+NJ,Ewing,power,non_elite,1,4.0
+TN,Goodlettsville,regular,non_elite,15,3.8667
+NJ,Mt Laurel,power,non_elite,2,3.0
+MO,Sappington,regular,non_elite,2,3.5
+NJ,Haddon Heights,power,non_elite,2,3.5
+PA,Huntingdon Valley,regular,non_elite,11,3.8182
+PA,Green Lane,occasional,non_elite,1,5.0

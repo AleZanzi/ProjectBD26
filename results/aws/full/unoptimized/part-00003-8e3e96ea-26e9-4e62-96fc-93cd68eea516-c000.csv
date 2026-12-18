@@ -1,0 +1,37 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Springfield,occasional,non_elite,39840,2.8918
+IN,Greenwood,occasional,non_elite,65450,3.3155
+PA,Springfield,power,elite,17710,3.5071
+AZ,Oro Valley,power,non_elite,18810,3.4556
+CA,Goleta,occasional,elite,9750,4.0103
+NJ,Deptford,occasional,elite,140,3.5
+PA,Audubon,occasional,non_elite,7200,2.9736
+IN,Avon,regular,elite,990,3.8182
+NJ,Williamstown,regular,non_elite,5940,3.4562
+PA,Frazer,occasional,non_elite,4610,3.2495
+PA,Conshohocken,power,non_elite,29860,3.5871
+PA,Media,occasional,elite,790,4.0253
+AB,NW Edmonton,occasional,non_elite,50,3.6
+TN,Berry Hill,occasional,elite,20,4.5
+AB,Southeast Edmonton,power,elite,230,3.7391
+NJ,Deptford Township,occasional,non_elite,3850,3.1221
+TN,Joelton,power,elite,540,3.7593
+IL,St Louis,power,non_elite,40,4.5
+LA,Luling,occasional,non_elite,570,3.4912
+NJ,Cinnaminson,regular,elite,340,3.9706
+NV,Spanish Springs,regular,elite,40,4.0
+PA,Pipersville,occasional,elite,50,3.8
+FL,Key Largo,occasional,non_elite,40,4.75
+MO,High Ridge,regular,elite,230,4.1739
+PA,Frazer,regular,elite,210,3.2381
+PA,Milmont Park,power,elite,190,3.5263
+IL,OFallon,occasional,elite,10,1.0
+FL,wesley chapel,power,elite,10,3.0
+FL,CLEARWATER BEACH,regular,non_elite,10,5.0
+FL,University Park,occasional,elite,10,5.0
+PA,Upper Darby PA,regular,non_elite,10,1.0
+DE,Centreville,regular,non_elite,20,5.0
+LA,Covington,regular,non_elite,30,5.0
+PA,Glenmore,power,non_elite,30,3.6667
+LA,Downtown,regular,elite,10,4.0
+PA,Wrightstown,occasional,elite,10,5.0

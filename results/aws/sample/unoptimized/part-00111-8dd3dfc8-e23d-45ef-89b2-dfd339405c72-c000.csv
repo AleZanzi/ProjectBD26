@@ -1,0 +1,13 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Indianapolis,regular,non_elite,494,3.7652
+PA,Ridley Park,regular,non_elite,3,4.0
+PA,Ivyland,occasional,non_elite,2,5.0
+NJ,Pitman,occasional,non_elite,5,4.2
+IN,Carmel,regular,elite,16,4.25
+FL,Temple Terrace,regular,elite,1,4.0
+PA,Fairless Hills,occasional,non_elite,8,4.375
+ID,Boise City,power,elite,3,3.6667
+NJ,Glendora,power,elite,1,4.0
+TN,Old Hickory,occasional,non_elite,7,4.0
+PA,Downingtown,power,elite,6,4.1667
+TN,Kingston Springs,occasional,non_elite,2,3.0

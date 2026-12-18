@@ -1,0 +1,10 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Avon,power,elite,11,4.1818
+IN,Carmel,power,elite,55,3.9273
+PA,Yardley,power,elite,3,4.6667
+NJ,Eastampton Township,regular,non_elite,1,1.0
+PA,Skippack,regular,non_elite,3,3.0
+NJ,Monroe Township,power,non_elite,1,4.0
+FL,Dade City,occasional,non_elite,1,3.0
+IN,Greenfield,occasional,non_elite,1,4.0
+NJ,Haddon Twp,power,non_elite,1,3.0

@@ -1,0 +1,35 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Wesley Chapel,regular,non_elite,59470,3.5287
+FL,Lutz,power,non_elite,34360,3.6304
+NJ,Turnersville,regular,non_elite,8360,3.3002
+PA,Pennsburg,regular,non_elite,1190,3.3361
+NJ,Marlton,occasional,non_elite,57710,3.3687
+NJ,Delran,power,non_elite,3860,3.4611
+PA,Fort Washington,regular,non_elite,7260,3.5069
+MO,Saint Ann,regular,non_elite,4020,3.5597
+FL,Port Richey,power,non_elite,12010,3.4546
+AB,Sherwood Park,power,non_elite,4920,3.4411
+IN,Whitestown,occasional,non_elite,6370,3.4411
+NJ,Lawnside,power,elite,550,3.5455
+NJ,Pemberton,regular,elite,20,4.5
+LA,new orleans,occasional,non_elite,110,2.7273
+FL,Thonotosassa,regular,non_elite,1100,4.2
+PA,Kulpsville,power,non_elite,1040,3.8077
+PA,Perkasie,occasional,elite,30,2.3333
+LA,French Quarter,occasional,non_elite,530,4.4906
+FL,Pass-a-Grille,occasional,non_elite,40,5.0
+PA,Pennsburg,regular,elite,60,3.5
+DE,Pike Creek,regular,non_elite,740,3.9189
+TN,Nolenville,occasional,non_elite,90,5.0
+MA,Lynnfield,occasional,non_elite,350,1.3714
+NJ,Lawrence Township,regular,elite,20,4.5
+FL,NEW PORT RICHEY,power,non_elite,80,2.125
+TN,MADISON,regular,non_elite,30,1.0
+FL,Petersburg,power,elite,100,4.2
+PA,Zieglerville,occasional,elite,10,5.0
+IN,Lebanon,occasional,elite,10,1.0
+PA,Creamery,occasional,non_elite,400,4.2
+NJ,Mt Ephraim,occasional,non_elite,200,2.55
+FL,South Tampa,occasional,non_elite,1010,3.8416
+CA,Reno,power,elite,10,5.0
+LA,Mississauga,regular,non_elite,80,4.125

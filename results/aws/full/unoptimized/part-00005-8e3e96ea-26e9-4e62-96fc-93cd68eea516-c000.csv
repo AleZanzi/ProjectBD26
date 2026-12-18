@@ -1,0 +1,33 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Cherry Hill,regular,non_elite,96690,3.5523
+NJ,Ewing Township,power,elite,1660,3.9036
+PA,Sumneytown,occasional,non_elite,230,3.8261
+NJ,Clayton,power,non_elite,450,3.5111
+PA,Radnor,occasional,non_elite,4760,3.6471
+PA,Trooper,power,elite,350,4.0
+NJ,Pitman,regular,non_elite,5480,3.7828
+PA,Wyncote,regular,non_elite,3280,2.811
+MO,Saint Louis,occasional,non_elite,30,1.0
+PA,Cheltenham,power,elite,1100,3.8727
+TN,Rural Hill,occasional,non_elite,20,3.0
+IN,Whitestown,regular,elite,450,4.0667
+PA,Melrose Park,occasional,non_elite,160,3.6875
+FL,San Antonio,occasional,non_elite,2070,3.8937
+PA,Crum Lynne,occasional,non_elite,420,2.8571
+PA,Penn Valley,power,non_elite,60,4.3333
+MO,Warson Woods,regular,non_elite,490,3.1224
+MO,Barnhart,power,elite,10,3.0
+IL,Swansea,occasional,elite,20,4.5
+NJ,Deptford Township,occasional,elite,40,3.5
+TN,Fairview,power,non_elite,30,3.3333
+NJ,Mt Holly,regular,non_elite,310,3.5806
+PA,Hulmeville,regular,elite,30,4.3333
+IL,Madison,power,non_elite,30,3.6667
+TN,Spring Hill,occasional,non_elite,100,3.0
+PA,Gulph Mills,regular,non_elite,590,3.4915
+CA,Real Goleta,occasional,non_elite,380,1.6316
+TN,DONELSON,power,elite,10,4.0
+NJ,Bridgeton,occasional,non_elite,110,4.3636
+IN,INDIANAPOLIS,occasional,non_elite,30,2.3333
+FL,BRANDON,power,non_elite,110,2.4545
+ID,San Anselmo,regular,non_elite,10,4.0

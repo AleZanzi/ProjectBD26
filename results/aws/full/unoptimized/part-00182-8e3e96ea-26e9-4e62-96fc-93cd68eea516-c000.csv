@@ -1,0 +1,33 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Chester,regular,non_elite,2810,2.8719
+CA,Isla Vista,power,elite,9960,3.8122
+CA,Carpinteria,power,elite,11710,4.0999
+NJ,Pennsville,power,non_elite,890,3.5955
+MO,Affton,regular,non_elite,2770,3.9097
+AB,Sherwood Park,regular,non_elite,9510,3.6404
+FL,Indian Shores,power,elite,3320,3.9789
+NJ,Cinnaminson,power,elite,6010,3.8968
+MO,Webster Groves,power,non_elite,9310,3.8314
+PA,Holmes,power,elite,1270,3.4803
+PA,Wynnewood,power,non_elite,8790,3.3697
+IL,Waterloo,regular,elite,90,4.4444
+PA,Furlong,power,non_elite,480,4.1875
+NJ,Gloucester Township,occasional,non_elite,2810,3.9431
+MO,Ladue,regular,elite,120,3.9167
+MO,Shrewsbury,occasional,non_elite,1610,3.5901
+DE,Newport,occasional,non_elite,1290,3.7674
+AB,Saint Albert,occasional,non_elite,1210,3.6942
+NJ,"Cherry Hill,",power,non_elite,20,5.0
+TN,Pegram,occasional,non_elite,130,4.2308
+PA,gilbertsville,regular,non_elite,20,5.0
+NJ,Florence,power,elite,270,3.3333
+FL,Tarpon springs,occasional,non_elite,1770,3.6158
+PA,Newtown square,regular,non_elite,20,2.5
+NV,"Sparks,",regular,non_elite,30,5.0
+PA,Cornwells Hts,occasional,non_elite,260,1.0
+FL,Safety  Harbor,regular,elite,50,4.6
+AZ,Summerhaven,occasional,non_elite,20,3.0
+TN,Joelton,regular,elite,80,3.375
+FL,LITHIA,power,non_elite,40,2.0
+PA,Philadephia,regular,elite,90,2.2222
+NV,Reno Sparks,regular,non_elite,90,3.5556

@@ -1,0 +1,15 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Tampa,power,non_elite,554,3.9856
+MO,Saint Charles,regular,non_elite,4,3.25
+NJ,Ewing,power,elite,3,3.6667
+MO,Brentwood,occasional,non_elite,17,3.5882
+LA,Metairie,power,non_elite,48,4.0417
+NJ,Bordentown,occasional,non_elite,25,4.04
+NJ,Delran,regular,non_elite,5,4.4
+MO,Earth City,power,non_elite,1,4.0
+NJ,Sicklerville,power,elite,3,3.6667
+NJ,Lumberton,power,non_elite,2,2.0
+TN,Gallatin,power,non_elite,1,4.0
+DE,Marshallton,occasional,non_elite,1,5.0
+FL,Treasure Island,occasional,elite,1,3.0
+PA,Radnor,regular,elite,1,4.0

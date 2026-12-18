@@ -1,0 +1,9 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Philadelphia,occasional,non_elite,2330,3.685
+PA,Norristown,regular,non_elite,19,3.5789
+AB,Edmonton,occasional,elite,9,3.8889
+NJ,Lumberton,occasional,non_elite,6,2.1667
+FL,St. Petersburg,occasional,elite,11,4.5455
+NJ,Clarksboro,occasional,non_elite,3,2.6667
+PA,Phoenixville,power,non_elite,14,2.5
+CA,Montecito,regular,elite,4,4.25

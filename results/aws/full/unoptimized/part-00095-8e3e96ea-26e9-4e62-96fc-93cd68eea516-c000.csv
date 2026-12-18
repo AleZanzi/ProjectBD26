@@ -1,0 +1,35 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Plymouth Meeting,power,elite,14690,3.5936
+PA,Warminster,occasional,non_elite,27820,3.3641
+FL,Pinellas Park,regular,non_elite,47320,3.7411
+FL,Dover,occasional,non_elite,3610,2.3435
+IN,McCordsville,occasional,non_elite,4070,3.7101
+MO,St Charles,power,elite,8920,3.8352
+PA,Chester Springs,occasional,non_elite,10020,3.5499
+PA,Paoli,power,elite,5330,3.7674
+NJ,Medford,regular,elite,590,4.1356
+NJ,Mt Laurel,regular,elite,210,2.619
+IN,Nashville,occasional,elite,10,5.0
+FL,North Redington Beach,power,non_elite,1590,3.7547
+PA,Souderton,power,elite,2160,4.1065
+MO,Hazelwood,power,non_elite,2550,3.3294
+PA,philadelphia,power,non_elite,240,4.125
+PA,Darby,occasional,elite,30,3.6667
+FL,Claerwater,regular,non_elite,50,2.8
+PA,Rosemont,power,elite,590,3.9153
+CA,Truckee,regular,elite,50,4.8
+PA,Oakford,power,non_elite,50,3.2
+PA,Tinicum,power,elite,110,3.9091
+AZ,Maran,power,non_elite,70,2.1429
+NJ,Eastampton Township,power,elite,150,3.6
+MO,South County,power,non_elite,30,2.6667
+NV,Carson City,power,non_elite,20,5.0
+PA,Primos,regular,elite,10,3.0
+PA,Garnet Valley,occasional,elite,20,4.5
+NJ,"Mount Holly,",power,non_elite,40,3.5
+FL,St Petersurg,occasional,non_elite,10,5.0
+MO,Lemay Ferry,regular,non_elite,120,2.0
+NJ,Tren,power,non_elite,20,3.5
+FL,Land O'lakes,power,elite,100,2.0
+PA,Philadelphia (Northeast Philly),regular,non_elite,70,3.0
+PA,NORRISTOWN,power,non_elite,130,3.1538

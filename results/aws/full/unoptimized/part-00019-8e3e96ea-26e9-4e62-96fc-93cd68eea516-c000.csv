@@ -1,0 +1,25 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,New Hope,regular,non_elite,29770,3.7071
+MO,Creve Coeur,power,elite,20790,3.7744
+FL,Seminole,occasional,elite,600,4.3333
+TN,Brentwood,regular,non_elite,56060,3.6712
+NJ,Ewing Township,occasional,non_elite,9010,3.444
+TN,Greenbrier,power,non_elite,300,3.8667
+PA,Erdenheim,power,non_elite,490,3.5102
+AZ,TUCSON,power,elite,370,4.2703
+NJ,W. Berlin,regular,non_elite,80,2.625
+MO,St.Louis,regular,non_elite,520,3.3654
+NV,Sun Valley,power,non_elite,1300,3.4154
+DE,Wilimington,power,elite,260,3.5
+NJ,MARLTON,power,non_elite,20,5.0
+IL,Caseyville,occasional,elite,30,2.0
+PA,Skippack Village,power,elite,330,4.1818
+FL,Spring HIll,regular,non_elite,10,5.0
+NJ,Haddon Twp,power,elite,80,2.5
+AZ,Summerhaven,regular,non_elite,10,2.0
+NJ,Moorestown-Lenola,occasional,elite,10,5.0
+FL,HUdson,power,elite,10,5.0
+PA,Elverson,regular,elite,80,3.375
+PA,Wilmington,power,elite,20,4.0
+PA,Mt. Airy,occasional,non_elite,130,4.3077
+NJ,North Maple Shade,occasional,non_elite,130,3.5385

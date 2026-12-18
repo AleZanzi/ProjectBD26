@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Glen Mills,occasional,non_elite,34,2.7941
+DE,Hockessin,occasional,non_elite,16,2.9375
+FL,Wesley Chapel,power,non_elite,24,3.75
+NJ,Lambertville,regular,elite,11,3.8182
+MO,Fenton,occasional,non_elite,25,2.76
+PA,Garnet Valley,power,elite,1,5.0
+NJ,Haddonfield,occasional,elite,1,4.0
+NV,Virginia City,occasional,non_elite,4,3.75
+IL,Scott AFB,power,elite,1,1.0
+IN,Carmel,occasional,elite,1,3.0
+FL,Indian Shores,power,non_elite,3,4.6667

@@ -1,0 +1,7 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Saint Louis,power,elite,267,4.0861
+TN,Smyrna,regular,non_elite,13,4.6154
+NJ,Burlington,occasional,non_elite,19,2.8421
+PA,Pottstown,power,non_elite,7,3.7143
+FL,Holiday,regular,non_elite,11,4.5455
+FL,Indian Shores,occasional,elite,2,3.5

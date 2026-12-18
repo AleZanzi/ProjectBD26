@@ -1,0 +1,36 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Avon,regular,non_elite,21370,3.5508
+PA,Spring House,power,non_elite,2710,3.6605
+TN,Gallatin,regular,non_elite,7910,3.4526
+NJ,Audubon,occasional,non_elite,6700,3.4537
+NJ,Woodbury Heights,regular,elite,70,4.0
+NJ,Brooklawn,occasional,non_elite,2250,2.76
+NJ,Salem,power,elite,200,3.55
+NJ,Clayton,occasional,non_elite,1260,3.5317
+FL,Palmetto,regular,non_elite,840,3.2976
+IN,Mooresville,occasional,non_elite,7280,3.5934
+PA,Horsham,occasional,elite,400,3.675
+TN,Kingston Springs,occasional,elite,60,3.5
+NJ,Monroe Township,power,elite,190,4.1053
+FL,Carrollwood,power,non_elite,440,3.1591
+PA,Eagleville,power,non_elite,1920,3.6302
+NJ,Columbus,occasional,elite,130,4.0
+FL,Treasure Is,regular,non_elite,270,3.6296
+PA,Aldan,regular,non_elite,470,3.6383
+NJ,Carneys Point,regular,elite,80,4.375
+IN,Southport,power,non_elite,430,3.1628
+NJ,Logan Township,power,elite,350,3.8
+CA,Valencia,occasional,non_elite,70,3.8571
+CA,Santa Barbra,power,non_elite,30,3.3333
+PA,Pine Forge,occasional,non_elite,200,3.6
+PA,Douglassville,regular,non_elite,240,3.875
+PA,Douglassville,power,non_elite,110,4.0
+PA,Maple Glen,regular,elite,30,4.6667
+MO,High Ridge,occasional,elite,120,4.3333
+NV,Reno Nevada,power,non_elite,10,1.0
+PA,Chester Heights,regular,non_elite,50,1.8
+PA,Williamsport,occasional,non_elite,30,3.6667
+FL,chicago,regular,non_elite,40,4.0
+FL,Greater Carrollwood,power,elite,60,4.3333
+FL,Bradenton Beach,power,non_elite,10,3.0
+NJ,Pennsaulen,occasional,non_elite,60,1.0

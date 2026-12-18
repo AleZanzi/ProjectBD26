@@ -1,0 +1,18 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Saint Petersburg,power,non_elite,174,3.8736
+FL,Temple Terrace,power,non_elite,12,3.5
+PA,Skippack,occasional,non_elite,2,3.5
+TN,Smyrna,occasional,elite,1,4.0
+PA,Plymouth Meeting,occasional,non_elite,16,3.25
+NV,Reno,occasional,elite,53,3.8679
+NJ,Eastampton Township,occasional,non_elite,1,1.0
+NJ,Oaklyn,power,non_elite,6,3.3333
+FL,Clearwater Beach,power,non_elite,14,3.9286
+AZ,Sahuarita,occasional,non_elite,14,3.1429
+LA,Jefferson,power,non_elite,1,4.0
+PA,Levittown,power,non_elite,2,5.0
+NJ,Stratford,occasional,non_elite,3,3.3333
+NJ,Westmont,power,elite,3,3.6667
+NJ,Florence Township,occasional,non_elite,1,5.0
+TN,Goodletsville,occasional,non_elite,2,5.0
+LA,Saint Rose,occasional,non_elite,2,3.5

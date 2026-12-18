@@ -1,0 +1,36 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Gibsonton,occasional,non_elite,4850,3.7072
+NJ,Sewell,regular,non_elite,15810,3.6211
+PA,Clifton Heights,regular,non_elite,4330,3.5566
+FL,Land O Lakes,power,elite,3370,3.9318
+FL,Safety Harbor,power,non_elite,10810,4.0527
+NJ,Camden,occasional,non_elite,11960,3.3687
+PA,Marcus Hook,regular,elite,60,3.8333
+NJ,Stratford,power,elite,1580,3.7342
+PA,Parkside,power,non_elite,200,3.4
+CA,Tampa,occasional,non_elite,140,5.0
+MO,Berkeley,power,non_elite,220,2.5455
+NJ,West Collingswood Heights,occasional,non_elite,470,2.8298
+NJ,Newfield,occasional,non_elite,950,3.6842
+NJ,Southampton,regular,elite,100,4.1
+IN,Southport,regular,non_elite,500,3.64
+PA,Mendenhall,occasional,elite,30,3.6667
+TN,"Nashville,",occasional,elite,30,4.6667
+PA,Concordville,occasional,non_elite,910,2.2747
+PA,Saint Peters,power,elite,120,4.0
+AZ,Tuscon,regular,elite,170,3.9412
+DE,Elsmere,occasional,non_elite,380,4.0
+NJ,Beverly,power,non_elite,210,3.6667
+ID,Star,occasional,non_elite,90,1.8889
+FL,Tierre Verde,power,elite,90,4.6667
+PA,"Feasterville-Trevose, PA",power,non_elite,120,4.6667
+MO,"Maryland Height, MO",occasional,non_elite,100,5.0
+TN,Belle Meade,occasional,elite,30,3.6667
+IN,"Indianapolis,",power,non_elite,40,2.5
+AZ,Rillito,regular,elite,10,5.0
+LA,kenner,regular,non_elite,70,4.5714
+IN,Bargersville,power,elite,210,4.381
+NJ,W Cherry Hill,power,elite,290,3.1724
+PA,N.Wales,power,non_elite,50,1.2
+PA,Wilmington,occasional,non_elite,70,1.5714
+IN,Oaklandon,regular,elite,10,2.0

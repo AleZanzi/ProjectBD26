@@ -1,0 +1,10 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Port Richey,regular,non_elite,15,3.7333
+PA,Media,power,elite,13,4.3846
+PA,Newportville,power,non_elite,1,5.0
+DE,Pike Creek,occasional,non_elite,1,5.0
+DE,Christiana,power,non_elite,2,4.5
+FL,Temple Terrace,regular,non_elite,5,4.0
+LA,Terrytown,power,elite,2,3.5
+NJ,Elmer,power,elite,1,3.0
+PA,Feasterville-Trevose,regular,non_elite,3,5.0

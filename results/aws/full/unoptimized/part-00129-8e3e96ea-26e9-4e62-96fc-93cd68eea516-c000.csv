@@ -1,0 +1,37 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Ambler,regular,non_elite,24160,3.9292
+NJ,Willingboro,power,non_elite,1230,3.3496
+PA,North Wales,power,non_elite,22740,3.5053
+NJ,Eastampton,occasional,non_elite,1750,3.7257
+IN,Fishers,power,non_elite,22290,3.6626
+FL,Dunedin,power,elite,50170,4.0931
+PA,Wynnewood,regular,non_elite,11650,3.4094
+PA,Willow Grove,regular,elite,1280,3.625
+NJ,Columbus,power,non_elite,990,3.5556
+PA,Boyertown,regular,non_elite,2200,4.0136
+MO,University City,regular,non_elite,14090,3.9787
+LA,Harvey,occasional,elite,870,4.0115
+AZ,Marana,power,non_elite,5530,3.4955
+CA,Montecito,occasional,elite,2160,4.287
+MO,High Ridge,occasional,non_elite,4710,3.4586
+NV,Verdi,regular,elite,1120,3.5446
+PA,Warminster,occasional,elite,210,3.9048
+FL,LARGO,regular,non_elite,150,2.4
+PA,Spring City,occasional,elite,130,3.6154
+PA,"Havertown, PA",occasional,non_elite,30,1.0
+NV,Washoe Valley,occasional,elite,50,3.2
+NJ,Mt Laurel,occasional,elite,100,1.7
+NJ,Washington Township,regular,non_elite,590,3.661
+PA,New Britian,occasional,non_elite,30,4.0
+FL,Pinellas,power,elite,90,3.5556
+FL,Wesley chapel,occasional,non_elite,50,3.2
+FL,ST. PETERSBURG,power,non_elite,70,2.2857
+PA,Saint Davids,power,elite,140,2.3571
+PA,Wycombe,occasional,non_elite,320,3.3125
+PA,Jeffersonville,power,non_elite,390,3.359
+FL,saint petersburg,regular,non_elite,40,4.25
+PA,Lionville,occasional,non_elite,560,2.8571
+PA,Franconia,power,elite,30,3.3333
+FL,MacDill AFB,occasional,elite,30,4.6667
+PA,Williamsport,power,non_elite,10,2.0
+NJ,Franklinville,regular,elite,10,5.0

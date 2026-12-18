@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Tierra Verde,regular,non_elite,5,4.6
+IL,O Fallon,power,elite,4,4.0
+FL,Dunedin,regular,non_elite,42,4.0238
+FL,Largo,power,elite,17,3.6471
+MO,Richmond Heights,regular,elite,4,3.75
+IL,Swansea,occasional,non_elite,2,3.0
+DE,New Castle,power,elite,6,3.3333
+PA,Bala Cynwyd,occasional,elite,2,4.5
+TN,Madison,regular,elite,1,5.0
+PA,Richboro,regular,non_elite,1,5.0

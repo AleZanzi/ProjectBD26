@@ -1,0 +1,39 @@
+state,city,band,elite_status,num_reviews,avg_stars
+TN,Nashville,power,elite,805460,3.9607
+PA,West Chester,regular,non_elite,74000,3.7704
+ID,Boise,regular,non_elite,244170,3.7991
+CA,Goleta,regular,non_elite,100200,3.7825
+PA,Plymouth Meeting,regular,non_elite,21040,3.2723
+NJ,Cherry Hill,power,non_elite,70980,3.5221
+PA,Wayne,regular,non_elite,40000,3.7213
+TN,Mount Juliet,regular,non_elite,21960,3.7263
+TN,Antioch,occasional,non_elite,33610,3.2835
+PA,Jenkintown,regular,elite,680,4.0
+PA,Lahaska,occasional,non_elite,8730,3.2325
+NJ,Woodbury Heights,power,non_elite,780,3.3333
+PA,Berwyn,occasional,non_elite,16460,3.5328
+PA,Collingdale,power,non_elite,1120,3.5536
+FL,Saint Pete Beach,regular,non_elite,9200,3.9174
+PA,King Of Prussia,power,non_elite,15260,3.2824
+PA,Erdenheim,power,elite,330,4.1212
+CA,Carpinteria,occasional,elite,6120,4.0588
+MO,Ladue,regular,non_elite,1370,3.5474
+LA,French Quarter,regular,non_elite,50,5.0
+TN,La Vergne,occasional,elite,40,4.75
+NJ,Hilltop,regular,non_elite,60,4.8333
+FL,Kenneth,occasional,non_elite,210,4.0476
+TX,Houston,occasional,non_elite,130,1.6154
+NJ,Magnolia,regular,elite,20,5.0
+IN,Southport,occasional,non_elite,780,3.4487
+PA,Buckingham,regular,elite,190,4.0
+MO,St. Peters,occasional,non_elite,1030,4.8058
+NJ,Pennsville Township,power,non_elite,120,3.4167
+AZ,Casas Adobes,regular,non_elite,150,3.2667
+NJ,Pine Hill,regular,elite,10,4.0
+LA,Bywater,regular,non_elite,290,4.1724
+PA,AMBLER,occasional,non_elite,60,2.5
+IN,AVON,regular,non_elite,70,3.5714
+IN,AVON,power,non_elite,10,2.0
+FL,Redingtn Shores,occasional,non_elite,30,5.0
+FL,Ybor City,regular,elite,70,3.2857
+FL,CLEARWATER,regular,non_elite,110,2.6364

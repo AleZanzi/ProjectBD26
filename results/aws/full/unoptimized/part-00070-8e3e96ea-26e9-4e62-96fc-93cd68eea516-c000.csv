@@ -1,0 +1,35 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Tarpon Springs,power,non_elite,22480,3.8118
+TN,La Vergne,occasional,non_elite,7400,3.3851
+MO,Florissant,occasional,non_elite,30920,3.24
+NJ,Sewell,power,non_elite,10110,3.5638
+PA,Lederach,occasional,non_elite,320,3.7188
+NJ,Delran,power,elite,2730,3.8059
+FL,Treasure Island,regular,non_elite,20870,3.862
+FL,St Pete Beach,occasional,non_elite,55150,3.8992
+PA,Fairless Hills,regular,non_elite,10270,3.332
+NJ,Trenton,occasional,elite,980,4.2143
+ID,Boise City,power,non_elite,460,3.9783
+NJ,Monroeville,regular,non_elite,420,3.6905
+FL,South Pasadena,power,elite,3870,4.0129
+FL,Trinity,regular,elite,500,4.16
+LA,NEW ORLEANS,power,non_elite,30,2.3333
+PA,Forest Grove,power,elite,10,5.0
+DE,Smyrna,regular,non_elite,10,5.0
+PA,Roslyn,regular,non_elite,970,3.3093
+IN,Martinsville,power,elite,210,3.2857
+FL,Kenneth,power,non_elite,20,5.0
+NJ,Delran Twp,power,elite,30,5.0
+NJ,Delran Twp,occasional,non_elite,10,3.0
+NJ,Pemberton,occasional,elite,30,2.0
+TN,Nolensville,occasional,elite,290,4.2414
+AB,Enoch,regular,elite,50,3.8
+FL,Tampa Florida,occasional,non_elite,320,3.7188
+LA,kenner,power,non_elite,10,5.0
+MO,Blvd,power,non_elite,80,3.875
+AZ,Oro valley,occasional,non_elite,50,3.4
+PA,Lima,power,elite,80,3.75
+NJ,Mt Laurel Township,regular,elite,10,1.0
+MO,Lake Saint Louis,power,non_elite,120,1.0833
+NJ,Washington Twp,power,elite,10,5.0
+TN,Knoxville,occasional,non_elite,170,3.0588

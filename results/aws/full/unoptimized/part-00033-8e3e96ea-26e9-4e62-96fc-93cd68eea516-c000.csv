@@ -1,0 +1,31 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Indianapolis,occasional,elite,44370,4.0052
+FL,St Petersburg,power,non_elite,35560,3.7604
+PA,Plymouth Meeting,power,non_elite,15490,3.3376
+IL,O'Fallon,power,elite,8330,3.6783
+PA,Trevose,occasional,non_elite,6630,3.0573
+PA,Tinicum Township,regular,non_elite,370,2.1081
+NJ,Southampton Township,regular,non_elite,110,4.1818
+PA,Croydon,regular,non_elite,3550,4.0169
+NJ,Riverton,power,elite,670,3.9851
+MO,St.Louis,occasional,non_elite,1120,3.2768
+NJ,West Collingswood Heights,power,non_elite,280,3.3929
+CA,SANTA BARBARA AP,regular,elite,10,5.0
+PA,Audubon,occasional,elite,70,4.4286
+NJ,Newfield,power,non_elite,240,4.25
+MO,Warson Woods,power,elite,420,3.6429
+PA,Washington Crossing,power,elite,1040,4.0769
+PA,telford,regular,non_elite,20,1.0
+FL,Wesley Chapel  FL,power,non_elite,20,4.5
+NJ,Mercerville,regular,elite,20,4.5
+FL,East Lake,power,non_elite,20,2.0
+LA,Bywater,occasional,non_elite,380,4.3947
+PA,Delaware County,occasional,non_elite,80,5.0
+FL,N Redngtn Bch,power,elite,30,3.3333
+PA,Bucks County,regular,elite,10,1.0
+UT,Eagle,occasional,non_elite,160,4.75
+IN,INpolis,occasional,non_elite,30,2.0
+NJ,Stratford,occasional,elite,10,5.0
+PA,CLIFTON HEIGHTS,power,elite,60,2.8333
+PA,Feasterville Trev,power,non_elite,10,5.0
+MO,SAINT LOUIS AP,occasional,non_elite,930,1.8172

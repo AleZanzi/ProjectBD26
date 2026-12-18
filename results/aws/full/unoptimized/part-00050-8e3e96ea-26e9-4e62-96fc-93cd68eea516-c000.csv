@@ -1,0 +1,34 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Greenwood,regular,elite,3100,4.0129
+FL,Seffner,regular,non_elite,7900,3.4468
+NJ,Burlington,power,elite,6290,3.7313
+PA,Oaks,regular,non_elite,4000,3.1825
+TN,Lakewood,power,non_elite,20,5.0
+FL,North Redington Beach,occasional,non_elite,8520,4.0223
+PA,Kennett Square,occasional,elite,1170,4.2906
+NJ,Franklinville,occasional,non_elite,2470,3.6356
+NJ,Camden,occasional,elite,580,3.8103
+MO,Oakville,regular,non_elite,600,3.8
+PA,Bucks,regular,non_elite,220,3.9545
+PA,Norwood,power,elite,550,4.1091
+PA,Wallingford,occasional,non_elite,880,4.1477
+NJ,Pennsville,occasional,elite,150,3.8667
+MO,Frontenac,occasional,elite,150,4.2667
+PA,Trappe,regular,non_elite,2040,3.8922
+PA,RADNOR,power,non_elite,110,3.5455
+PA,Lenni,occasional,non_elite,110,4.7273
+PA,Philadephia,power,elite,610,2.8361
+MO,St Louis County,power,elite,390,3.9487
+NJ,Roebling,regular,non_elite,120,4.0833
+NJ,Carneys Point,occasional,elite,70,3.5714
+PA,Danboro,power,non_elite,20,4.5
+AB,West Edmonton,power,non_elite,40,1.5
+FL,Palm harbor,power,non_elite,410,4.2927
+AZ,Summerhaven,occasional,elite,10,5.0
+IN,Downtown Indianapolis,regular,non_elite,10,5.0
+FL,Boulevard,power,non_elite,30,3.6667
+TN,Nsshville,power,elite,80,3.625
+NJ,Richwood,occasional,non_elite,60,4.3333
+FL,Clearwater/ Countryside,regular,elite,50,4.4
+PA,Plymouth Township,power,elite,20,4.0
+FL,Bradenton Beach,occasional,non_elite,50,5.0

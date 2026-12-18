@@ -1,0 +1,13 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Indianapolis,occasional,non_elite,894,3.547
+PA,Upper Darby,power,elite,19,4.3684
+FL,Oldsmar,occasional,non_elite,39,3.7949
+IL,Millstadt,regular,non_elite,1,5.0
+FL,Indian Shores,regular,non_elite,7,4.1429
+MO,Earth City,occasional,non_elite,2,1.0
+TN,Old Hickory,regular,non_elite,6,4.1667
+FL,Wesley Chapel,regular,elite,2,3.5
+MO,Maplewood,occasional,elite,1,3.0
+FL,Tarpon Springs,occasional,elite,3,2.6667
+PA,Lenni,power,non_elite,1,4.0
+PA,Frazer,power,elite,1,4.0

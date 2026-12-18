@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Hudson,regular,non_elite,10,3.3
+FL,New Port Richey,occasional,non_elite,51,3.1961
+MO,Clayton,occasional,non_elite,49,4.0612
+NJ,Haddon Heights,occasional,non_elite,5,3.4
+PA,Meadowbrook,occasional,non_elite,1,1.0
+PA,Radnor,regular,non_elite,5,2.8
+NJ,Haddon,regular,non_elite,1,5.0
+NJ,Oaklyn,power,elite,1,4.0
+LA,Belle Chasse,power,elite,1,5.0
+PA,Exton,occasional,elite,1,5.0

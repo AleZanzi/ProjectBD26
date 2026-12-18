@@ -1,0 +1,43 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Clearwater,power,elite,140000,3.9271
+ID,Meridian,regular,non_elite,98270,3.6469
+IL,Fairview Heights,power,elite,11650,3.5554
+LA,Slidell,occasional,non_elite,30,3.3333
+NJ,Deptford,regular,elite,580,3.5172
+FL,Seffner,power,non_elite,4050,3.5062
+NJ,Woodbury Heights,power,elite,590,3.7288
+PA,Newtown Square,power,non_elite,12850,3.5844
+NJ,Bordentown,power,non_elite,4810,3.7318
+ID,Garden City,power,non_elite,4330,3.6651
+NJ,Woodbury Heights,occasional,elite,30,4.3333
+FL,Treasure Island,occasional,non_elite,47860,3.7342
+CA,Carpinteria,power,non_elite,12030,3.8745
+NJ,Maple Shade,power,elite,9460,3.8816
+PA,Dublin,occasional,non_elite,1970,3.9137
+PA,Blue Bell,regular,elite,620,3.6129
+PA,Haverford,occasional,elite,110,4.4545
+IN,lawrence,power,non_elite,10,1.0
+NJ,Deptford Township,regular,non_elite,2690,3.4981
+PA,Hilltown,regular,non_elite,170,4.7647
+PA,Birchrunville,regular,non_elite,370,4.4054
+LA,Bridge City,regular,non_elite,70,4.2857
+IL,Lincoln,occasional,non_elite,30,2.0
+NJ,Hammonton,occasional,elite,110,4.4545
+IL,Bellville,regular,non_elite,10,1.0
+IN,Castleton,regular,elite,80,4.875
+PA,London Grove,power,non_elite,30,4.3333
+LA,Saint Bernard,occasional,non_elite,210,4.4286
+PA,RADNOR,regular,non_elite,140,3.9286
+DE,Glen Mills,regular,non_elite,170,3.1176
+NJ,National Park,occasional,non_elite,390,3.7436
+PA,Eddystone,power,elite,320,3.875
+PA,Zieglerville,occasional,non_elite,420,3.2381
+NJ,Quinton,power,non_elite,50,2.8
+PA,Wyndmoor,regular,elite,20,4.5
+NC,Boone,occasional,non_elite,270,1.8148
+FL,Hillsborough,occasional,non_elite,120,3.9167
+CA,Santa Maria,regular,elite,10,5.0
+NJ,North Maple Shade,power,non_elite,10,1.0
+FL,wimauma,power,non_elite,20,5.0
+PA,PLYMOUTH MTNG,power,non_elite,20,3.5
+FL,Pinellas park,occasional,elite,10,5.0

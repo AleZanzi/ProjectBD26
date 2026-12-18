@@ -1,0 +1,10 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Philadelphia,power,elite,1286,3.8227
+NV,Reno,regular,elite,58,3.4138
+AZ,Tucson,regular,non_elite,624,3.7019
+FL,Lutz,power,elite,13,4.3077
+NV,Nevada,occasional,non_elite,1,5.0
+MO,Olivette,power,elite,2,4.5
+FL,St Pete Beach,regular,elite,2,3.5
+MO,Saint Ann,power,elite,4,4.5
+FL,Greater Northdale,power,elite,2,4.0

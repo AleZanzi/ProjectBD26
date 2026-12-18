@@ -1,0 +1,14 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Abington,power,non_elite,2,2.5
+PA,Wynnewood,power,elite,21,3.7619
+NV,Sparks,occasional,elite,4,4.5
+PA,Gwynedd,power,non_elite,1,5.0
+IL,Pontoon Beach,regular,non_elite,1,1.0
+FL,St Pete Beach,power,non_elite,10,3.9
+PA,Devon,power,non_elite,4,2.25
+ID,Garden City,regular,non_elite,4,5.0
+LA,Belle Chasse,occasional,non_elite,3,3.6667
+FL,Indian Shores,regular,elite,3,4.3333
+NJ,Willingboro Township,regular,non_elite,1,1.0
+PA,WEST CHESTER,occasional,non_elite,1,5.0
+PA,Primos,power,non_elite,1,5.0

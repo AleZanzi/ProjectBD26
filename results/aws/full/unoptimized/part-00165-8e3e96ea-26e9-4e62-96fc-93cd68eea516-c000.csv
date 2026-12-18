@@ -1,0 +1,36 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Saint Louis,regular,elite,83050,4.0128
+TN,Antioch,regular,non_elite,17910,3.5505
+NJ,Turnersville,power,non_elite,4590,3.4444
+FL,Saint Petersburg,regular,elite,19450,4.1913
+PA,Downingtown,occasional,non_elite,31310,3.4404
+NJ,Brooklawn,regular,elite,80,4.125
+NJ,Marlton,power,non_elite,28610,3.4757
+IN,Speedway,occasional,elite,100,4.3
+NJ,Burlington Township,occasional,non_elite,1070,1.8505
+ID,Eagle,regular,non_elite,25940,3.8265
+NJ,Mt Laurel,power,elite,300,3.4
+NJ,Clementon,power,elite,2780,3.8094
+FL,Palmetto,occasional,non_elite,2960,3.5743
+PA,Sellersville,power,non_elite,1530,3.8758
+PA,Milmont Park,power,non_elite,160,3.625
+IN,Wanamaker,regular,non_elite,130,4.6154
+IN,Fortville,power,elite,110,4.2727
+NJ,Mount Ephraim,occasional,elite,30,5.0
+LA,French Quarter,power,elite,50,4.4
+PA,Drexel Hil,power,non_elite,30,4.6667
+IL,Smithton,power,non_elite,80,4.0
+NV,Nevada,regular,elite,10,1.0
+DE,Wilimington,regular,elite,30,3.0
+MO,Marlborough,occasional,non_elite,250,3.2
+NJ,Berlin,occasional,elite,70,4.7143
+MO,St. Peters,regular,non_elite,220,4.7727
+PA,East Norristown,power,non_elite,20,5.0
+TN,View,regular,elite,10,3.0
+FL,St. Pete,occasional,non_elite,240,3.8333
+FL,Thonosassa,regular,non_elite,10,5.0
+ID,East Boise,regular,non_elite,20,3.0
+LA,Bucktown,occasional,elite,40,4.5
+IN,Franklin,regular,non_elite,10,5.0
+IL,Roxana,regular,elite,10,5.0
+NJ,Ewing Twp,occasional,non_elite,60,3.0

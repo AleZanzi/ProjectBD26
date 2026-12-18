@@ -1,0 +1,36 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NV,Sparks,occasional,non_elite,285340,3.4351
+PA,Elkins Park,occasional,non_elite,12700,3.8197
+FL,Seminole,power,non_elite,17020,3.5793
+PA,Blue Bell,regular,non_elite,17090,3.4792
+FL,St Petersburg,power,elite,45380,3.9476
+PA,Newtown,occasional,non_elite,44290,3.5925
+NJ,Bordentown,power,elite,4900,3.8224
+PA,Newtown Square,power,elite,8250,3.8424
+PA,Toughkenamon,power,non_elite,330,3.6364
+PA,Fountainville,regular,non_elite,150,2.4667
+NJ,Hainesport,power,elite,920,3.8913
+PA,Oreland,regular,non_elite,1670,3.8263
+PA,Chadds Ford,occasional,elite,290,3.7931
+IL,Sauget,power,elite,500,3.22
+NJ,Newfield,regular,non_elite,510,3.8235
+FL,Madiera Beach,occasional,non_elite,50,4.2
+TN,Old Hickory,regular,elite,260,4.1154
+NJ,Pittsgrove,power,non_elite,100,3.5
+PA,Chester Springs,occasional,elite,110,4.5455
+PA,Bensalem. Pa,regular,non_elite,180,4.9444
+PA,Trappe,occasional,non_elite,2680,3.6567
+PA,Feasterville,regular,elite,290,3.8276
+NJ,Lawrence Township,regular,non_elite,340,3.5882
+FL,Tierre Verde,occasional,non_elite,120,4.5
+PA,Rose Valley,power,elite,40,4.0
+PA,Lower Merion,power,elite,70,3.1429
+PA,Montgomery Township,power,elite,30,3.6667
+FL,Spring HIll,power,non_elite,20,3.0
+FL,Sun City,occasional,non_elite,590,2.3559
+DE,Aston,regular,non_elite,20,5.0
+TN,Nsshville,power,non_elite,30,4.0
+MO,Bellefontaine,regular,non_elite,10,1.0
+LA,French Quarter - CBD,power,elite,70,3.8571
+IL,Foster Pond,regular,elite,30,4.6667
+MO,Woodson Terrace,power,elite,90,2.8889

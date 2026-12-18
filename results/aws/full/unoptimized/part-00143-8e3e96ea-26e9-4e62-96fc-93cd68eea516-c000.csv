@@ -1,0 +1,35 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Chesterfield,regular,non_elite,13450,3.7613
+MO,Chesterfield,occasional,non_elite,21970,3.6099
+IL,Belleville,power,non_elite,12250,3.5796
+TN,Goodlettsville,power,non_elite,5530,3.5154
+PA,Langhorne,power,elite,13620,3.6057
+IN,Plainfield,power,non_elite,6990,3.3877
+PA,Lansdale,power,elite,13170,3.8762
+FL,Apollo Beach,occasional,non_elite,16740,3.601
+PA,Morrisville,occasional,non_elite,11570,3.6387
+TN,Gallatin,occasional,elite,230,3.6087
+PA,Feasterville Trevose,occasional,non_elite,9660,3.3209
+MO,Hazelwood,occasional,non_elite,10710,2.7554
+NJ,Camden,power,elite,6080,3.8388
+CA,Summerland,power,elite,1780,4.1798
+LA,Arabi,occasional,non_elite,3300,4.3515
+NJ,Mullica Hill,regular,elite,290,4.2414
+IL,Caseyville,regular,non_elite,1140,3.5614
+NJ,Voorhees,occasional,elite,400,4.175
+IN,Avon,occasional,elite,450,4.0444
+PA,Rushland,occasional,non_elite,40,4.0
+MO,Charlack,power,elite,20,3.0
+PA,Cornwells Heights,power,non_elite,40,1.75
+FL,largo,occasional,non_elite,140,2.9286
+IL,Smithton,power,elite,90,4.3333
+PA,Newtown Sq,power,non_elite,20,5.0
+PA,Feasterville-Trevose,regular,elite,140,3.7143
+IN,Cumberland,regular,non_elite,60,3.8333
+ID,Horseshoe Bend,power,elite,30,5.0
+PA,Wyndmoor,occasional,elite,10,5.0
+TN,Clarksville,occasional,non_elite,240,3.9583
+FL,Redingtn Shores,regular,non_elite,20,4.5
+FL,CLEARWATER,power,elite,210,3.4286
+TN,South Madison,power,non_elite,30,3.0
+NJ,Pennsaulen,regular,non_elite,20,1.0

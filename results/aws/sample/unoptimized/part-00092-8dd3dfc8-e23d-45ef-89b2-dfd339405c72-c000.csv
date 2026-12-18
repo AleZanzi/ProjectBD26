@@ -1,0 +1,13 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NV,Reno,occasional,non_elite,1126,3.5844
+PA,Aston,occasional,non_elite,12,3.9167
+PA,Pottstown,occasional,non_elite,19,3.5789
+FL,Indian Rocks Beach,occasional,elite,1,3.0
+PA,Newtown,power,elite,9,4.0
+PA,Phila,occasional,non_elite,2,4.5
+NJ,Woodbury,power,non_elite,5,2.6
+AZ,Vail,occasional,non_elite,6,4.0
+PA,Feasterville Trevose,power,elite,6,3.5
+FL,Saint Pete Beach,power,elite,3,3.6667
+NJ,Mt. Laurel,regular,non_elite,4,2.5
+PA,Pipersville,regular,non_elite,1,5.0

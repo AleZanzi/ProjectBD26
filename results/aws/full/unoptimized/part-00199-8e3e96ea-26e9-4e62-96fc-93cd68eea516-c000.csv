@@ -1,0 +1,29 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Pottstown,regular,non_elite,20820,3.6311
+PA,Souderton,occasional,non_elite,11120,3.6115
+FL,Zephyrhills,power,non_elite,3630,3.741
+PA,Clifton Heights,power,elite,2540,3.7717
+MO,Ferguson,occasional,non_elite,4940,3.7551
+NJ,Somerdale,power,elite,2630,3.8061
+TN,Hermitage,occasional,elite,910,4.2747
+MO,High Ridge,power,non_elite,2110,3.8483
+PA,philadelphia,occasional,elite,70,4.2857
+PA,Kulpsville,occasional,non_elite,1930,3.7617
+PA,Thornton,regular,non_elite,270,3.037
+PA,Solebury,occasional,elite,10,2.0
+PA,Center Square,power,non_elite,60,2.8333
+PA,Cedars,regular,non_elite,1300,4.2692
+PA,Upper Southampton Township,power,non_elite,30,4.0
+PA,Yeadon,occasional,elite,10,3.0
+PA,West Conshohocken,occasional,elite,70,3.2857
+MT,Kalispell,occasional,non_elite,20,5.0
+PA,Green Lane,power,elite,200,4.2
+TN,Whitehouse,occasional,non_elite,20,1.0
+PA,horsham,regular,non_elite,30,5.0
+AB,Sherwood,power,non_elite,90,4.1111
+PA,Philiidelphia,regular,non_elite,10,5.0
+MO,Imperial,occasional,elite,10,4.0
+PA,Upper Pottsgrove,power,non_elite,150,3.2667
+IL,East St Louis,occasional,elite,10,4.0
+PA,Merion,occasional,non_elite,200,4.35
+PA,Norwood,occasional,elite,10,4.0

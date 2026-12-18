@@ -1,0 +1,22 @@
+state,city,band,elite_status,num_reviews,avg_stars
+TN,Nashville,power,non_elite,330,3.5667
+NJ,Lambertville,regular,non_elite,5,4.4
+MO,Des Peres,regular,non_elite,3,2.3333
+PA,Norwood,power,non_elite,1,4.0
+PA,Wyndmoor,regular,non_elite,1,5.0
+FL,Oldsmar,regular,non_elite,29,4.2414
+PA,Feasterville,regular,non_elite,2,2.5
+NJ,Woodbury Heights,occasional,non_elite,2,4.0
+IN,Whitestown,regular,non_elite,3,3.6667
+FL,St. Petersburg,regular,elite,13,4.3077
+PA,Devon,power,elite,4,3.25
+NJ,Mercerville,occasional,non_elite,1,4.0
+NJ,Woodbury,regular,elite,1,4.0
+IN,Camby,occasional,non_elite,2,1.5
+TN,Hendersonville,occasional,elite,2,4.5
+FL,North Redington Beach,occasional,elite,1,3.0
+NJ,Mansfield,regular,non_elite,1,1.0
+AB,Beaumont,power,elite,1,3.0
+AZ,Sahuarita,regular,elite,1,2.0
+ID,St Boise,power,non_elite,1,1.0
+PA,Washington Crossing,occasional,non_elite,1,4.0

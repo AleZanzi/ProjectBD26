@@ -1,0 +1,17 @@
+state,city,band,elite_status,num_reviews,avg_stars
+LA,New Orleans,occasional,elite,169,4.2071
+PA,Royersford,regular,non_elite,11,3.7273
+AZ,Marana,regular,non_elite,3,2.0
+MO,St. Charles,power,non_elite,7,3.4286
+PA,Avondale,regular,non_elite,3,2.3333
+MO,Arnold,occasional,non_elite,16,3.4375
+IL,Pontoon Beach,occasional,non_elite,1,2.0
+TN,Nolensville,regular,elite,1,4.0
+ID,Boise,regular,elite,11,3.3636
+MO,Valley Park,regular,non_elite,11,4.1818
+PA,Plumsteadville,occasional,non_elite,1,5.0
+FL,Spring Hill,regular,elite,1,1.0
+PA,Marcus Hook,regular,non_elite,2,5.0
+IN,Martinsville,power,non_elite,1,4.0
+AZ,Tuscon,occasional,non_elite,1,5.0
+NJ,Mantua Township,occasional,non_elite,1,5.0

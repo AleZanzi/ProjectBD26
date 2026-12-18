@@ -1,0 +1,9 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NV,Sparks,power,elite,69,4.087
+PA,Kennett Square,power,elite,9,4.2222
+FL,Belleair Bluffs,regular,elite,3,4.0
+PA,North Wales,power,elite,6,3.5
+NJ,Westmont,regular,elite,1,3.0
+IL,Godfrey,occasional,non_elite,2,1.0
+AZ,Sahuarita,power,non_elite,1,5.0
+FL,N Redngtn Bch,regular,non_elite,1,5.0

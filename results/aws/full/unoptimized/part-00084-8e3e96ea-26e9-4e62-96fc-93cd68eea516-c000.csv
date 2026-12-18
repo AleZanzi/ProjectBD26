@@ -1,0 +1,37 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Clearwater,power,non_elite,121130,3.7233
+FL,Indian Rocks Beach,power,non_elite,12000,3.9175
+NV,Sparks,regular,elite,11870,3.9427
+ID,Garden City,power,elite,6800,4.0971
+PA,Huntingdon Valley,power,non_elite,9680,3.8264
+PA,Media,power,non_elite,27730,3.6956
+PA,Lahaska,power,non_elite,2710,3.5572
+PA,Boothwyn,regular,non_elite,2750,3.7491
+PA,Primos,power,elite,460,3.9348
+PA,Toughkenamon,regular,elite,10,4.0
+MO,Overland,regular,elite,110,3.5455
+NJ,West Collingswood Heights,regular,elite,10,5.0
+PA,Avondale,occasional,elite,70,3.4286
+MO,St.  Charles,power,elite,80,4.875
+PA,Devon,regular,elite,230,3.8261
+TN,"Nashville,",regular,elite,30,5.0
+IL,Caseyville,regular,elite,100,3.7
+PA,FOLSOM,power,elite,20,3.0
+PA,phoenixville,regular,non_elite,20,5.0
+TX,Nashville,occasional,non_elite,30,4.0
+TN,Fairview,regular,non_elite,150,3.2667
+PA,Pottsgrove,power,elite,90,3.1111
+NV,Sun Valley,occasional,elite,30,3.6667
+NJ,Franklin,power,non_elite,120,3.1667
+PA,Villanova,occasional,elite,90,3.4444
+IN,Lawrence Township,regular,non_elite,80,4.25
+FL,New Tampa,occasional,non_elite,60,4.3333
+FL,"Tampa,Fl",regular,non_elite,20,5.0
+TN,Goodletsville,regular,elite,80,4.125
+PA,West Bradford Township,regular,non_elite,40,2.0
+PA,Newtown Township,occasional,non_elite,140,4.5
+DE,Media,regular,non_elite,10,1.0
+PA,Wayne/Radnor,power,non_elite,30,3.3333
+PA,Philadelphila,power,non_elite,20,5.0
+NJ,Woolwich Twp.,occasional,non_elite,50,2.8
+AB,Edmonton City Centre,regular,non_elite,10,5.0

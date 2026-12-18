@@ -1,0 +1,42 @@
+state,city,band,elite_status,num_reviews,avg_stars
+LA,New Orleans,power,elite,1100820,4.0015
+PA,Exton,regular,non_elite,37990,3.3801
+FL,St. Petersburg,power,non_elite,79450,3.8379
+FL,Largo,regular,non_elite,72740,3.7245
+PA,West Chester,regular,elite,3180,4.0126
+TN,Hermitage,power,non_elite,11410,3.6135
+FL,Largo,occasional,elite,1370,4.1095
+MO,St Charles,power,non_elite,5910,3.5719
+LA,Kenner,regular,elite,12730,3.3056
+LA,Belle Chase,regular,non_elite,150,3.0
+CA,Montecito,regular,non_elite,9050,3.8895
+LA,Bridge City,power,elite,100,4.5
+NJ,Lawnside,occasional,non_elite,1870,3.1176
+MO,Sunset Hills,power,non_elite,1310,3.5725
+AZ,South Tucson,power,elite,90,3.5556
+FL,Tierra Verde,occasional,non_elite,9320,3.9356
+PA,Hatfield,occasional,elite,70,3.7143
+IL,East Saint Louis,power,non_elite,270,3.8148
+PA,Hilltown,power,non_elite,120,3.75
+NJ,West Collingswood Heights,regular,non_elite,350,3.7714
+IL,Cahokia,occasional,elite,50,4.0
+NJ,Shamong,occasional,non_elite,2720,4.1838
+NJ,Jobstown,regular,non_elite,220,4.0455
+NJ,Chesterfield,occasional,non_elite,110,3.6364
+IN,Lawrence,power,non_elite,400,3.05
+IL,Scott AFB,occasional,non_elite,160,3.125
+PA,London Grove,power,elite,20,4.0
+NJ,Pilesgrove,power,elite,510,3.9608
+FL,Redington Beach,power,non_elite,20,5.0
+LA,Luling,regular,elite,20,2.5
+PA,Melrose Park,power,elite,200,4.05
+PA,Washington,regular,non_elite,20,5.0
+FL,St. Leo,regular,elite,10,5.0
+PA,Landsale,power,elite,30,4.6667
+MO,Webster Grvs,regular,non_elite,40,4.75
+NJ,Evesham Township,occasional,elite,20,4.0
+NJ,Hopewell Township,power,non_elite,10,5.0
+FL,River View,power,non_elite,20,5.0
+PA,Yardley Boro,occasional,non_elite,10,5.0
+PA,St. Davids,occasional,elite,20,4.5
+PA,Gardenville,power,non_elite,120,3.5833

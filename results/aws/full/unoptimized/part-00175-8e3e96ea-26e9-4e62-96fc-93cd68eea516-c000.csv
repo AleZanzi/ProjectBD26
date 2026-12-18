@@ -1,0 +1,31 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AB,St. Albert,power,elite,3100,3.9871
+PA,Malvern,occasional,elite,850,3.9647
+TN,Brentwood - Cool Springs,occasional,non_elite,100,4.2
+PA,Lansdale,occasional,non_elite,45400,3.4758
+PA,Penndel,occasional,non_elite,2780,3.6259
+TX,Austin,occasional,non_elite,100,1.8
+LA,Jefferson Parish,power,elite,30,4.3333
+IN,Nashville,regular,non_elite,50,4.8
+TN,Kingston Springs,power,elite,750,4.2133
+AB,Saint Albert,regular,non_elite,750,3.8
+MO,ST. Louis,occasional,non_elite,170,4.2941
+IN,Westfield,regular,non_elite,20,3.5
+NJ,Riverside,regular,non_elite,1610,3.8323
+PA,"Haverford,",regular,non_elite,20,3.0
+NJ,Lawrence Township,occasional,non_elite,680,3.9853
+DE,wilmington,occasional,non_elite,350,4.0857
+FL,Town 'N' Country,occasional,non_elite,250,4.4
+AB,Enoch,occasional,non_elite,210,2.5714
+PA,Bensalem Township,occasional,non_elite,710,3.3944
+IN,Fairland,regular,non_elite,50,5.0
+TX,Nashville,power,non_elite,10,1.0
+PA,Valley Forge,occasional,non_elite,170,3.9412
+AZ,Catalina Foothills,power,non_elite,30,3.6667
+PA,Cherry Hill,regular,elite,10,5.0
+MO,St.Charles,occasional,non_elite,1210,3.3388
+FL,Bellair,power,elite,30,4.3333
+FL,​Lithia,power,elite,10,4.0
+PA,Penndel,occasional,elite,10,5.0
+AZ,Valencia West,power,non_elite,10,5.0
+IN,indianopolis,occasional,non_elite,60,3.1667

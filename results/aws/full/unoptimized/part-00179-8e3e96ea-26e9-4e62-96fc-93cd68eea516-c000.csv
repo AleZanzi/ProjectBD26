@@ -1,0 +1,39 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IL,Collinsville,power,elite,4770,3.7715
+PA,Aston,power,non_elite,4300,3.6116
+PA,Oaks,power,elite,3040,3.5855
+IN,Speedway,regular,elite,600,3.9333
+LA,Harahan,power,elite,13700,3.7518
+PA,Radnor,power,non_elite,3040,3.8257
+LA,NEW ORLEANS AP,regular,non_elite,30,3.0
+PA,Fountainville,occasional,non_elite,280,2.25
+NJ,West Deptford,occasional,elite,60,3.3333
+FL,Oldsmar,occasional,elite,520,4.25
+IL,Shiloh,regular,elite,290,3.7241
+FL,Crystal Springs,power,elite,40,4.5
+AZ,"Tucson, Arizona",occasional,non_elite,20,5.0
+FL,Tarpon springs,power,non_elite,540,3.6111
+PA,Unionville,power,elite,270,4.2593
+ID,BOISE,power,non_elite,10,1.0
+FL,TARPON SPRINGS,regular,non_elite,10,5.0
+NJ,Mercerville,power,non_elite,50,4.2
+FL,NEW PRT RCHY,occasional,non_elite,30,5.0
+FL,Greater Northdale,occasional,elite,20,4.5
+PA,North Coventry,occasional,non_elite,40,3.25
+MO,Pagedale,power,non_elite,30,3.6667
+AB,Staint Albert,power,non_elite,10,1.0
+PA,erdenheim,occasional,non_elite,520,2.8654
+LA,Waggaman,regular,non_elite,20,5.0
+IN,Boone,occasional,elite,20,2.5
+FL,S Pasadena,occasional,non_elite,20,5.0
+PA,Earlington,power,elite,70,4.0
+NJ,Titusville,power,elite,470,3.766
+LA,Chalemette,power,non_elite,20,2.5
+NJ,Pilesgrove,occasional,elite,40,3.75
+FL,​Lithia,regular,non_elite,20,1.0
+FL,HUdson,regular,non_elite,20,2.5
+MO,Maryland Height,occasional,non_elite,110,2.7273
+DE,Elsmere,power,elite,40,3.5
+PA,Stroudsburg,occasional,non_elite,50,1.0
+IN,indianopolis,regular,elite,10,4.0
+PA,Ridley Township,power,elite,60,4.0

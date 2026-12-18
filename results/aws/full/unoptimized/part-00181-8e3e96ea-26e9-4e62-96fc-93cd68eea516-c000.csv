@@ -1,0 +1,29 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Saint Louis,power,elite,628410,3.9574
+FL,Holiday,regular,non_elite,6680,3.6961
+PA,Pottstown,power,non_elite,12180,3.468
+TN,Smyrna,regular,non_elite,25040,3.5455
+NJ,Burlington,occasional,non_elite,20490,3.2113
+FL,Indian Shores,occasional,elite,560,4.1607
+ID,Eagle,regular,elite,1520,4.2368
+NJ,Southampton,power,elite,550,3.9455
+FL,Dover,regular,non_elite,910,2.8901
+NV,McCarran,occasional,non_elite,160,4.6875
+MO,ST. Louis,power,elite,60,3.6667
+NJ,Washington Township,power,non_elite,270,3.7407
+PA,Flourtown,regular,elite,70,4.0
+FL,Bradenton,power,elite,10,5.0
+AZ,Oracle,regular,non_elite,10,1.0
+PA,Gwynedd,occasional,elite,20,4.0
+PA,Philadephia,regular,non_elite,740,2.6892
+PA,Earlington,occasional,elite,10,5.0
+IL,Scott Afb,power,non_elite,20,3.5
+FL,South Tampa,power,non_elite,620,3.8065
+IL,Fairview Hts,power,non_elite,80,2.75
+PA,frazer,regular,non_elite,60,2.0
+FL,Terra Ceia,regular,elite,10,5.0
+FL,Thonosassa,power,elite,10,4.0
+PA,North Coventry Township,power,non_elite,30,4.3333
+NJ,pennsauken,power,elite,10,5.0
+CA,Santa Barbara & Ventura Counties,occasional,non_elite,300,3.8
+LA,Gentilly,power,elite,70,3.7143

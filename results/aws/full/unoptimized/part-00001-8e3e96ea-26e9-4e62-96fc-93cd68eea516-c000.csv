@@ -1,0 +1,48 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AB,Edmonton,power,non_elite,134580,3.5051
+FL,Brandon,power,non_elite,68800,3.5946
+MO,St Charles,regular,non_elite,11640,3.5893
+NJ,Swedesboro,power,elite,3640,3.7555
+FL,Lithia,power,elite,2020,3.6238
+NJ,Bordentown,regular,elite,1410,3.9716
+PA,Jamison,power,elite,840,3.7976
+PA,Media,regular,elite,1500,4.0733
+MO,Maryland Heights,occasional,elite,630,3.8889
+NJ,Hamilton Township,power,non_elite,640,4.0313
+IN,Indianpolis,power,elite,140,4.2857
+TN,Mt Juliet,power,elite,2050,3.7366
+NV,Verdi,power,non_elite,2480,3.5403
+PA,Sellersville,power,elite,780,4.3077
+IN,Whiteland,power,non_elite,240,3.6667
+NJ,Runnemede,occasional,elite,680,3.8235
+NJ,Lawrenceville,power,non_elite,110,3.6364
+LA,Waggaman,regular,elite,10,4.0
+MO,Saint Ann,occasional,elite,340,3.5882
+PA,Melrose Park,regular,non_elite,190,3.8947
+NJ,Titusville,occasional,non_elite,1620,3.9321
+PA,Montgomeryville,regular,elite,200,4.0
+PA,Lester,power,elite,100,3.3
+IN,Clermont,occasional,non_elite,400,4.325
+PA,Clifton Heights,regular,elite,70,4.5714
+PA,New Britain,occasional,non_elite,1020,3.5196
+PA,Warwick,regular,non_elite,30,4.6667
+PA,Holland Southampton,power,elite,30,2.6667
+FL,Redingtn Shor,power,elite,420,3.6667
+IL,Columbia,occasional,elite,100,3.9
+FL,ST. PETERSBURG,power,elite,70,3.4286
+FL,Brooksville,regular,non_elite,20,3.0
+PA,Sassamansville,power,elite,20,3.5
+PA,Montgomery Township,power,non_elite,30,3.6667
+MO,St  Louis,regular,elite,10,4.0
+PA,Glenmoore,regular,elite,30,4.3333
+PA,DOWNINGTOWN,occasional,non_elite,70,4.4286
+ID,Meridan,occasional,non_elite,400,3.1
+TN,Spring Hill,regular,non_elite,10,5.0
+PA,LANGHORNE,regular,elite,40,4.0
+FL,Zephryhills,regular,non_elite,10,4.0
+LA,metairie,occasional,non_elite,20,5.0
+FL,St Pete,power,non_elite,670,3.4328
+LA,Saint Bernard,power,elite,20,4.5
+FL,Lutz fl,regular,non_elite,10,5.0
+WA,College Place,regular,elite,10,5.0
+NJ,Ewing Twp,regular,elite,10,3.0

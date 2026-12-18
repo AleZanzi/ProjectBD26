@@ -1,0 +1,16 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Philadelphia,power,non_elite,1212,3.6485
+PA,King of Prussia,occasional,non_elite,78,3.4103
+CA,Santa Barbara,regular,elite,117,4.0598
+PA,Swarthmore,power,non_elite,3,5.0
+PA,Kennett Square,regular,elite,2,4.0
+PA,Springfield,power,non_elite,33,3.0909
+PA,Norristown,occasional,non_elite,26,3.8077
+FL,Holiday,regular,elite,1,5.0
+FL,St.Petersburg,occasional,non_elite,1,1.0
+ID,Eagle,power,elite,11,4.0909
+NJ,Williamstown,power,non_elite,3,3.0
+NJ,Pennsauken Township,occasional,non_elite,1,5.0
+PA,Harleysville,occasional,elite,1,5.0
+PA,Strafford,power,elite,1,2.0
+CA,Montecito,power,elite,3,4.6667

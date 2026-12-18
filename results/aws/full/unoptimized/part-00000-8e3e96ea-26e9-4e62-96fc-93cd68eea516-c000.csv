@@ -1,0 +1,36 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,West Chester,occasional,non_elite,103630,3.4659
+PA,Elkins Park,power,non_elite,7890,3.8961
+PA,Horsham,occasional,non_elite,28440,3.4114
+FL,New Port Richey,regular,elite,1410,4.0142
+LA,Kenner,power,non_elite,18890,3.4209
+LA,Terrytown,occasional,non_elite,4640,3.681
+MO,Ballwin,regular,non_elite,19890,3.5239
+PA,Lansdale,occasional,elite,540,4.3704
+PA,Plymouth Meeting,occasional,elite,740,3.3649
+IL,Wood River,occasional,non_elite,2970,3.1717
+NJ,Lumberton,regular,non_elite,2730,3.0806
+TN,Old Hickory,power,elite,2840,3.8204
+PA,Spring City,regular,non_elite,2600,3.8615
+MO,High Ridge,regular,non_elite,2820,3.8404
+NJ,Delanco,regular,non_elite,120,4.0833
+NJ,Gloucester Township,power,elite,1050,4.0476
+PA,Oreland,occasional,non_elite,2410,3.8174
+IN,Whitestown,power,non_elite,1190,3.5798
+PA,Manayunk,power,elite,2980,3.7718
+NJ,Oldmans Township,power,elite,20,4.0
+FL,Redingtn Shor,regular,non_elite,1280,4.0313
+DE,Glen Mills,occasional,non_elite,130,2.0
+AB,Enoch,regular,non_elite,150,3.5333
+TN,Bellevue,occasional,elite,30,4.3333
+MO,Lemay,power,elite,30,3.0
+NJ,Quinton,regular,non_elite,10,3.0
+FL,Palm harbor,regular,non_elite,740,4.4324
+PA,erdenheim,power,elite,10,5.0
+MO,Berkeley,occasional,elite,40,4.0
+PA,POTTSTOWN,occasional,non_elite,30,5.0
+TN,Goodletsville,regular,non_elite,560,4.0714
+PA,Mont Clare,power,non_elite,180,4.1111
+IL,Hartford,regular,elite,20,4.0
+IL,Foster Pond,power,elite,80,3.375
+DE,Newcastle,occasional,non_elite,40,1.5

@@ -1,0 +1,37 @@
+state,city,band,elite_status,num_reviews,avg_stars
+TN,Franklin,occasional,non_elite,251480,3.576
+IN,Carmel,power,non_elite,38260,3.684
+NJ,Haddon Heights,regular,non_elite,3310,3.8036
+NJ,Williamstown,occasional,non_elite,12830,3.2019
+NJ,Hamilton Township,occasional,non_elite,3870,3.6253
+FL,Odessa,regular,elite,280,4.5
+TN,Mt Juliet,power,non_elite,1660,3.3133
+PA,Pipersville,power,non_elite,1130,3.9292
+LA,NEW ORLEANS,power,elite,180,4.3333
+PA,Red Hill,occasional,non_elite,250,4.56
+NJ,Medford Lakes,regular,non_elite,600,4.55
+DE,Talleyville,power,non_elite,550,3.6727
+FL,Ste C,occasional,non_elite,10,3.0
+PA,Drexel Hil,power,elite,80,4.125
+FL,Ozona,power,elite,680,3.9853
+NJ,Evesham Township,regular,elite,50,4.4
+ID,Boise (Meridian),power,elite,30,4.3333
+NJ,Logan Township,power,non_elite,230,3.3478
+PA,CHELTENHAM,power,elite,10,4.0
+FL,Belleair,power,non_elite,90,4.1111
+FL,Land O'Lakes,occasional,non_elite,520,2.25
+FL,Tierre Verde,regular,non_elite,210,4.8571
+PA,Saint Davids,regular,elite,10,4.0
+PA,Colmar,regular,elite,110,3.4545
+LA,Elmwood,regular,elite,60,4.1667
+PA,Montgomery Township,occasional,non_elite,60,4.3333
+PA,Upland,power,elite,140,4.1429
+FL,Tampa - South,power,elite,50,4.4
+PA,Meadowbrook,regular,non_elite,190,3.3158
+IL,O'fallon,regular,elite,110,4.5455
+ID,BOISE AP,power,elite,10,5.0
+PA,COLMAR,regular,non_elite,30,5.0
+MO,​Clayton,power,non_elite,10,1.0
+PA,Valley Forge,regular,elite,10,4.0
+FL,Pinecrest West Park,power,non_elite,10,5.0
+MO,Bel Ridge,regular,non_elite,20,1.0

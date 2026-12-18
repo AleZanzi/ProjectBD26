@@ -1,0 +1,40 @@
+state,city,band,elite_status,num_reviews,avg_stars
+LA,New Orleans,regular,non_elite,1203540,3.961
+DE,Newark,occasional,non_elite,69220,3.2897
+LA,New Orleans,power,non_elite,432430,3.8555
+PA,Ridley Park,occasional,non_elite,5910,3.4856
+MO,Creve Coeur,regular,elite,1620,3.8272
+FL,Seminole,regular,elite,1260,4.2143
+MO,Kirkwood,regular,non_elite,21170,3.6967
+MO,Ferguson,power,non_elite,1280,3.8906
+LA,River Ridge,power,elite,1770,3.9266
+FL,Valrico,occasional,elite,260,4.2692
+FL,Madeira Beach,occasional,elite,2320,4.056
+FL,Land O Lakes,regular,elite,150,3.8667
+FL,Tierra Verde,occasional,elite,360,4.2778
+LA,Westwego,regular,elite,770,4.3766
+IL,South Roxana,regular,non_elite,20,5.0
+NJ,Paulsboro,regular,elite,40,4.25
+TN,Mt. Juliet,regular,elite,480,3.7708
+FL,Apollo Beach,occasional,elite,450,4.2889
+CA,SANTA BARBARA AP,occasional,non_elite,120,1.5833
+PA,PHILADELPHIA,power,elite,150,3.1333
+NJ,Jobstown,power,non_elite,50,2.6
+CA,Santa Clara,occasional,elite,90,2.5556
+TN,Nolenville,power,non_elite,10,5.0
+AZ,Casa Adobes,occasional,elite,10,5.0
+PA,Souderton,occasional,elite,70,4.0
+FL,DUNEDIN,occasional,non_elite,50,4.2
+PA,Cheltenham Township,regular,elite,10,5.0
+LA,St.Rose,regular,non_elite,20,1.0
+AB,Alberta Park Industrial,occasional,non_elite,40,1.0
+PA,Chichester,occasional,non_elite,150,3.6667
+ID,Nampa,power,non_elite,10,1.0
+PA,Newtown Township,power,elite,20,5.0
+FL,New Pt Richey,occasional,non_elite,70,4.4286
+AZ,Oracle,power,elite,10,5.0
+PA,Belmont Hills,occasional,non_elite,270,2.7407
+PA,WEST CHESTER,regular,non_elite,150,3.5333
+FL,Town N Country,regular,non_elite,40,5.0
+TN,Chattanooga,occasional,non_elite,30,5.0
+PA,Chichester,occasional,elite,10,3.0

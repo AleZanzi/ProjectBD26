@@ -1,0 +1,33 @@
+state,city,band,elite_status,num_reviews,avg_stars
+DE,New Castle,regular,non_elite,11980,3.4015
+NJ,Trenton,occasional,non_elite,31840,3.6322
+FL,Dunedin,occasional,non_elite,81600,3.9299
+PA,Pottstown,power,elite,5980,3.791
+TN,Mount Juliet,power,elite,11570,3.8522
+TN,Mount Juliet,power,non_elite,9460,3.6638
+NJ,Maple Shade,occasional,non_elite,20090,3.232
+IN,Noblesville,occasional,non_elite,5780,3.3097
+IL,Edwardsville,occasional,elite,390,4.2821
+FL,Madeira Beach,power,elite,14820,3.9015
+NJ,Evesham,power,elite,670,3.6866
+PA,Wyncote,occasional,non_elite,5390,2.6364
+TN,Berry Hill,power,elite,490,4.449
+PA,Prospect Park,power,non_elite,2360,3.8771
+MO,Imperial,power,elite,1250,4.016
+PA,Bucks,power,non_elite,160,3.375
+NJ,Medford Lakes,power,elite,230,4.0
+LA,French Quarter,power,non_elite,10,1.0
+TN,Belle Meade,regular,non_elite,600,4.1167
+AZ,Mount Lemmon,regular,elite,350,3.4571
+IN,Southport,power,elite,760,3.9211
+NJ,Mt.Laurel,regular,non_elite,180,1.8333
+PA,Gwynedd,occasional,non_elite,800,3.3625
+ID,Bosie,power,elite,10,5.0
+MO,Warson Woods,occasional,non_elite,690,2.8406
+NJ,Rancocas,power,elite,10,5.0
+FL,Wesley chapel,regular,non_elite,10,3.0
+PA,Philly,power,non_elite,10,3.0
+TN,View,regular,non_elite,150,4.0667
+FL,South Tampa,regular,elite,100,3.5
+FL,Tampla,regular,non_elite,190,2.7368
+PA,Primos-Secane,occasional,non_elite,150,2.0

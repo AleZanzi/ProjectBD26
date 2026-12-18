@@ -1,0 +1,27 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Trenton,power,elite,8830,3.8335
+FL,Sun City Center,power,elite,1210,3.686
+PA,Warrington,regular,elite,590,3.8305
+MO,St Louis,regular,elite,7160,4.088
+CA,Carpinteria,regular,elite,8320,3.9796
+IN,Beech Grove,power,elite,1930,4.2487
+MO,Oakville,occasional,non_elite,880,3.3523
+NJ,West Collingswood Heights,power,elite,190,3.6316
+TN,Mt Juliet,occasional,elite,220,3.5909
+PA,Folcroft,regular,elite,260,4.5
+MO,St.  Charles,regular,non_elite,130,5.0
+PA,Glenoldan,power,elite,80,4.125
+MO,St  Louis,regular,non_elite,60,4.0
+PA,Woodbourne,regular,non_elite,130,4.6923
+NJ,Monroe,regular,non_elite,20,5.0
+PA,Sassamansville,regular,elite,10,5.0
+DE,Monchanin,regular,non_elite,10,5.0
+IN,Lawrence Township,power,elite,40,5.0
+NJ,National Park,power,non_elite,200,3.85
+CA,Kings Beach,occasional,non_elite,100,5.0
+TN,Inglewood,occasional,non_elite,20,1.5
+NV,Reno Sparks,occasional,non_elite,190,3.5263
+NJ,Deptford Twp,power,elite,10,4.0
+FL,New Orleans,regular,elite,10,4.0
+TN,South Madison,power,elite,60,3.6667
+AB,Edmonton City Centre,power,non_elite,20,5.0

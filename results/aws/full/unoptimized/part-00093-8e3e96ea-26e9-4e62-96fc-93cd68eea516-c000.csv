@@ -1,0 +1,27 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Bala Cynwyd,regular,non_elite,16200,3.4222
+LA,Metairie,regular,elite,16380,4.0281
+NJ,Edgewater Park,occasional,non_elite,1460,3.1849
+FL,Saint Leo,occasional,non_elite,170,3.5294
+DE,Hockessin,regular,non_elite,8010,3.8477
+IL,Edwardsville,occasional,non_elite,34710,3.5431
+TN,Greenbrier,regular,elite,40,3.25
+DE,Claymont,occasional,non_elite,5490,2.9891
+CA,Isla Vista,regular,elite,4680,3.9209
+NJ,Had Twp,occasional,non_elite,20,4.5
+PA,Montgomery,regular,non_elite,90,4.4444
+PA,Richboro,regular,elite,60,4.6667
+NV,Cold Springs,occasional,non_elite,240,3.1667
+NV,Cold Springs,power,non_elite,130,3.6923
+PA,Drexel Hil,regular,non_elite,40,3.0
+FL,clearwater,regular,non_elite,60,5.0
+AZ,Mount Lemmon,regular,non_elite,1220,3.3279
+PA,Holland Southampton,power,non_elite,20,5.0
+FL,Hillsborough County,regular,non_elite,550,3.4182
+CA,Mission Canyon,regular,elite,40,4.5
+LA,Algiers,regular,non_elite,40,1.0
+AZ,Casas Adobes,occasional,non_elite,240,2.7083
+AZ,Tuscon,occasional,elite,100,3.6
+LA,Bywater,power,elite,170,3.9412
+NJ,Folsom,power,non_elite,10,5.0
+NV,sparks,occasional,non_elite,80,3.0

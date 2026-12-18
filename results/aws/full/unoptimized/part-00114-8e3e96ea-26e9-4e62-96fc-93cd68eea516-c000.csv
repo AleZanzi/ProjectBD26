@@ -1,0 +1,32 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Carmel,regular,non_elite,87300,3.786
+NJ,Willingboro,regular,elite,50,4.2
+TN,Smyrna,power,non_elite,7140,3.3389
+PA,Glen Mills,regular,non_elite,23470,3.7017
+PA,Conshohocken,regular,non_elite,40760,3.6273
+NJ,Collingswood,power,elite,21630,4.0254
+PA,Royersford,power,elite,5800,3.8466
+NJ,Merchantville,power,non_elite,2990,4.0033
+NJ,Evshm Twp,occasional,non_elite,160,4.75
+FL,Kenneth City,power,elite,1540,4.0325
+FL,Lithia,power,non_elite,2750,3.4182
+NJ,Monroeville,regular,elite,20,4.0
+MO,Overland,regular,non_elite,1990,3.1055
+NJ,Gloucester City,occasional,elite,40,3.75
+LA,Arabi,regular,elite,270,3.8889
+PA,Garnet Valley,power,non_elite,940,4.0532
+PA,Cedars,power,non_elite,970,4.2268
+FL,Kenneth City,occasional,elite,20,4.0
+DE,Montchanin,power,elite,190,4.5263
+FL,ST. PETERSBURG,regular,non_elite,100,2.0
+MO,South County,occasional,non_elite,90,4.3333
+PA,Valley Forge,power,non_elite,10,5.0
+PA,Eddington,power,non_elite,30,4.3333
+FL,"Safety Harbor,",regular,non_elite,20,5.0
+IL,Scott Air Force Base,power,elite,170,4.2941
+PA,Philiadelphia,occasional,non_elite,150,1.6667
+PA,Limerick,occasional,elite,30,4.6667
+PA,Middletown,occasional,non_elite,560,2.6071
+NJ,Cedarbrook,power,elite,10,3.0
+FL,Pinecrest West Park,regular,non_elite,40,5.0
+FL,St Pete beach,occasional,non_elite,280,5.0

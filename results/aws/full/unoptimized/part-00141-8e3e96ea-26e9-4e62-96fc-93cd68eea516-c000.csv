@@ -1,0 +1,38 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Seminole,regular,non_elite,27940,3.7827
+NJ,Ewing,occasional,non_elite,26620,3.1146
+PA,Levittown,occasional,non_elite,27060,3.3699
+FL,Sun City Center,regular,non_elite,2530,3.3557
+PA,Glenolden,occasional,non_elite,4600,3.037
+PA,Hatfield,power,elite,2210,3.7602
+IL,Wood River,regular,elite,90,4.4444
+FL,Holiday,occasional,elite,180,4.2222
+NJ,Clementon,regular,elite,170,3.7059
+NJ,Pemberton,power,non_elite,170,3.4706
+PA,Prospect Park,regular,elite,140,3.6429
+MO,Ballwin,regular,elite,1140,3.8684
+TN,Mt. Juliet,power,elite,3280,3.7195
+TN,Whites Creek,regular,non_elite,520,3.7308
+CA,Port Hueneme,regular,elite,10,3.0
+NJ,Atco,power,non_elite,450,3.5556
+PA,Horsham,regular,elite,720,3.5972
+IL,Glen Carbon,occasional,elite,70,3.8571
+PA,Forest Grove,regular,non_elite,40,3.25
+FL,clearwater,power,elite,80,3.625
+NJ,Erial,occasional,non_elite,280,4.3571
+MO,Ellisville,occasional,non_elite,20,5.0
+NJ,Stone Harbor,occasional,non_elite,50,1.8
+PA,Skippack Village,occasional,non_elite,790,3.6203
+PA,Mechanicsville,occasional,non_elite,40,4.5
+PA,Cheltenham Township,regular,non_elite,150,4.0
+PA,spring city,regular,non_elite,10,5.0
+NV,New Washoe City,power,elite,180,4.7222
+FL,St. Leo,occasional,elite,10,5.0
+PA,Glenn Mills,power,elite,10,1.0
+PA,Hollywood,regular,non_elite,90,1.6667
+NJ,Chesilhurst,regular,elite,10,4.0
+FL,chicago,power,elite,20,4.5
+PA,Bucks County,occasional,non_elite,390,3.2051
+PA,Chester Township,power,elite,10,5.0
+IN,Indianapolis city (balance),occasional,non_elite,30,5.0
+TN,Chattanooga,power,non_elite,10,5.0

@@ -1,0 +1,15 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Tampa,regular,non_elite,762,3.6325
+PA,Newtown,regular,non_elite,12,4.0
+FL,Kenneth City,power,non_elite,5,4.0
+PA,Holland,occasional,non_elite,4,2.25
+PA,Conshohoeken,regular,non_elite,1,4.0
+NJ,Trenton,regular,non_elite,7,3.5714
+MO,Bridgeton,power,non_elite,4,3.25
+PA,Doylestown,regular,elite,2,4.0
+PA,Bryn Mawr,regular,non_elite,20,4.3
+PA,Boothwyn,power,elite,2,2.5
+FL,Springhill,occasional,non_elite,1,5.0
+PA,Holmes,occasional,non_elite,2,3.5
+PA,MEDIA,regular,non_elite,1,4.0
+IL,Shiloh,power,non_elite,1,4.0

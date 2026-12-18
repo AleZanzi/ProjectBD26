@@ -1,0 +1,29 @@
+state,city,band,elite_status,num_reviews,avg_stars
+TN,Brentwood,occasional,non_elite,105790,3.5173
+PA,West Chester,occasional,elite,1430,3.8112
+NJ,Mullica Hill,power,elite,2880,3.9826
+AZ,Sahuarita,power,elite,3190,3.8339
+MO,Kirkwood,occasional,elite,500,3.98
+PA,Springfield,occasional,elite,290,3.8276
+NJ,Waterford Works,power,non_elite,110,4.2727
+PA,Pennsburg,power,elite,350,3.4
+NJ,Pemberton,occasional,non_elite,590,3.6271
+FL,Ozona,occasional,non_elite,1260,4.0635
+PA,Spring House,occasional,elite,40,4.25
+PA,Concordville,regular,elite,50,3.2
+PA,Flourtown,occasional,elite,40,2.25
+IL,Dupo,occasional,non_elite,210,3.7619
+IN,Mc Cordsville,regular,non_elite,110,3.2727
+PA,Upper Southampton,power,elite,20,4.0
+PA,Kimberton,occasional,elite,10,5.0
+NJ,Vincentown,regular,elite,160,4.25
+FL,"Safety Harbor,",occasional,non_elite,50,2.6
+IL,East Saint Louis,occasional,elite,30,2.6667
+IN,INpolis,power,elite,40,4.0
+NV,reno,power,non_elite,230,4.1739
+PA,kop,regular,non_elite,100,1.7
+CA,Santa Ynez,power,elite,20,5.0
+CO,Vail,occasional,elite,40,3.25
+CO,Vail,regular,non_elite,20,3.5
+AB,Edmonton City Centre,occasional,non_elite,90,3.6667
+PA,Gardenville,regular,non_elite,100,4.7

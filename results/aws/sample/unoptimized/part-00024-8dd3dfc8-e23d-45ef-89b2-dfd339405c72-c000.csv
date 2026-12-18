@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Ruskin,occasional,elite,2,4.0
+FL,Ruskin,occasional,non_elite,15,3.5333
+LA,Harahan,occasional,non_elite,16,3.375
+PA,Springfield,regular,non_elite,4,3.5
+PA,Perkasie,regular,non_elite,4,3.75
+PA,Thorndale,power,non_elite,2,4.0
+MO,Bridgeton,regular,non_elite,2,1.0
+PA,Gwynedd,regular,non_elite,1,2.0
+PA,King Of Prussia,regular,elite,1,5.0
+NJ,Maple Shade Township,power,non_elite,3,5.0
+FL,Plant City,power,elite,1,5.0

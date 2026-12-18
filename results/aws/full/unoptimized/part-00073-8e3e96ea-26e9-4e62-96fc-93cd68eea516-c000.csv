@@ -1,0 +1,32 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Lower Southampton Township,power,non_elite,60,3.1667
+FL,St. Petersburg,regular,non_elite,134320,3.8587
+NJ,Voorhees,power,elite,13320,3.7342
+IN,Plainfield,occasional,elite,730,3.6027
+MO,Rock Hill,power,non_elite,790,3.5063
+PA,Montgomeryville,occasional,non_elite,12120,2.9257
+NJ,Hi-Nella,power,elite,10,3.0
+PA,Ivyland,regular,non_elite,1610,3.9255
+MO,Saint Louis,regular,non_elite,60,2.1667
+PA,Lafayette Hill,power,elite,3870,3.9483
+PA,Churchville,power,elite,440,3.9318
+PA,PHILADELPHIA,power,non_elite,200,2.95
+PA,Bryn Athyn,power,non_elite,110,4.5455
+IL,Freeburg,power,non_elite,160,3.5
+NJ,Chesterfield,power,non_elite,20,5.0
+ID,Boise (Meridian),occasional,non_elite,50,1.8
+NJ,Westville,occasional,elite,10,5.0
+PA,Stowe,power,elite,130,3.6923
+MO,St.Louis,regular,elite,30,3.3333
+MO,Pagedale,regular,non_elite,20,4.5
+PA,Upper Chichester,regular,elite,20,5.0
+PA,Edgmont,regular,non_elite,80,3.0
+FL,​Largo,occasional,non_elite,100,4.9
+NJ,Gloucester,power,elite,30,4.0
+PA,Huntingdon Valley PA,regular,non_elite,10,5.0
+FL,CLEARWATER,power,non_elite,120,3.6667
+NJ,Eastampton,occasional,elite,70,4.1429
+MO,SAINT LOUIS AP,occasional,elite,20,3.0
+FL,St Pete beach,power,elite,30,5.0
+FL,Mulberry,regular,non_elite,450,4.4889
+PA,CHESTER HEIGHTS,occasional,non_elite,40,2.0

@@ -1,0 +1,34 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Saint Charles,power,non_elite,11000,3.6409
+NJ,Glassboro,power,elite,4660,3.6824
+PA,Jenkintown,occasional,non_elite,27990,3.3526
+NJ,Woolwich Twp,regular,elite,10,5.0
+NJ,Merchantville,occasional,elite,50,4.2
+IN,Brownsburg,regular,non_elite,11970,3.6408
+LA,Marrero,power,elite,6730,3.899
+PA,North Wales,regular,elite,1480,3.9865
+NJ,Lawnside,power,non_elite,710,3.1549
+PA,Upper Darby,occasional,elite,130,4.3077
+TN,Berry Hill,power,non_elite,490,4.3265
+PA,Boyertown,power,non_elite,1080,3.5926
+IN,Beech Grove,power,non_elite,730,3.8356
+PA,Kimberton,regular,non_elite,810,4.4444
+FL,Ste C,regular,non_elite,20,5.0
+TN,Belle Meade,power,non_elite,250,3.64
+NJ,Mount Royal,occasional,non_elite,230,4.1739
+FL,Town n Country,power,elite,60,4.6667
+FL,Land O'Lakes,power,non_elite,170,2.8235
+DE,Bear,power,elite,40,2.75
+AZ,Corona De Tucson,occasional,non_elite,830,3.759
+PA,Ridley,power,non_elite,100,3.2
+NJ,sewell,power,elite,50,3.8
+PA,Frazer,occasional,elite,140,3.7857
+FL,Tampa - South,occasional,non_elite,110,3.1818
+NJ,Palmyra,occasional,elite,20,2.5
+NV,RENO,occasional,non_elite,140,2.5714
+AZ,Picture Rocks,regular,non_elite,10,4.0
+PA,East Falls,regular,non_elite,1220,4.3852
+NJ,Washington Twp,regular,elite,10,4.0
+PA,Belmont Hills,occasional,elite,30,2.6667
+FL,Mulberry,occasional,non_elite,850,4.4824
+ID,San Anselmo,occasional,non_elite,160,4.6875

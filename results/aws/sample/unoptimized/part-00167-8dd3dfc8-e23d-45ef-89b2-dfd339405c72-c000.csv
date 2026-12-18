@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Pinellas Park,power,elite,45,3.4222
+FL,Hudson,power,elite,4,4.25
+IN,Zionsville,power,non_elite,6,4.3333
+PA,Colmar,occasional,non_elite,7,3.5714
+PA,Glenolden,power,elite,1,4.0
+NJ,Brooklawn,power,elite,1,5.0
+IL,O Fallon,occasional,non_elite,2,2.5
+PA,Elkins Park,regular,non_elite,2,5.0
+AZ,Marana,power,elite,2,3.5
+LA,NEW ORLEANS,occasional,non_elite,1,5.0

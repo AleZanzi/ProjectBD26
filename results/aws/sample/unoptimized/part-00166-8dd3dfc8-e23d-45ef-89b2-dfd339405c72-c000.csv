@@ -1,0 +1,7 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Villanova,occasional,non_elite,3,3.6667
+FL,Port Richey,power,elite,31,3.4839
+NJ,Voorhees,power,non_elite,12,4.0
+IL,Columbia,occasional,non_elite,4,4.0
+PA,Chester Springs,power,non_elite,4,2.25
+NJ,Mt. Laurel,power,non_elite,5,2.8

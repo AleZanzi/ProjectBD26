@@ -1,0 +1,6 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IL,Collinsville,occasional,non_elite,13,3.2308
+MO,Richmond Heights,regular,non_elite,6,2.8333
+IL,Granite City,regular,non_elite,19,3.7368
+DE,Newark,regular,non_elite,27,3.4815
+FL,Tampa Bay,occasional,elite,1,5.0

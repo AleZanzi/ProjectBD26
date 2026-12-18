@@ -1,0 +1,7 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Seminole,occasional,non_elite,23,3.8261
+PA,Drexel Hill,power,elite,5,4.6
+PA,Wallingford,regular,non_elite,1,5.0
+PA,Telford,power,non_elite,3,4.0
+NJ,Pennsville,occasional,non_elite,2,1.0
+NJ,Runnemede,power,non_elite,4,3.75

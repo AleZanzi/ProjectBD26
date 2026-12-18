@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Horsham,regular,non_elite,16,3.6875
+DE,Wilmington,regular,elite,6,4.1667
+ID,Garden City,occasional,non_elite,21,3.2857
+NV,Virginia City,regular,non_elite,8,3.875
+PA,Lahaska,power,elite,2,4.0
+MO,St Louis County,occasional,non_elite,1,4.0
+IN,Fortville,regular,non_elite,1,1.0
+FL,Redingtn Shor,power,non_elite,2,4.0
+PA,Lower Gwynedd Township,regular,non_elite,1,2.0
+AZ,Cortaro,occasional,non_elite,1,5.0

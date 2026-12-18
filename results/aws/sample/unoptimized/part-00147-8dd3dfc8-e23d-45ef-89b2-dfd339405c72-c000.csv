@@ -1,0 +1,15 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Haddonfield,power,non_elite,6,3.6667
+NJ,Laurel Springs,power,non_elite,3,3.0
+NJ,Haddon Township,regular,non_elite,8,4.0
+CA,Isla Vista,regular,non_elite,5,4.0
+NJ,Glassboro,power,non_elite,3,2.0
+IL,Alton,power,elite,6,4.1667
+AZ,Green Valley,regular,non_elite,2,1.0
+PA,"Feasterville-Trevose, PA",regular,non_elite,1,5.0
+AZ,Catalina,regular,non_elite,2,3.0
+PA,Huntingdon Valley,regular,elite,1,4.0
+MO,Ballwin,occasional,elite,2,4.5
+NJ,Pennsauken Township,regular,non_elite,3,3.6667
+NJ,Mt. Laurel,occasional,non_elite,4,2.0
+PA,Manayunk,occasional,non_elite,1,5.0

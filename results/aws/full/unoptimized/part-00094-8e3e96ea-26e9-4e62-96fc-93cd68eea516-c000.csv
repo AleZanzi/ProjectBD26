@@ -1,0 +1,41 @@
+state,city,band,elite_status,num_reviews,avg_stars
+AB,St Albert,power,elite,4910,3.9491
+FL,Gibsonton,regular,non_elite,3270,3.8502
+TN,Franklin,power,non_elite,66800,3.5738
+PA,Lower Southampton Township,power,elite,40,4.0
+FL,Bayonet Point,occasional,non_elite,470,3.0851
+PA,Harleysville,power,elite,2390,3.9163
+PA,Richboro,occasional,non_elite,8280,3.4444
+FL,Sun City Center,power,non_elite,1340,3.5597
+PA,Morrisville,power,elite,2830,3.9117
+PA,Glen Mills,occasional,elite,600,4.3167
+IL,Collinsville,regular,elite,890,3.5506
+TN,White House,occasional,non_elite,9300,3.4849
+LA,St Rose,occasional,non_elite,60,4.3333
+LA,St. Rose,occasional,non_elite,1700,4.1176
+NJ,Pine Hill,regular,non_elite,700,3.4857
+PA,Chadds Ford,regular,elite,680,3.8676
+NJ,Sicklerville,regular,elite,440,3.8864
+PA,LOWER PROVIDENCE,power,elite,60,4.6667
+MO,Charlack,occasional,non_elite,10,5.0
+PA,Wynnewood,occasional,elite,110,4.0
+PA,Lower Gwynedd Township,occasional,non_elite,150,3.1333
+MO,Fenton,occasional,elite,380,3.0789
+PA,New Britian,regular,non_elite,20,3.0
+NJ,Lawrenceville,regular,non_elite,550,3.7091
+PA,Earlington,regular,non_elite,60,3.6667
+AZ,Catalina Foothills,regular,elite,20,5.0
+IL,Brooklyn,regular,non_elite,110,2.4545
+PA,Yeadon,power,non_elite,470,3.1915
+PA,Chestnut Hill,power,non_elite,130,4.1538
+FL,Dunnellon,regular,elite,10,5.0
+FL,land o lakes,occasional,non_elite,90,4.5556
+TN,Goodletsville,power,non_elite,350,4.1143
+PA,New Berlinville,regular,non_elite,20,4.0
+NJ,Mt Laurel Township,occasional,elite,10,2.0
+PA,Southeastern,regular,elite,10,2.0
+PA,Thornton,power,elite,30,3.6667
+AB,EdMonton,power,elite,250,3.8
+MO,SAINT LOUIS AP,power,elite,60,3.5
+LA,Bucktown,regular,non_elite,740,4.473
+MO,Bel Ridge,regular,elite,10,5.0

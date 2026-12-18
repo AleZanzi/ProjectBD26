@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+DE,Newark,power,elite,18,3.9444
+CA,Goleta,power,elite,45,4.3778
+NJ,Pennsauken,power,non_elite,10,3.2
+FL,Tarpon Springs,occasional,non_elite,52,4.0385
+PA,Perkasie,occasional,non_elite,8,3.5
+PA,Eagleville,occasional,non_elite,2,5.0
+IL,Scott Air Force Base,occasional,non_elite,1,5.0
+PA,Spring House,regular,non_elite,3,4.0
+PA,Unionville,power,non_elite,1,5.0
+PA,Telford,occasional,non_elite,2,3.0
+NJ,Gloucester City,power,elite,2,4.5

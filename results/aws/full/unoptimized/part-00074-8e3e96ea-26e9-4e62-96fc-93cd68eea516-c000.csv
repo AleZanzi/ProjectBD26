@@ -1,0 +1,46 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Saint Charles,regular,non_elite,22430,3.6335
+LA,Metairie,power,non_elite,81360,3.5194
+FL,Tampa,power,non_elite,602920,3.746
+MO,Brentwood,occasional,non_elite,18620,3.3142
+NJ,Delran,regular,non_elite,5900,3.2475
+NJ,Ewing,power,elite,4920,3.6728
+TN,Gallatin,power,non_elite,3790,3.657
+NJ,Bordentown,occasional,non_elite,23600,3.6216
+NJ,Sicklerville,power,elite,4700,3.6255
+FL,Treasure Island,occasional,elite,1680,4.0595
+FL,Gulfport,occasional,elite,410,4.1463
+FL,Palmetto,regular,elite,110,3.7273
+NJ,Lumberton,power,non_elite,1590,3.1132
+LA,Harahan,regular,elite,660,3.8182
+NJ,Stratford,regular,elite,110,3.9091
+MO,Earth City,power,non_elite,260,3.1923
+PA,Gladwyne,occasional,non_elite,560,3.6786
+TN,Donelson,occasional,non_elite,450,2.7111
+IL,O' Fallon,occasional,elite,10,5.0
+PA,Norwood,occasional,non_elite,1510,3.5828
+NJ,Tabernacle,occasional,elite,50,3.2
+PA,Trainer,regular,non_elite,30,5.0
+IN,New Palestine,occasional,elite,10,1.0
+IL,East St Louis,power,non_elite,90,3.2222
+PA,Caln,regular,non_elite,50,4.8
+IN,Fortville,power,non_elite,30,1.3333
+IN,"Beech Grove,",power,elite,20,3.5
+FL,Forest Hills,occasional,non_elite,20,5.0
+FL,Bradenton,regular,non_elite,60,5.0
+PA,Saint Peters,regular,non_elite,430,3.4419
+FL,Town N Country,occasional,non_elite,1470,4.7551
+NJ,Delran Twp,regular,non_elite,10,1.0
+TN,Old Hickory,occasional,elite,120,3.75
+TN,MADISON,power,elite,20,2.0
+FL,Pinellas,regular,elite,20,4.0
+DE,Marshallton,occasional,non_elite,140,2.4286
+PA,Radnor,regular,elite,180,3.9444
+PA,Sanatoga,regular,non_elite,270,3.5556
+ID,Horseshoe Bend,regular,non_elite,20,4.0
+MO,saint ann,regular,non_elite,30,5.0
+NJ,Willingboro Township,occasional,elite,40,3.75
+AZ,Arizona,power,elite,20,4.5
+NJ,Gloucester,occasional,non_elite,30,3.3333
+PA,Blooming Glen,occasional,non_elite,90,5.0
+PA,Wayne/Radnor,power,elite,10,5.0

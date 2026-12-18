@@ -1,0 +1,35 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Bala Cynwyd,occasional,non_elite,24320,3.1727
+PA,Glenside,occasional,non_elite,21260,3.4699
+MO,Saint Charles,regular,elite,2210,3.9457
+TN,Springfield,power,non_elite,910,3.3077
+LA,Harvey,power,non_elite,9740,3.3306
+FL,Ruskin,regular,non_elite,11330,3.6187
+PA,Silverdale,power,non_elite,170,3.9412
+NJ,Columbus,regular,elite,240,4.25
+FL,Madeira Beach,power,non_elite,12360,3.7848
+MO,"Saint Louis,",power,elite,80,3.375
+PA,Doylestown,occasional,elite,530,4.3019
+MO,Olivette,occasional,non_elite,5230,3.4455
+PA,Abington,power,elite,6620,3.642
+PA,Essington,power,non_elite,1890,3.1905
+MO,Frontenac,regular,elite,330,3.9091
+PA,Tinicum Township,occasional,non_elite,1210,2.4545
+IL,O'Fallon,occasional,elite,350,3.8
+NJ,Atco,regular,non_elite,940,3.4255
+IL,O Fallon,occasional,elite,90,3.1111
+PA,Gilbertsville,regular,elite,30,4.3333
+NJ,Lumberton,power,elite,680,3.3971
+PA,Solebury,occasional,non_elite,170,3.1765
+DE,Pike Creek,occasional,elite,10,3.0
+NV,Sun Valley,regular,elite,80,4.25
+PA,Douglassville,occasional,non_elite,300,4.1667
+NJ,Mt Holly,power,non_elite,130,2.8462
+PA,Cheltenham Township,occasional,non_elite,270,4.3704
+LA,St.Rose,occasional,non_elite,60,1.0
+PA,Westtown,power,elite,60,4.5
+FL,Crystal Beach,power,elite,20,5.0
+NV,Reno Sparks,power,elite,50,4.0
+AZ,Picture Rocks,occasional,non_elite,50,5.0
+AZ,Oracle,occasional,elite,10,5.0
+FL,VALRICO,regular,non_elite,50,4.2

@@ -1,0 +1,35 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,New Port Richey,power,elite,21910,3.9429
+MO,Crestwood,regular,non_elite,1820,3.467
+IN,Avon,power,non_elite,11150,3.4278
+PA,King of Prussia,regular,non_elite,61900,3.4901
+PA,Chester,power,elite,1960,3.5255
+IL,Swansea,power,non_elite,1750,3.4743
+LA,Terrytown,regular,non_elite,3190,3.7712
+FL,Saint Leo,regular,non_elite,20,3.5
+NJ,Edgewater Park,power,elite,270,3.6667
+IL,O Fallon,power,non_elite,1810,3.1768
+FL,St Petersburg,occasional,elite,2760,4.058
+MO,Florissant,regular,elite,700,3.7571
+NJ,Woodstown,regular,elite,80,4.0
+PA,Norristown,regular,elite,870,3.931
+PA,Swarthmore,power,elite,1890,3.8254
+NJ,Clayton,power,elite,240,4.125
+PA,Bucks,power,elite,140,4.0
+MO,Sappington,power,elite,610,4.0
+PA,Folcroft,regular,non_elite,2050,4.1024
+IL,E Saint Louis,power,elite,20,4.0
+IN,Mccordsville,power,non_elite,130,4.1538
+DE,Newport,regular,elite,60,4.8333
+CA,Sparks,regular,non_elite,70,4.8571
+PA,Glenoldan,power,non_elite,120,4.0833
+FL,Land o lakes,power,non_elite,190,2.6316
+PA,Washington,occasional,non_elite,30,5.0
+NJ,Haddon Twp,occasional,non_elite,390,1.641
+CA,Costa Mesa,power,non_elite,10,5.0
+FL,Boulevard,power,elite,30,5.0
+AB,Downtown,power,elite,40,3.75
+ID,BOISE AP,regular,non_elite,10,1.0
+NJ,Haddon township,power,non_elite,30,1.0
+PA,Norriton,occasional,non_elite,20,5.0
+MO,St.Ann,occasional,non_elite,430,4.3256

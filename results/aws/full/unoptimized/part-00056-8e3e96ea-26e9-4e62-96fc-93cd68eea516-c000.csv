@@ -1,0 +1,30 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Brandon,occasional,non_elite,167920,3.4488
+PA,Doylestown,occasional,non_elite,64280,3.5562
+FL,Holiday,power,elite,3520,3.8551
+CA,Carpinteria,occasional,non_elite,104490,3.8309
+NJ,Clementon,occasional,non_elite,7930,3.1791
+PA,East Norriton,power,elite,6540,3.919
+PA,Phoenixville,regular,non_elite,35680,3.7265
+PA,Royersford,power,non_elite,11570,3.5722
+CA,Summerland,occasional,non_elite,14560,3.9567
+FL,Gulfport,regular,elite,1280,4.3984
+DE,Greenville,power,non_elite,600,3.6833
+NJ,Westmont,occasional,non_elite,5180,3.3668
+NJ,Mantua,occasional,non_elite,2350,3.3404
+NJ,Gloucester Township,power,non_elite,1070,4.1963
+PA,Sellersville,occasional,elite,40,4.5
+IN,lawrence,power,elite,140,4.1429
+IL,Sauget,power,non_elite,160,2.75
+PA,Aston,regular,elite,140,4.4286
+TN,Goodlettsville,occasional,elite,480,3.8333
+FL,PINELLAS PARK,power,non_elite,80,3.375
+ID,Boise (Meridian),regular,non_elite,30,2.0
+FL,Tampa - North,occasional,non_elite,130,3.1538
+NJ,Beverly,power,elite,240,4.3333
+IN,Lawrence Township,regular,elite,10,5.0
+FL,Thonotosassa,occasional,elite,40,4.5
+IL,Chicago,occasional,non_elite,110,4.9091
+PA,WILLOW GROVE,occasional,non_elite,220,2.1364
+IN,Oaklandon,regular,non_elite,90,4.4444
+PA,East Falls,occasional,elite,10,5.0

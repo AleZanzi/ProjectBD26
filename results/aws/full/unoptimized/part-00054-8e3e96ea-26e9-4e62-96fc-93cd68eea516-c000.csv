@@ -1,0 +1,36 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Wesley Chapel,occasional,non_elite,86640,3.342
+MO,Chesterfield,power,elite,14030,3.9857
+PA,Broomall,regular,non_elite,11600,3.5931
+PA,Blue Bell,power,elite,10600,3.7736
+FL,Ruskin,power,elite,5840,3.7534
+NJ,Woodstown,regular,non_elite,920,3.3152
+FL,Oldsmar,power,elite,27130,3.9661
+FL,Wimauma,regular,non_elite,850,4.0235
+PA,Spring City,regular,elite,190,3.5263
+PA,Lafayette Hill,occasional,non_elite,8510,3.8566
+IL,East Saint Louis,regular,non_elite,350,2.9714
+MO,St Louis Downtown,regular,non_elite,160,3.5
+PA,Boothwyn,occasional,elite,40,3.25
+NJ,Pennsauken Township,occasional,elite,50,4.4
+FL,PINELLAS PARK,regular,non_elite,140,3.4286
+NV,Nevada,power,non_elite,30,5.0
+FL,Tampa Palms,regular,non_elite,720,3.9167
+DE,Wilmington Manor,occasional,elite,10,4.0
+NJ,Delran Twp,occasional,elite,10,4.0
+IL,Mascoutah,regular,elite,100,4.2
+FL,Town n Country,occasional,non_elite,80,4.875
+AB,Enoch,power,elite,420,3.0714
+NJ,Westhampton,power,non_elite,10,1.0
+IL,Dupo,power,non_elite,40,4.25
+PA,Erdenheim Pa,regular,non_elite,50,3.2
+PA,Feasterville-Trevose,occasional,elite,90,3.6667
+IL,Madison,occasional,non_elite,350,3.9714
+NJ,Folsom,power,elite,10,4.0
+FL,"Safety Harbor,",power,non_elite,20,5.0
+MO,Black Jack,power,elite,50,3.8
+FL,Land-O-Lakes,regular,non_elite,50,3.8
+NJ,Willingboro Township,regular,elite,10,4.0
+AZ,Arizona,occasional,non_elite,60,5.0
+FL,Pass-a-Grille Beach,power,non_elite,250,4.92
+PA,UPPER MORELAND,power,non_elite,50,4.4

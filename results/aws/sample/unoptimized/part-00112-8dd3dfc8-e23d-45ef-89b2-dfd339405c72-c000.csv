@@ -1,0 +1,10 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,West Chester,power,non_elite,38,3.9211
+MO,Fenton,regular,non_elite,9,4.0
+FL,Clearwater,occasional,elite,8,4.125
+LA,Westwego,power,elite,1,3.0
+MO,University City,occasional,non_elite,20,3.6
+DE,New castle,regular,non_elite,1,3.0
+TN,Gallatin,regular,elite,1,4.0
+FL,Petersburg,regular,non_elite,1,5.0
+PA,quakertown,occasional,non_elite,1,2.0

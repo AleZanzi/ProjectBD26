@@ -1,0 +1,35 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Riverview,power,elite,38180,3.9054
+AB,St Albert,power,non_elite,1380,3.5652
+TN,La Vergne,power,non_elite,1350,3.3185
+ID,Nampa,power,elite,30,3.6667
+LA,Harvey,regular,non_elite,18200,3.433
+NJ,Bordentown,regular,non_elite,9030,3.7818
+NJ,TRENTON,regular,non_elite,30,3.3333
+LA,NEW ORLEANS AP,regular,elite,20,2.0
+NJ,Westville,power,non_elite,1670,3.8084
+IL,South Roxana,power,elite,50,5.0
+TN,Nashville-Davidson metropolitan government (balance),regular,non_elite,30,4.6667
+PA,Darby,power,non_elite,440,3.3409
+IL,Bellville,occasional,non_elite,40,2.0
+DE,NEWARK,regular,non_elite,40,4.75
+NJ,Bridgeport,power,elite,50,3.0
+PA,Yeadon,regular,non_elite,740,3.5135
+IL,Fairview Hts.,regular,elite,20,2.0
+PA,Devon,occasional,elite,70,4.7143
+LA,NEW ORLEANS,regular,elite,70,4.2857
+NJ,Delran Township,occasional,non_elite,230,2.3478
+NJ,South Burlington,power,elite,60,1.6667
+PA,Feasterville-trevose,occasional,non_elite,70,2.8571
+DE,Stanton,occasional,non_elite,30,1.0
+NJ,Pennsville Township,regular,non_elite,240,3.5833
+PA,King of Prussi,regular,non_elite,10,5.0
+MO,St.Charles,power,elite,90,3.5556
+TN,East Nashville,occasional,elite,90,4.3333
+NJ,South Cherry Hill,regular,non_elite,30,2.6667
+IL,Washington Park,occasional,elite,10,3.0
+FL,TAMPA AP,occasional,non_elite,130,1.6154
+FL,Belleair Blufs,occasional,non_elite,50,4.2
+IL,Foster Pond,occasional,non_elite,280,2.9286
+PA,East Falls,regular,elite,110,4.0909
+PA,Chester Township,occasional,non_elite,50,5.0

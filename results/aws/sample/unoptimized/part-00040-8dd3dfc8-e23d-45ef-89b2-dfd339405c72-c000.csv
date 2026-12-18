@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Saint Louis,regular,non_elite,391,3.8977
+FL,Clearwater Beach,occasional,non_elite,94,3.8298
+AZ,Green Valley,occasional,non_elite,15,2.6667
+PA,King of Prussia,regular,elite,2,4.5
+FL,Indian Rocks Beach,power,elite,29,4.1724
+TN,Antioch,power,elite,10,4.4
+TN,Antioch,power,non_elite,14,3.7857
+PA,Newtown Square,occasional,elite,1,4.0
+IN,Camby,regular,non_elite,1,5.0
+TN,Whites Creek,power,elite,2,4.5
+TN,Berry Hill,regular,non_elite,1,5.0

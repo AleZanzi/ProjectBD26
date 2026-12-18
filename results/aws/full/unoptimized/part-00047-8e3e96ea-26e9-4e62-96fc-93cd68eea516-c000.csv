@@ -1,0 +1,37 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Greenwood,regular,non_elite,39590,3.6075
+PA,Brookhaven,regular,non_elite,3850,3.2338
+FL,Temple Terrace,power,elite,9950,3.8583
+IL,Collinsville,regular,non_elite,8420,3.443
+AB,St Albert,occasional,non_elite,4510,3.2572
+PA,Hatboro,occasional,non_elite,17190,3.5224
+IN,Fishers,regular,non_elite,54840,3.729
+FL,Dunedin,power,non_elite,39230,3.9075
+MO,Bridgeton,power,elite,6400,3.5594
+MO,Clayton,power,non_elite,20990,3.8747
+LA,Harvey,occasional,non_elite,33700,3.1125
+FL,Belleair Bluffs,occasional,non_elite,7400,3.7108
+PA,Fort Washington,regular,elite,720,3.8889
+LA,Chalmette,power,elite,4820,3.8278
+NJ,Trenton,regular,elite,1850,3.7568
+MO,Frontenac,power,elite,3690,3.7696
+FL,Largo (Walsingham),power,elite,20,3.5
+MO,Town And Country,power,elite,480,4.1875
+TN,Nolensville,occasional,non_elite,12610,3.7684
+MO,Green Park,power,non_elite,100,2.8
+TN,White House,regular,non_elite,3840,3.7422
+MO,St. Loius,regular,non_elite,10,5.0
+DE,Pike Creek,power,non_elite,490,3.551
+NV,"Sparks,",occasional,non_elite,30,5.0
+FL,TARPON SPRINGS,power,elite,20,4.5
+MO,Breckenridge Hills,power,elite,130,3.3846
+PA,Gladwyne,occasional,elite,10,5.0
+PA,East Norristown,regular,non_elite,70,1.1429
+PA,Furlong,regular,elite,70,4.1429
+PA,Devon-Berwyn,power,non_elite,60,3.0
+FL,MacDill AFB,power,elite,30,4.0
+MO,Saint louis,occasional,non_elite,90,4.4444
+NJ,Mt Laurel Township,power,elite,180,4.2222
+PA,Feastville,power,elite,10,5.0
+NJ,Oldmans,regular,elite,150,2.5333
+FL,Lutz fl,occasional,non_elite,40,5.0

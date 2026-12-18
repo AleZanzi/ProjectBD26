@@ -1,0 +1,44 @@
+state,city,band,elite_status,num_reviews,avg_stars
+TN,Nashville,regular,non_elite,926350,3.8558
+NV,Reno,power,non_elite,510500,3.6872
+FL,New Port Richey,power,non_elite,27940,3.6034
+MO,Brentwood,power,non_elite,8430,3.427
+NJ,Blackwood,regular,non_elite,6270,3.6411
+ID,Meridian,power,elite,54090,3.8887
+NJ,Woolwich Twp,regular,non_elite,240,3.25
+MO,St. Louis,occasional,elite,8990,3.9244
+MO,Des Peres,occasional,non_elite,16080,3.102
+NJ,Mullica Hill,occasional,non_elite,7910,3.3477
+PA,Malvern,regular,elite,1840,3.913
+PA,Morrisville,regular,non_elite,7190,3.8081
+FL,Land O Lakes,power,non_elite,4750,3.52
+PA,Berwyn,regular,non_elite,11900,3.7328
+MO,Ballwin,power,elite,16780,3.9392
+TN,Brentwood,occasional,elite,2350,4.0638
+PA,Quakertown,occasional,non_elite,9440,3.6176
+NJ,Hamilton,power,elite,3440,4.1163
+NJ,Mount Holly,regular,elite,780,4.1538
+TN,Springfield,occasional,elite,90,4.1111
+AB,Southeast Edmonton,power,non_elite,90,3.7778
+FL,LARGO,occasional,non_elite,280,3.8929
+LA,Metarie,power,non_elite,320,3.125
+LA,new orleans,regular,non_elite,70,3.2857
+FL,PINELLAS PARK,power,elite,40,3.5
+PA,Darby,power,elite,320,3.9063
+FL,Citrus Park,power,elite,1420,3.7887
+FL,Citrus Park,regular,non_elite,1030,3.1553
+PA,Edgemont,regular,non_elite,40,1.25
+IL,Cottage Hills,occasional,non_elite,210,3.1905
+NJ,Lawrence,power,elite,70,3.8571
+FL,SAINT PETERSBURG,occasional,non_elite,60,1.0
+NV,Reno Nevada,occasional,non_elite,60,4.3333
+TN,DONELSON,power,non_elite,70,2.8571
+PA,Royford,power,non_elite,30,3.0
+FL,N Redington Bch,regular,non_elite,40,5.0
+LA,St. Rose,power,elite,320,3.4688
+SD,Tampa,occasional,non_elite,240,4.5
+DE,Marshallton,regular,non_elite,40,4.0
+NV,South Reno,power,non_elite,90,3.3333
+IL,Cottage Hills,power,non_elite,10,2.0
+PA,Charlotte,power,elite,40,4.0
+PA,NORRISTOWN,occasional,non_elite,20,3.0

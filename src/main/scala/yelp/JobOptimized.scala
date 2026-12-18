@@ -1,45 +1,27 @@
 package yelp
 
 import org.apache.spark.SparkConf
-import org.apache.spark.sql.{SaveMode, SparkSession}
+import org.apache.spark.sql.{DataFrame, SparkSession}
+import org.apache.spark.sql.expressions.Window
 import org.apache.spark.sql.functions._
 import org.apache.spark.sql.types.StructType
-import utils._
 
 object JobOptimized {
 
-  val path_sample = "/datasets/sample/"
-  val path_full   = "/datasets/enriched/"
-  val path_output = "/output/optimized/"
-
-  // Valore iniziale per il sample: da ricalibrare sul dataset completo e sul cluster
-  val shuffle_partitions = 64
-
-  def main(args: Array[String]): Unit = {
-    // Versione OTTIMIZZATA: AQE attivo, broadcast join (50MB) e shuffle partitions configurate
-    val sparkConf = new SparkConf().
-      setAppName("Yelp User & Location - OPT").
+  // Versione OTTIMIZZATA: AQE attivo, broadcast join fino a 50 MB e shuffle partitions configurabili.
+  // Le partizioni si scelgono al lancio con --conf spark.yelp.partitions=<n> (default 64),
+  // senza ricompilare il jar.
+  def configure(conf: SparkConf): Unit = {
+    conf.
       set("spark.sql.adaptive.enabled", "true").
       set("spark.sql.autoBroadcastJoinThreshold", (50 * 1024 * 1024).toString).
-      set("spark.sql.shuffle.partitions", shuffle_partitions.toString)
-    val spark = SparkSession.builder.config(sparkConf).getOrCreate()
+      set("spark.sql.shuffle.partitions", conf.get("spark.yelp.partitions", "64"))
+  }
 
-    if (args.length < 1) {
-      println("The first parameter should indicate the deployment mode (\"local\", \"remote\", or \"sharedRemote\")")
-      println("The second (optional) parameter should indicate the dataset: \"sample\" (default) or \"full\"")
-      return
-    }
+  def run(spark: SparkSession, datasetPath: String => String): DataFrame = {
+    val numPartitions = spark.conf.get("spark.sql.shuffle.partitions").toInt
 
-    val deploymentMode = args(0)
-    val dataset = if (args.length > 1) args(1) else "sample"
-    Commons.initializeSparkContext(deploymentMode, spark.sparkContext)
-    val writeMode = if (deploymentMode == "sharedRemote") "remote" else deploymentMode
-
-    val (dir, suffix) = if (dataset == "full") (path_full, "") else (path_sample, "_sample")
-    def datasetPath(name: String) =
-      Commons.getDatasetPath(deploymentMode, dir + name + suffix + ".csv")
-
-    // OTTIMIZZAZIONE 1: schema esplicito (evita la lettura aggiuntiva per inferSchema)
+    // OTTIMIZZAZIONE 1: schema esplicito (evita le letture aggiuntive di inferSchema)
     // enforceSchema=false: verifica che i nomi nell'header corrispondano allo schema
     def read(name: String, schema: StructType) =
       spark.read.
@@ -49,60 +31,51 @@ object JobOptimized {
         schema(schema).
         csv(datasetPath(name))
 
-    // OTTIMIZZAZIONE 2: Column Pruning anticipato (selezioniamo solo le colonne utili)
+    // OTTIMIZZAZIONE 2: solo le colonne utili
     val reviews = read("review", Schemas.review).
       select("user_id", "business_id", "stars")
 
+    // Lo stato elite si calcola prima del join: viaggia una stringa corta invece della colonna elite
     val users = read("user", Schemas.user).
-      select("user_id", "elite")
+      select(col("user_id"), Bands.eliteStatus(col("elite")).as("elite_status"))
 
+    // found = true per ogni attività esistente: dopo il left join distingue le recensioni senza attività
     val businesses = read("business", Schemas.business).
-      select("business_id", "state", "city")
+      select(
+        col("business_id"),
+        trim(col("state")).as("state"),
+        trim(col("city")).as("city"),
+        lit(true).as("found"))
 
-    // OTTIMIZZAZIONE 3: Caching di reviews perché viene usata due volte (Step 1 e Step 3)
-    //La cache di reviews è stata provata e scartata:
-    //i dati non stanno in memoria e il costo di materializzazione supera il beneficio
-    //reviews.cache()
+    // OTTIMIZZAZIONE 3: review viene letta UNA sola volta.
+    // 1) Broadcast join con business (nessuno shuffle di business), poi ripartizionamento su user_id
+    //    e pre-aggregazione per (utente, luogo). Il left join tiene anche le eventuali recensioni
+    //    senza attività: contano per la fascia dell'utente, come nella versione base.
+    val userPlaces = reviews.
+      join(broadcast(businesses), Seq("business_id"), "left").
+      repartition(numPartitions, col("user_id")).
+      groupBy("user_id", "state", "city", "found").
+      agg(
+        count("*").as("n"),
+        sum("stars").as("stars_sum"),
+        count("stars").as("stars_cnt"))
 
-    // 1) Aggregazione per utente (shuffle su user_id)
-    val userActivity = reviews.
-      groupBy("user_id").
-      agg(count("*").as("user_reviews"))
+    // 2) Recensioni totali per utente con una window su user_id: i dati sono già partizionati
+    //    per user_id, quindi non serve un altro shuffle. Poi si tengono solo i luoghi esistenti.
+    val userBands = userPlaces.
+      withColumn("user_reviews", sum("n").over(Window.partitionBy("user_id"))).
+      filter(col("found")).
+      withColumn("band", Bands.band(col("user_reviews")))
 
-    // 2) Join con users e assegnazione fascia di attività e stato elite (shuffle su user_id)
-    val userBands = userActivity.
-      join(users, "user_id").
-      withColumn("band",
-        when(col("user_reviews") <= 5, "occasional").
-          when(col("user_reviews") <= 20, "regular").
-          otherwise("power")).
-      withColumn("elite_status",
-        when(trim(col("elite")).isin("", "None") || col("elite").isNull, "non_elite").
-          otherwise("elite")).
-      select("user_id", "band", "elite_status")
+    // 3) Join con gli utenti (shuffle solo di users: l'altro lato è già partizionato su user_id)
+    val enriched = userBands.join(users, "user_id")
 
-    // 3) Join con reviews e Broadcast Hash Join su businesses (evita lo shuffle della tabella business)
-    val enriched = reviews.
-      join(userBands, "user_id").
-      join(broadcast(businesses), "business_id")
-
-    // 4) Aggregazione finale per area geografica e fascia
-    val result = enriched.
+    // 4) Aggregazione finale. La media è somma / conteggio: le stelle sono valori interi,
+    //    quindi le somme sono esatte e il risultato coincide con avg() della versione base
+    enriched.
       groupBy("state", "city", "band", "elite_status").
       agg(
-        count("*").as("num_reviews"),
-        round(avg("stars"), 4).as("avg_stars")
-      )
-
-    result.explain("formatted")
-
-    result.
-      write.
-      mode(SaveMode.Overwrite).
-      option("header", "true").
-      csv(Commons.getDatasetPath(writeMode, path_output))
-
-    //reviews.unpersist()
-    spark.stop()
+        sum("n").as("num_reviews"),
+        round(try_divide(sum("stars_sum"), sum("stars_cnt")), 4).as("avg_stars"))
   }
 }

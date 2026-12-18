@@ -1,0 +1,7 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Willow Grove,power,elite,10,4.1
+DE,Talleyville,occasional,non_elite,1,1.0
+PA,Schwenksville,power,elite,1,5.0
+MO,Town and Country,regular,non_elite,1,3.0
+NJ,Ewing,occasional,elite,1,4.0
+PA,Chalfont,power,elite,2,4.0

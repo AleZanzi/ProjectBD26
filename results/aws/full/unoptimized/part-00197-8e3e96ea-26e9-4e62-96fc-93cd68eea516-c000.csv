@@ -1,0 +1,21 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Haddonfield,regular,elite,820,4.1707
+AZ,Marana,regular,elite,1110,4.1441
+IN,Nashville,power,non_elite,20,4.5
+PA,Pipersville,occasional,non_elite,2990,3.6656
+TN,Nolensville,power,non_elite,4270,3.7518
+PA,Cheltenham,occasional,non_elite,2590,3.529
+NJ,Bellmawr,regular,elite,320,3.8438
+NJ,Cedar Brook,occasional,non_elite,340,3.1471
+DE,Greenville,regular,elite,130,4.1538
+PA,London Grove,occasional,non_elite,130,4.0
+NJ,Hainesport,regular,elite,110,3.7273
+PA,Upper Southampton,occasional,non_elite,120,3.1667
+PA,DOWNINGTOWN,power,non_elite,20,5.0
+PA,Silverdale,regular,elite,30,4.3333
+CA,"Santa Barbara,",occasional,non_elite,60,5.0
+FL,Boulevard,regular,non_elite,10,4.0
+NJ,Tabernacle,regular,elite,30,4.3333
+PA,Devon-Berwyn,regular,non_elite,10,1.0
+TN,View,power,elite,20,5.0
+FL,St.Pete Beach,power,elite,30,1.6667

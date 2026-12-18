@@ -1,0 +1,29 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Ambler,occasional,elite,310,4.129
+IN,Speedway,occasional,non_elite,8010,3.3371
+TN,Madison,regular,non_elite,17170,3.4502
+FL,Seffner,power,elite,4120,3.8883
+PA,Thorndale,regular,non_elite,3580,3.3547
+IL,Wood River,power,elite,1010,3.8317
+PA,Stowe,occasional,non_elite,1240,2.3065
+IL,Godfrey,regular,non_elite,1370,3.708
+PA,Cheltenham,power,non_elite,1650,3.9515
+MO,Saint John,regular,non_elite,130,2.5385
+NJ,Pittsgrove,occasional,non_elite,340,3.3824
+PA,LOWER PROVIDENCE,occasional,non_elite,90,5.0
+TN,Mt. Juliet,occasional,elite,120,3.3333
+TN,Pleasant View,occasional,elite,80,3.875
+ID,Bosie,occasional,non_elite,140,3.6429
+ID,Boise (Meridian),power,non_elite,40,3.0
+PA,New Britian,power,non_elite,10,5.0
+IN,Cumberland,power,elite,120,4.0833
+NJ,Hammonton,regular,elite,150,4.2667
+NJ,sewell,power,non_elite,20,4.0
+LA,Chalemette,regular,non_elite,10,1.0
+LA,River Ridge,occasional,elite,20,3.0
+PA,Franconia,power,non_elite,100,2.4
+PA,Bucks County,power,elite,60,4.3333
+NJ,DELRAN,power,elite,140,4.5714
+NV,South Reno,regular,non_elite,120,2.5
+FL,Ozona,regular,non_elite,740,4.0541
+MO,Bel Ridge,power,elite,80,3.75

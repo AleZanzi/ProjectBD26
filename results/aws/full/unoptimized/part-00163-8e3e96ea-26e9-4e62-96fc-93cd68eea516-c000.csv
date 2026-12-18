@@ -1,0 +1,37 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Drexel Hill,regular,non_elite,13220,3.8366
+IL,Cahokia,power,non_elite,390,3.6923
+PA,Telford,regular,non_elite,2550,3.8824
+PA,Lansdale,regular,elite,1070,4.0
+PA,East Norriton,occasional,non_elite,12560,3.4761
+FL,Belleair Bluffs,power,non_elite,3400,3.7206
+NJ,Columbus,occasional,non_elite,3800,3.6632
+PA,Parker Ford,occasional,non_elite,110,3.9091
+NJ,Columbus,regular,non_elite,1850,3.9297
+NJ,Pennsauken,regular,elite,330,4.2121
+TN,Kingston Springs,regular,non_elite,990,4.303
+FL,Trinity,power,elite,5710,4.1384
+PA,Schwenksville,power,non_elite,2020,3.9257
+IL,Maryville,regular,non_elite,1580,3.6582
+TN,Bellevue,power,non_elite,950,3.1684
+IL,East St. Louis,power,elite,100,3.9
+NJ,Chesilhurst,power,non_elite,140,3.5714
+DE,Bear,occasional,non_elite,370,2.6757
+MO,Shrewsbury,regular,elite,30,4.3333
+PA,Delaware,occasional,non_elite,50,3.0
+CA,Mission Canyon,regular,non_elite,40,4.0
+PA,West Norriton,power,elite,50,4.6
+CO,Dumont,power,elite,40,4.5
+NJ,Shamong,occasional,elite,120,4.5
+NJ,Pennington,occasional,elite,140,4.1429
+FL,Sun City,power,elite,60,3.6667
+IL,Chicago,occasional,elite,10,5.0
+NJ,Alloway,power,non_elite,80,4.0
+DE,Trolley Square,power,elite,50,3.8
+AZ,Drexel Heights,regular,elite,10,5.0
+IN,Oaklandon,power,elite,50,4.6
+FL,Twn N Cntry,occasional,non_elite,80,4.875
+PA,Norriton,regular,non_elite,10,5.0
+IN,Oaklandon,power,non_elite,40,1.25
+PA,Plymouth Township,power,non_elite,40,4.0
+TN,Tennesse,power,non_elite,10,5.0

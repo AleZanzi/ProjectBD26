@@ -1,0 +1,18 @@
+state,city,band,elite_status,num_reviews,avg_stars
+DE,Newark,regular,non_elite,29830,3.5183
+IL,Collinsville,occasional,non_elite,18260,3.1632
+MO,Richmond Heights,regular,non_elite,7560,3.5053
+FL,Tampa Bay,occasional,elite,260,4.7308
+PA,Levittown,regular,elite,490,3.6531
+IL,Granite City,regular,non_elite,3060,3.7582
+PA,Southampton,occasional,elite,180,4.5556
+NV,Carson City,occasional,non_elite,330,3.1818
+PA,Croydon,power,elite,2040,4.0392
+IN,Whiteland,regular,non_elite,550,3.5273
+IN,Castleton,power,non_elite,460,3.0435
+PA,YARDLEY,occasional,non_elite,120,4.6667
+PA,Crum Lynne,regular,elite,10,5.0
+FL,Pass-a-Grille Beach,occasional,non_elite,350,4.6857
+PA,Philadelphia PA,regular,non_elite,10,1.0
+PA,Claymont,power,non_elite,10,1.0
+PA,Primos-Secane,regular,non_elite,120,2.25

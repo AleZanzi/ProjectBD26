@@ -1,0 +1,6 @@
+state,city,band,elite_status,num_reviews,avg_stars
+TN,Franklin,occasional,non_elite,198,3.6111
+NJ,Haddon Heights,regular,non_elite,3,3.0
+IN,Carmel,power,non_elite,30,3.7333
+NJ,Williamstown,occasional,non_elite,13,4.1538
+NJ,Hamilton Township,occasional,non_elite,7,4.2857

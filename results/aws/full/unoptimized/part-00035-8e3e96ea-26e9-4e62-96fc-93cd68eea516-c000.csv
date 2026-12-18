@@ -1,0 +1,34 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Seffner,occasional,elite,360,4.2222
+FL,Treasure Island,power,non_elite,9500,3.7737
+PA,Tylersport,power,elite,10,5.0
+FL,Madeira Beach,regular,non_elite,29170,3.8944
+NJ,Glendora,occasional,non_elite,3480,4.1897
+PA,Wyncote,power,elite,2220,3.1351
+PA,Chadds Ford,power,elite,5260,3.9297
+NJ,Westmont,regular,non_elite,5420,3.6624
+MO,Fenton,regular,elite,660,3.8485
+MO,University City,regular,elite,1330,4.0902
+FL,Dade City,power,non_elite,510,4.1765
+NJ,Clayton,occasional,elite,10,5.0
+PA,Flourtown,power,non_elite,3960,3.1843
+MO,Imperial,regular,non_elite,1850,3.5622
+NJ,"Cherry Hill,",regular,non_elite,10,5.0
+FL,Forest Hills,power,non_elite,30,2.3333
+FL,South Pasadena,regular,elite,550,4.0182
+MO,Mehlville,occasional,elite,10,1.0
+FL,riverview,occasional,non_elite,130,4.6923
+NJ,Gloucester City,regular,elite,60,3.1667
+IL,Dupo,power,elite,90,3.6667
+IN,Fairland,occasional,non_elite,70,4.1429
+PA,Lower Merion,regular,non_elite,70,3.2857
+NJ,Florence,regular,elite,30,3.0
+MO,Pagedale,occasional,non_elite,40,3.75
+NV,sparks,regular,non_elite,10,5.0
+PA,W.Chester,power,elite,10,4.0
+NJ,Southampton Township,regular,elite,10,2.0
+FL,N Redington Bch,occasional,non_elite,130,3.1538
+ID,meridian,power,non_elite,30,5.0
+FL,TAMPA AP,power,elite,10,4.0
+FL,New Pt Richey,regular,non_elite,10,1.0
+TN,Tennesse,regular,non_elite,20,5.0

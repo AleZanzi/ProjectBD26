@@ -1,0 +1,35 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Philadelphia,power,non_elite,1595250,3.765
+CA,Santa Barbara,regular,elite,142520,4.0973
+PA,Norristown,occasional,non_elite,43190,3.4779
+PA,Springfield,power,non_elite,21570,3.2383
+PA,King of Prussia,occasional,non_elite,91720,3.2331
+NJ,Williamstown,power,non_elite,3800,3.5789
+ID,Eagle,power,elite,13180,4.0273
+CA,Montecito,power,elite,4100,4.261
+PA,Kennett Square,regular,elite,2310,4.3939
+NJ,Pennsauken Township,occasional,non_elite,3790,3.6675
+PA,Swarthmore,power,non_elite,2400,3.6375
+MO,Ladue,occasional,elite,30,4.6667
+FL,Holiday,regular,elite,380,3.7368
+PA,Harleysville,occasional,elite,130,4.0769
+PA,Dresher,regular,elite,60,4.1667
+PA,Forest Grove,occasional,non_elite,20,5.0
+PA,Wrightstown,regular,non_elite,600,4.3
+NJ,Chesilhurst,regular,non_elite,310,4.0323
+FL,St.Petersburg,occasional,non_elite,1090,3.3211
+DE,Bear,power,non_elite,40,2.75
+TN,"Nashville,",occasional,non_elite,440,4.2955
+FL,Balm,power,elite,200,4.65
+AB,East Edmonton,occasional,non_elite,30,3.0
+AB,East Edmonton,power,non_elite,70,3.1429
+IL,Brooklyn,occasional,non_elite,140,2.4286
+PA,Cherry Hill,regular,non_elite,80,3.0
+AZ,Casas Adobes,power,elite,50,4.0
+PA,Strafford,power,elite,90,3.4444
+IN,Zionsville In,occasional,non_elite,40,5.0
+PA,Virtual,regular,non_elite,10,5.0
+NJ,Hopewell Township,power,elite,20,4.5
+CA,Aliso Viejo,regular,elite,10,5.0
+MO,Edmundson,power,elite,30,4.0
+FL,Mulberry,power,non_elite,120,4.5

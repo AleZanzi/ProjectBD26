@@ -1,0 +1,39 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Saint Petersburg,occasional,non_elite,292420,3.7361
+PA,Broomall,power,non_elite,8910,3.5814
+MO,Saint Charles,occasional,elite,880,3.8864
+PA,Washington Crossing,regular,non_elite,1720,3.8605
+PA,Phoenixville,occasional,non_elite,46390,3.5816
+PA,Spring House,power,elite,1940,3.7474
+TN,Mount Juliet,occasional,elite,450,3.7778
+PA,Willow Grove,occasional,elite,600,3.7
+DE,New Castle,occasional,elite,800,3.9375
+AZ,Marana,occasional,elite,660,4.3333
+PA,Trevose,regular,elite,180,4.2222
+NJ,Wenonah,regular,non_elite,900,3.6667
+PA,Oreland,power,non_elite,1050,3.6571
+PA,Kimberton,occasional,non_elite,960,4.1563
+PA,Landsdale,occasional,non_elite,10,2.0
+IL,East St. Louis,occasional,non_elite,440,3.25
+PA,Oakford,occasional,non_elite,100,2.7
+FL,Wesley Ccapel,occasional,non_elite,40,2.0
+NJ,Harrison Township,power,non_elite,320,4.0938
+PA,London Grove,regular,non_elite,80,4.625
+IL,Smithton,regular,non_elite,220,3.9091
+NJ,Oldmans Township,occasional,non_elite,50,2.4
+PA,Strafford,regular,non_elite,220,2.9545
+IN,Lebanon,power,elite,150,4.4
+NJ,Roebling,regular,elite,10,5.0
+NJ,Cherry Hill Mall,power,elite,40,3.0
+FL,Land O'Lakes,regular,non_elite,280,2.4286
+FL,Tierre Verde,power,non_elite,50,5.0
+HI,Tucson,occasional,elite,10,5.0
+TN,Green Hills,occasional,non_elite,80,4.625
+PA,West Chester PA,regular,non_elite,30,4.0
+NJ,Tren,regular,non_elite,10,2.0
+CA,Reno,occasional,elite,20,5.0
+FL,Macdill Afb,regular,non_elite,50,2.6
+CA,Santa Maria,regular,non_elite,10,1.0
+FL,St.Pete Beach,regular,non_elite,40,4.25
+TN,Knoxville,regular,non_elite,20,1.0
+PA,NORRISTOWN,power,elite,100,3.6

@@ -1,0 +1,11 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Langhorne,regular,non_elite,10,2.1
+TN,Franklin,occasional,elite,6,4.1667
+PA,Collegeville,power,elite,14,3.7857
+FL,Palm Harbor,regular,elite,1,4.0
+FL,Kenneth City,occasional,non_elite,7,4.2857
+FL,San Antonio,power,non_elite,2,4.0
+NJ,Bellmawr,power,elite,1,3.0
+MO,St.Ann,power,non_elite,4,2.75
+NJ,Medford Lakes,occasional,non_elite,2,5.0
+NJ,Sicklerville,occasional,elite,1,5.0

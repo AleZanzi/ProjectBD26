@@ -1,0 +1,15 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Saint Petersburg,power,elite,130,4.0385
+FL,Palm Harbor,regular,non_elite,54,4.2222
+NJ,Sewell,power,elite,5,4.4
+PA,King of Prussia,power,non_elite,42,2.881
+NJ,Haddon Township,occasional,non_elite,9,3.2222
+NJ,West Mount Holly,power,non_elite,1,4.0
+FL,Valrico,regular,non_elite,13,3.6154
+NJ,Haddon Township,power,non_elite,11,3.8182
+MO,Kirkwood,power,elite,4,3.0
+NJ,Burlington,power,non_elite,5,2.0
+PA,Folcroft,occasional,elite,1,5.0
+FL,TRINITY,power,elite,2,3.5
+PA,Lahaska,regular,elite,1,2.0
+NJ,Westville,regular,non_elite,1,5.0

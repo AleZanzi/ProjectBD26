@@ -1,0 +1,39 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Willow Grove,occasional,non_elite,41470,3.1654
+NJ,Willingboro,power,elite,970,3.6495
+LA,Boutte,power,non_elite,10,1.0
+NJ,Somerdale,regular,non_elite,3400,3.5765
+NJ,Somerdale,regular,elite,120,4.0
+NJ,Voorhees Township,regular,non_elite,6010,3.4526
+PA,Upper Darby,power,non_elite,12270,3.6879
+FL,Gulfport,power,elite,6550,4.1282
+NJ,Paulsboro,power,non_elite,510,3.2353
+MO,Town and Country,regular,elite,360,4.3056
+MO,Florissant,occasional,elite,300,3.9
+TN,Nolensville,regular,non_elite,8770,3.8278
+FL,Dade City,occasional,elite,60,3.8333
+IN,lawrence,occasional,non_elite,70,4.8571
+FL,Claerwater,power,non_elite,80,2.625
+PA,Pineville,regular,non_elite,1080,3.287
+NJ,Mantua Township,power,non_elite,230,3.913
+PA,Holicong,power,elite,360,4.3611
+CA,Sparks,power,non_elite,30,5.0
+MO,St. Ann,occasional,non_elite,1100,2.3818
+HI,Lula Lula,occasional,non_elite,170,3.2941
+MO,Twin oaks,occasional,non_elite,70,4.1429
+FL,Southwest Tampa,power,non_elite,140,3.4286
+NJ,Freehold,power,elite,70,4.2857
+LA,New orleans,power,non_elite,10,4.0
+MO,St  Louis,power,non_elite,20,5.0
+AB,Sherwood,occasional,non_elite,180,3.8333
+MO,St. Louis County,occasional,non_elite,480,2.7708
+LA,Downtown,occasional,non_elite,90,4.3333
+PA,Wrightstown,regular,elite,20,5.0
+FL,River View,regular,non_elite,40,5.0
+DE,Aston,power,elite,20,4.0
+FL,Shady Hills,occasional,non_elite,60,3.1667
+NJ,Bridgeton,power,elite,30,5.0
+NV,New Washoe City,regular,elite,10,5.0
+PA,kop,power,non_elite,70,3.1429
+PA,Stroudsburg,regular,non_elite,20,1.0
+MO,Winchester,regular,elite,20,3.0

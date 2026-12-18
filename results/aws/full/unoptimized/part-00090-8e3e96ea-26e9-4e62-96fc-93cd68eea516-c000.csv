@@ -1,0 +1,26 @@
+state,city,band,elite_status,num_reviews,avg_stars
+LA,Gretna,occasional,non_elite,33770,3.5102
+NJ,Collingswood,occasional,elite,460,4.0652
+FL,Wimauma,regular,elite,60,4.6667
+AZ,South Tucson,regular,non_elite,50,2.6
+MO,Town And Country,regular,non_elite,600,3.2333
+MO,Green Park,power,elite,80,3.375
+MO,Shrewsbury,regular,non_elite,1150,3.2783
+NJ,Gloucester City,power,non_elite,1210,3.843
+PA,Gradyville,regular,non_elite,40,4.75
+IN,Zionsville,occasional,elite,500,4.2
+FL,Pasadena,power,non_elite,170,2.5882
+PA,Holland Southampton,occasional,non_elite,70,3.8571
+MO,Glendale,power,elite,40,5.0
+NJ,West Mount Holly,power,elite,140,3.6429
+NJ,Monroe,occasional,non_elite,30,2.3333
+NJ,Glendale,occasional,non_elite,20,5.0
+PA,Sanatoga,occasional,non_elite,330,2.9091
+NJ,Mickleton,occasional,non_elite,170,4.0588
+FL,tampa,power,non_elite,60,4.1667
+MO,ST LOUIS,power,non_elite,610,3.6557
+PA,Lionville,regular,non_elite,330,2.9697
+NJ,Newfield,regular,elite,50,4.6
+PA,frazer,occasional,non_elite,60,2.3333
+NJ,W Cherry Hill,regular,elite,10,3.0
+NJ,Woodbury Hts.,power,non_elite,20,2.5

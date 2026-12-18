@@ -1,0 +1,17 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Philadelphia,occasional,elite,135,3.9037
+MO,Maryland Heights,occasional,non_elite,33,3.303
+ID,Boise,power,elite,434,4.2926
+PA,Malvern,regular,non_elite,21,3.5714
+CA,Isla Vista,occasional,non_elite,45,3.7778
+PA,Levittown,regular,non_elite,25,2.88
+NJ,Lindenwold,power,non_elite,9,4.0
+IN,Fishers,regular,elite,6,4.1667
+NJ,Glassboro,regular,non_elite,8,3.125
+PA,Clifton Heights,occasional,non_elite,6,2.5
+PA,Bridgeport,regular,non_elite,4,4.0
+PA,Kennett Square,power,non_elite,4,3.0
+AZ,Mount Lemmon,occasional,non_elite,4,2.5
+FL,Largo,regular,elite,4,3.25
+IL,Bethalto,occasional,non_elite,1,1.0
+NJ,Eastampton,power,non_elite,1,5.0

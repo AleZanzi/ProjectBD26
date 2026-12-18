@@ -1,0 +1,35 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Drexel Hill,power,non_elite,10360,3.6593
+FL,Largo,occasional,non_elite,110440,3.5488
+FL,Tampa Bay,regular,non_elite,6760,4.1583
+FL,Clearwater Beach,occasional,elite,7790,3.9923
+NJ,Hopewell Township,occasional,non_elite,50,3.8
+TN,Hermitage,power,elite,13180,3.7891
+NJ,Medford,power,non_elite,10020,3.5878
+DE,Hockessin,power,elite,2930,3.9659
+FL,lutz,regular,non_elite,100,4.4
+PA,Jamison,power,non_elite,2530,3.7787
+PA,Marcus Hook,power,elite,680,4.3235
+LA,Terrytown,regular,elite,260,3.9231
+PA,Hulmeville,regular,non_elite,660,4.2424
+IL,Columbia,power,elite,1880,3.8191
+AB,St. Albert,occasional,elite,50,3.8
+NJ,Barrington,power,non_elite,1110,3.8468
+FL,TEMPLE TERR,occasional,non_elite,60,5.0
+IL,Belleville,occasional,elite,310,3.9032
+FL,Thonotosassa,occasional,non_elite,2000,3.615
+FL,Masaryktown,power,elite,400,4.225
+ID,Kuna,power,non_elite,100,2.9
+FL,Pass-a-Grille,regular,non_elite,10,5.0
+NJ,Pittsgrove,regular,elite,10,3.0
+LA,Violet,occasional,elite,10,5.0
+PA,Chester Springs,regular,elite,240,4.3333
+TN,Clarksville,regular,non_elite,80,3.875
+ID,Meridan,power,elite,20,4.0
+IN,Downtown Indianapolis,power,non_elite,10,1.0
+TN,East Nashville,power,non_elite,490,3.7959
+PA,Hollywood,occasional,non_elite,110,1.6364
+PA,Middletown,regular,non_elite,330,3.2424
+NJ,Deptford Twp,power,non_elite,10,2.0
+PA,Pilgrim Gardens,power,elite,20,4.0
+MO,Woodson Terrace,regular,elite,20,4.0

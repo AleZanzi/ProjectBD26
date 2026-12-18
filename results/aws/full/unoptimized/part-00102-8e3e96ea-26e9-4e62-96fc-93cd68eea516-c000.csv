@@ -1,0 +1,29 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Glenside,power,non_elite,12450,3.6787
+NJ,Woolwich Twp,occasional,non_elite,470,3.383
+FL,Gibsonton,power,elite,2130,4.0986
+MO,Florissant,power,non_elite,8730,3.6495
+FL,Town 'n' Country,regular,non_elite,170,4.1176
+NJ,Monroe Township,regular,non_elite,240,3.5417
+NJ,Sewell,regular,elite,350,3.8
+MO,St Charles,occasional,non_elite,23740,3.4659
+NJ,Woodstown,occasional,non_elite,1320,3.4394
+NJ,Glendora,regular,non_elite,2180,4.1651
+FL,Palmetto,power,elite,550,4.0727
+PA,Marcus Hook,occasional,non_elite,2100,3.9619
+TN,Mt.Juliet,regular,non_elite,20,1.5
+IL,South Roxana,occasional,non_elite,70,5.0
+ID,Garden City,occasional,elite,370,4.2703
+PA,Upper Gwynedd,power,non_elite,40,2.5
+PA,"Haverford,",occasional,non_elite,30,5.0
+AZ,Tuscon,power,elite,1550,3.929
+FL,Balm,regular,non_elite,360,4.6667
+PA,Eddystone,occasional,elite,20,4.5
+IN,Fairland,power,elite,280,4.3929
+NV,Stead,occasional,non_elite,40,2.0
+PA,Edgmont,occasional,non_elite,90,2.8889
+PA,Carversville,occasional,non_elite,440,3.7727
+PA,Middletown,regular,elite,40,3.5
+UT,Eagle,power,elite,10,5.0
+PA,Holland,occasional,elite,30,3.0
+ID,"Eagle,",occasional,non_elite,170,5.0

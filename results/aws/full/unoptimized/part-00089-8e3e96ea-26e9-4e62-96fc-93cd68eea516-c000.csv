@@ -1,0 +1,34 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NV,Spanish Springs,power,non_elite,1250,3.256
+PA,Philadelphia,occasional,non_elite,3049110,3.6521
+PA,Norristown,regular,non_elite,31580,3.7451
+AB,Edmonton,occasional,elite,8580,3.8182
+PA,Pottstown,regular,elite,730,3.9452
+NJ,Blackwood,occasional,elite,110,3.8182
+PA,Phoenixville,power,non_elite,24590,3.6673
+IL,Granite City,power,elite,1480,3.8919
+PA,Bristol,regular,elite,370,4.3514
+FL,St. Petersburg,occasional,elite,6630,4.1493
+NJ,Lumberton,occasional,non_elite,5880,2.9133
+MO,Town And Country,power,non_elite,300,3.2
+PA,Abington,regular,elite,300,3.7
+MO,Overland,power,elite,1130,3.9115
+AZ,Sahuarita,occasional,elite,360,4.3611
+PA,Fountainville,power,non_elite,90,3.1111
+FL,SPRINGHILL,power,elite,50,4.4
+NJ,Wenonah,power,non_elite,520,3.5192
+TN,Mt. Juliet,power,non_elite,3030,3.4224
+CA,Montecito,regular,elite,2810,4.1779
+PA,Hilltown,power,elite,120,4.3333
+PA,West Philadelphia,regular,elite,10,3.0
+NJ,Clarksboro,occasional,non_elite,2190,3.7534
+NV,Nevada,power,elite,10,5.0
+AZ,Mount Lemmon,occasional,elite,150,3.3333
+FL,ST. PETERSBURG,regular,elite,20,3.5
+NV,Reno City,occasional,non_elite,250,2.08
+IN,Beech Grove,occasional,elite,20,5.0
+PA,West Rockhill,occasional,non_elite,40,5.0
+PA,Franconia,occasional,elite,10,4.0
+FL,Lutz fl,power,elite,30,4.6667
+PA,langhorne,regular,non_elite,30,1.0
+PA,Newton,regular,non_elite,90,3.7778

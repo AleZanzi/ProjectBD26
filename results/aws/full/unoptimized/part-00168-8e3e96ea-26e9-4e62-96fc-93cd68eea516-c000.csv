@@ -1,0 +1,26 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Saint Louis,occasional,elite,40680,4.0015
+FL,Town 'n' Country,occasional,non_elite,930,4.871
+PA,Broomall,power,elite,6040,3.7268
+PA,Penndel,power,elite,1010,4.0
+MO,Town and Country,occasional,non_elite,7370,3.73
+ID,Boise City,regular,elite,70,2.5714
+NJ,Stratford,power,non_elite,1890,3.5873
+PA,Rutledge,occasional,non_elite,40,5.0
+MO,Saint John,power,non_elite,130,3.0769
+MO,Shrewsbury,power,non_elite,680,2.8824
+PA,Plumsteadville,power,elite,410,4.0244
+PA,Penn Valley,occasional,non_elite,340,3.4706
+NJ,Oldmans Township,regular,elite,10,3.0
+PA,Pennsburg,occasional,elite,100,4.3
+AZ,Casa Adobes,regular,non_elite,100,2.0
+NJ,Mount Royal,regular,elite,10,3.0
+PA,CHELTENHAM,power,non_elite,30,3.6667
+PA,CONSHOHOCKEN,regular,non_elite,20,2.0
+PA,"Feasterville-Trevose, PA",occasional,non_elite,250,4.24
+FL,San Antonio,occasional,elite,30,4.3333
+PA,Buckingham Township,regular,non_elite,40,4.25
+PA,ARDMORE,power,non_elite,20,2.5
+MO,Edmundson,regular,non_elite,20,1.5
+PA,Eddington,power,elite,20,3.5
+PA,Feasterville Trev,regular,non_elite,20,3.0

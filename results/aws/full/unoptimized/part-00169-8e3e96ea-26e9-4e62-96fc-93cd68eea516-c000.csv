@@ -1,0 +1,23 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Richmond Heights,occasional,non_elite,12700,3.2362
+TN,Gallatin,occasional,non_elite,14740,3.1459
+FL,Spring Hill,power,non_elite,8640,3.5475
+PA,Folsom,regular,non_elite,7050,3.8582
+NJ,Mount Holly,occasional,elite,430,4.3488
+NJ,Paulsboro,power,elite,400,3.8
+NJ,Monroeville,power,elite,220,4.2727
+PA,Secane,regular,non_elite,910,3.989
+PA,Lafayette Hill,regular,non_elite,6650,3.8376
+PA,Aldan,power,elite,350,4.3714
+PA,Manayunk,power,non_elite,2710,3.7786
+PA,Montgomery,power,non_elite,70,4.5714
+PA,Bryn Athyn,regular,non_elite,130,4.1538
+PA,New Britain,regular,non_elite,760,3.8421
+PA,Center Square,regular,non_elite,40,4.0
+MO,St.  Charles,occasional,elite,10,4.0
+TN,goodlettsville,regular,elite,30,3.3333
+DE,Wilimington,power,non_elite,140,2.7143
+NJ,Carney's Point,occasional,non_elite,250,1.84
+TN,Ashland,regular,non_elite,110,3.7273
+FL,Indian Rocks Beach.,occasional,non_elite,260,4.5385
+PA,CLIFTON HEIGHTS,regular,elite,10,1.0

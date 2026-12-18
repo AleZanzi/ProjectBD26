@@ -1,0 +1,12 @@
+state,city,band,elite_status,num_reviews,avg_stars
+MO,Creve Coeur,regular,non_elite,17,3.9412
+FL,St Pete Beach,regular,non_elite,22,3.6364
+PA,Upper Darby,occasional,non_elite,16,4.4375
+CA,Montecito,power,non_elite,5,4.8
+NJ,Pennsauken,occasional,non_elite,13,3.5385
+NJ,Mount Holly,occasional,non_elite,15,4.1333
+PA,Glen Mills,power,non_elite,6,3.8333
+LA,Westwego,regular,non_elite,1,4.0
+PA,Feasterville Trevose,regular,non_elite,2,4.0
+AZ,tucson,occasional,non_elite,1,5.0
+MO,High Ridge,power,elite,1,2.0

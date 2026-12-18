@@ -1,0 +1,29 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Elkins Park,regular,non_elite,10980,3.9699
+FL,Hudson,power,elite,4960,3.8669
+FL,Pinellas Park,power,elite,34480,3.8831
+IL,O Fallon,occasional,non_elite,7240,3.1782
+PA,Thorndale,power,elite,620,3.5161
+PA,Colmar,occasional,non_elite,4800,3.2771
+NJ,Brooklawn,power,elite,730,3.4384
+IN,Zionsville,power,non_elite,7660,3.7559
+AZ,Marana,power,elite,7740,3.8863
+PA,Bristol,power,elite,4000,3.9675
+PA,Upper Chichester,regular,non_elite,490,4.0816
+FL,Apollo Beach,power,elite,6310,3.8716
+PA,Glenolden,power,elite,1720,3.5698
+NJ,West Deptford,regular,elite,140,3.7857
+LA,NEW ORLEANS,occasional,non_elite,990,4.4242
+AZ,TUCSON,power,non_elite,140,3.7857
+PA,PHILADELPHIA,occasional,non_elite,110,1.8182
+PA,East Lansdowne,regular,non_elite,120,3.3333
+IN,Lebanon,regular,elite,10,4.0
+FL,Safety Hatbor,occasional,non_elite,30,5.0
+IN,"Indianapolis,",occasional,non_elite,220,2.6364
+NV,Sparks NV,power,elite,140,4.8571
+NV,Reno Nevada,regular,non_elite,10,5.0
+PA,Center City Philadelphia,power,non_elite,10,5.0
+NJ,Berlin Boro,regular,non_elite,10,1.0
+PA,UPPER MORELAND,occasional,non_elite,160,3.4375
+PA,Charlotte,occasional,elite,10,4.0
+LA,Gentilly,power,non_elite,30,4.3333

@@ -1,0 +1,33 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Bryn Mawr,occasional,non_elite,35540,3.5416
+NJ,Clementon,power,non_elite,3620,3.6796
+IN,Danville,regular,non_elite,430,3.4651
+LA,Slidell,occasional,elite,10,5.0
+TN,Greenbrier,occasional,non_elite,1210,3.6281
+FL,Bayonet Point,power,non_elite,90,3.0
+MO,Valley Park,regular,elite,510,4.1373
+TN,Pleasant View,regular,non_elite,2010,3.6368
+IL,Millstadt,power,non_elite,510,3.451
+NJ,Mount Laurel,occasional,elite,1930,3.5803
+PA,Wyncote,occasional,elite,50,3.6
+NJ,Westampton,power,elite,990,3.3939
+TN,Lebanon,occasional,non_elite,1590,3.1195
+NJ,Hainesport,occasional,non_elite,4380,3.2397
+NJ,Pemberton,regular,non_elite,290,3.5172
+LA,Avondale,power,non_elite,110,3.0909
+PA,Tullytown,occasional,non_elite,110,4.3636
+IL,O' Fallon,power,elite,100,2.8
+NJ,Pittsgrove,regular,non_elite,300,3.2
+TN,Whites Creek,occasional,non_elite,1050,4.0286
+PA,UPPR BLCK EDY,power,elite,50,5.0
+ID,St Boise,occasional,non_elite,130,2.8462
+NV,New Washoe City,power,non_elite,30,5.0
+IN,Pleasant Township,power,non_elite,40,3.0
+FL,Tampa Florida,regular,elite,30,5.0
+NJ,Delran Township,regular,non_elite,100,3.1
+PA,Feasterville-trevose,regular,non_elite,70,3.5714
+LA,Belle Chase,occasional,elite,10,3.0
+FL,"Safety Harbor,",power,elite,10,4.0
+PA,Festerville,regular,non_elite,60,2.6667
+AZ,Valencia West,regular,non_elite,20,5.0
+PA,Bethel Township,power,non_elite,90,3.7778

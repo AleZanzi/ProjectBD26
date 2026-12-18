@@ -1,0 +1,9 @@
+state,city,band,elite_status,num_reviews,avg_stars
+FL,Gibsonton,occasional,non_elite,5,3.8
+FL,Land O Lakes,power,elite,3,4.0
+NJ,Sewell,regular,non_elite,12,3.25
+FL,Safety Harbor,power,non_elite,9,3.7778
+NJ,Camden,occasional,non_elite,10,3.4
+DE,Elsmere,occasional,non_elite,1,1.0
+PA,Clifton Heights,regular,non_elite,1,1.0
+NJ,Beverly,power,non_elite,1,5.0

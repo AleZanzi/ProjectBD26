@@ -1,0 +1,31 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Blackwood,power,non_elite,3700,3.4838
+TN,Franklin,power,elite,86470,3.8151
+IN,Greenwood,power,non_elite,19760,3.5162
+FL,Riverview,occasional,non_elite,88460,3.4048
+LA,Slidell,regular,elite,10,4.0
+NJ,Deptford,power,non_elite,6780,3.2316
+NJ,Sicklerville,power,non_elite,7720,3.3808
+AZ,South Tucson,occasional,non_elite,270,2.1481
+NJ,Audubon,power,non_elite,3120,3.6122
+NJ,Westampton,regular,non_elite,1780,3.073
+PA,Churchville,regular,non_elite,1070,3.4112
+IL,Rosewood Heights,occasional,non_elite,140,5.0
+ID,Kuna,power,elite,150,4.1333
+NJ,Woolwich Township,occasional,non_elite,730,3.9315
+NV,Sun Valley,regular,non_elite,2500,3.604
+NJ,Pine HIll,regular,non_elite,110,4.3636
+VT,Bennington,occasional,non_elite,100,4.6
+PA,Bensalem. Pa,power,elite,30,4.3333
+NJ,Bridgeport,regular,elite,10,1.0
+NJ,Bordentown Township,regular,non_elite,50,4.2
+FL,Citrus Park,occasional,non_elite,1350,3.5111
+PA,Erdenheim Pa,occasional,non_elite,10,5.0
+PA,Andalusia,power,non_elite,60,4.8333
+NJ,"Mount Holly,",occasional,non_elite,150,3.6
+FL,Sun City,occasional,elite,10,1.0
+NJ,Salem,occasional,elite,10,3.0
+PA,Mont Clare,regular,non_elite,120,4.6667
+NJ,West Deptford Townsh,power,elite,10,4.0
+PA,East Falls,occasional,non_elite,1140,4.5877
+PA,Primos-Secane,power,non_elite,110,2.2727

@@ -1,0 +1,31 @@
+state,city,band,elite_status,num_reviews,avg_stars
+IN,Fishers,occasional,non_elite,93320,3.5218
+FL,Lutz,regular,non_elite,52270,3.7081
+TN,Nashville,occasional,elite,122050,4.1096
+FL,Town 'n' Country,power,non_elite,90,4.0
+IL,Belleville,occasional,non_elite,30180,3.3622
+MO,Saint Ann,occasional,non_elite,7980,3.3246
+IL,Granite City,occasional,non_elite,5390,3.3729
+PA,Kng Of Prusia,occasional,non_elite,40,1.0
+IN,Noblesville,power,non_elite,1240,3.4839
+NJ,Monroeville,occasional,non_elite,570,3.193
+TN,Pleasant View,power,non_elite,1030,3.301
+PA,Woodlyn,regular,elite,70,4.2857
+PA,Swarthmore,occasional,non_elite,4870,3.6037
+PA,Coatesville,regular,elite,50,3.4
+PA,Churchville,power,non_elite,830,3.241
+TN,Belle Meade,occasional,non_elite,690,3.9275
+FL,Treasure Is,power,elite,100,4.1
+NJ,Maple Shade Township,regular,elite,110,2.7273
+AZ,Catalina,occasional,elite,60,4.6667
+PA,Douglassville,regular,elite,10,5.0
+AZ,Rillito,regular,non_elite,50,4.2
+PA,Upper Darby PA,occasional,non_elite,50,4.0
+TN,East Nashville,power,elite,1700,3.9294
+MO,St.Charles,occasional,elite,10,5.0
+NJ,Atco,regular,elite,50,3.8
+PA,West Bradford Township,power,elite,10,2.0
+FL,"Saint Petersburg,",occasional,non_elite,110,2.4545
+IL,Scott Afb,regular,non_elite,30,3.0
+PA,West Rockhill,regular,non_elite,10,5.0
+PA,Claymont,regular,non_elite,10,5.0

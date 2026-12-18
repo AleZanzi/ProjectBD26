@@ -1,0 +1,13 @@
+state,city,band,elite_status,num_reviews,avg_stars
+NJ,Somerdale,occasional,non_elite,5,2.0
+FL,Kenneth City,regular,non_elite,4,4.0
+FL,Saint Pete Beach,occasional,non_elite,11,2.9091
+CA,Carpinteria,regular,non_elite,21,4.1429
+PA,Wayne,power,elite,21,4.2381
+NJ,Glassboro,regular,elite,3,3.0
+PA,Langhorne,regular,elite,1,5.0
+PA,Buckingham,power,non_elite,1,5.0
+FL,Greater Carrollwood,occasional,non_elite,1,5.0
+PA,Lester,power,non_elite,2,3.0
+PA,Fort Washington,power,non_elite,5,4.4
+NJ,Berlin Township,regular,non_elite,1,5.0

@@ -1,0 +1,15 @@
+state,city,band,elite_status,num_reviews,avg_stars
+LA,New Orleans,power,elite,975,3.9641
+LA,Kenner,regular,elite,15,3.4
+FL,St. Petersburg,power,non_elite,118,3.7966
+FL,Largo,regular,non_elite,68,3.6912
+FL,Tierra Verde,occasional,non_elite,7,3.4286
+PA,Exton,regular,non_elite,28,3.8214
+FL,Largo,occasional,elite,3,4.6667
+CA,Montecito,regular,non_elite,3,3.0
+TN,Hermitage,power,non_elite,1,1.0
+NJ,Lawnside,occasional,non_elite,1,5.0
+IL,Scott AFB,occasional,non_elite,1,2.0
+NJ,Pilesgrove,power,elite,1,5.0
+NJ,Shamong,occasional,non_elite,7,4.4286
+MO,St Charles,power,non_elite,2,4.0
