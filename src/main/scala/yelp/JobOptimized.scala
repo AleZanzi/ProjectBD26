@@ -13,7 +13,7 @@ object JobOptimized {
   val path_output = "/output/optimized/"
 
   // Valore iniziale per il sample: da ricalibrare sul dataset completo e sul cluster
-  val shuffle_partitions = 8
+  val shuffle_partitions = 64
 
   def main(args: Array[String]): Unit = {
     // Versione OTTIMIZZATA: AQE attivo, broadcast join (50MB) e shuffle partitions configurate
@@ -60,14 +60,16 @@ object JobOptimized {
       select("business_id", "state", "city")
 
     // OTTIMIZZAZIONE 3: Caching di reviews perché viene usata due volte (Step 1 e Step 3)
-    reviews.cache()
+    //La cache di reviews è stata provata e scartata:
+    //i dati non stanno in memoria e il costo di materializzazione supera il beneficio
+    //reviews.cache()
 
     // 1) Aggregazione per utente (shuffle su user_id)
     val userActivity = reviews.
       groupBy("user_id").
       agg(count("*").as("user_reviews"))
 
-    // 2) Join con users e assegnazione fascia (riutilizza il partizionamento di userActivity su user_id)
+    // 2) Join con users e assegnazione fascia di attività e stato elite (shuffle su user_id)
     val userBands = userActivity.
       join(users, "user_id").
       withColumn("band",
@@ -100,7 +102,7 @@ object JobOptimized {
       option("header", "true").
       csv(Commons.getDatasetPath(writeMode, path_output))
 
-    reviews.unpersist()
+    //reviews.unpersist()
     spark.stop()
   }
 }

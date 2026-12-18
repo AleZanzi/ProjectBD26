@@ -1,0 +1,1102 @@
+state,city,band,elite_status,num_reviews,avg_stars
+PA,Aston,regular,elite,140,4.4286
+PA,Warrington,power,elite,8800,3.6852
+PA,Lansdowne,regular,non_elite,5190,3.8035
+FL,Dunedin,occasional,non_elite,81540,3.9291
+CA,Santa Barbara,regular,non_elite,508130,4.0018
+FL,Brandon,power,elite,77310,3.839
+PA,Chesterbrook,power,non_elite,620,4.0806
+FL,Clearwater Beach,power,elite,22760,3.9411
+FL,Plant City,power,elite,11050,4.0805
+PA,Huntingdon Valley,occasional,non_elite,18860,3.6554
+PA,Perkasie,regular,non_elite,6700,4.0209
+PA,Havertown,power,non_elite,17360,3.6624
+PA,Pottstown,power,elite,5980,3.791
+PA,East Norriton,power,elite,6540,3.919
+PA,"Feasterville-Trevose, PA",power,elite,60,4.5
+MO,Fenton,regular,non_elite,13740,3.3646
+FL,Brandon,occasional,non_elite,167920,3.4488
+MO,Hampton,power,elite,210,3.0
+FL,Redington Shores,power,elite,2600,4.0462
+NJ,Clementon,regular,non_elite,5160,3.4554
+NJ,Sicklerville,regular,non_elite,11340,3.3025
+TN,Hermitage,regular,non_elite,23000,3.4926
+TN,Green Hills,occasional,non_elite,80,4.625
+NJ,Maple Shade Township,power,non_elite,1080,3.6574
+AZ,Corona de Tucson,regular,non_elite,150,4.5333
+IN,Brownsburg,occasional,non_elite,20620,3.4879
+AZ,Green Valley,power,elite,2960,3.6689
+FL,St Pete Beach,regular,elite,3830,3.9948
+PA,Wrightstown,power,elite,430,4.3721
+DE,Greenville,occasional,non_elite,2110,3.4171
+NJ,Hammonton,regular,non_elite,1370,3.9124
+NJ,Voorhees Township,occasional,non_elite,9640,3.4046
+IN,Camby,regular,non_elite,1360,3.1471
+FL,Odessa,occasional,non_elite,11870,3.7287
+LA,Chalmette,power,non_elite,2750,3.6036
+TN,Gallatin,regular,elite,460,4.1087
+TN,Mt Juliet,regular,elite,290,3.7931
+PA,Haverford,occasional,non_elite,4470,3.557
+PA,Buckingham,occasional,non_elite,2730,3.5421
+PA,Coatesville,regular,non_elite,1440,3.375
+AB,West Edmonton,occasional,non_elite,160,2.625
+TN,Lebanon,regular,non_elite,600,3.3167
+IN,Danville,occasional,non_elite,560,3.6429
+LA,River Ridge,occasional,non_elite,3070,3.5635
+IN,Mc Cordsville,occasional,non_elite,220,2.9545
+NJ,Evesham,power,elite,670,3.6866
+FL,New Port Richey,regular,elite,1410,4.0142
+PA,Avondale,power,non_elite,1050,3.8
+TN,White House,occasional,elite,730,3.8904
+PA,Wynnewood,regular,elite,540,4.2222
+PA,Silverdale,occasional,non_elite,480,3.1875
+PA,Woodlyn,power,non_elite,1380,3.8478
+FL,Palm harbor,occasional,non_elite,1170,4.4017
+MO,Lemay,power,elite,30,3.0
+IN,Lebanon,power,elite,150,4.4
+WA,College Place,power,elite,50,4.0
+IN,Mooresville,power,non_elite,1740,3.8218
+NJ,Pennington,power,non_elite,190,3.7368
+PA,Lansdale,occasional,elite,530,4.3585
+NJ,Shamong,regular,elite,210,4.1905
+NJ,Carneys Point,regular,non_elite,280,3.75
+NJ,Mount Laurel Township,regular,elite,70,4.7143
+PA,Strafford,occasional,non_elite,340,2.4706
+FL,Redingtn Shores,power,elite,30,5.0
+TN,NASHVILLE,occasional,non_elite,450,2.4667
+PA,Pennsburg,power,non_elite,510,3.1961
+NJ,Cherry Hill Mall,power,elite,40,3.0
+PA,Fairview Village,occasional,non_elite,440,3.75
+NJ,Mt.Laurel,regular,non_elite,180,1.8333
+IL,East St. Louis,regular,non_elite,190,3.1579
+NJ,Springfield,occasional,non_elite,320,2.9688
+NJ,Gloucester,regular,non_elite,20,1.0
+FL,Wesley chapel,regular,non_elite,10,3.0
+PA,Kulpsville,regular,elite,110,3.8182
+IL,Maryville,regular,non_elite,60,5.0
+DE,Arden,occasional,non_elite,50,5.0
+IN,Plainfiled,regular,non_elite,30,4.6667
+FL,TRINITY,power,non_elite,130,2.5385
+MO,Winchester,occasional,elite,10,2.0
+DE,Hockessin,occasional,elite,220,4.3182
+TN,Donelson,power,elite,50,3.0
+PA,Danboro,regular,non_elite,40,2.5
+TN,nashville,occasional,non_elite,50,4.6
+NV,VC Highlands,occasional,non_elite,160,4.4375
+ID,Boise,regular,non_elite,30,5.0
+NJ,South Harrison Township,occasional,elite,30,4.3333
+PA,Lansdowne,power,elite,3580,3.9469
+PA,Wynnewood,regular,non_elite,11650,3.4094
+FL,Riverview,regular,non_elite,61260,3.644
+LA,Harahan,regular,non_elite,12740,3.6829
+ID,Meridian,occasional,non_elite,172950,3.5544
+MO,Town and Country,power,non_elite,2600,3.7923
+PA,Jamison,power,elite,840,3.7976
+PA,Croydon,power,elite,2040,4.0392
+LA,Metairie,occasional,non_elite,248540,3.4681
+PA,Lansdale,regular,non_elite,34940,3.7728
+FL,Clearwater Beach,regular,non_elite,41700,3.8597
+MO,Manchester,occasional,non_elite,12420,3.2021
+FL,Redingtn Shor,power,elite,420,3.6667
+PA,Solebury,power,non_elite,70,3.7143
+IN,Fortville,occasional,non_elite,150,3.9333
+IL,Wood River,regular,non_elite,1570,3.4968
+NJ,Westville,power,non_elite,1670,3.8084
+FL,Trinity,power,non_elite,6360,3.7814
+PA,Concordville,power,non_elite,340,2.4412
+FL,Land O' Lakes,occasional,non_elite,12030,3.7797
+PA,Radnor,power,elite,2860,3.8566
+IN,Speedway,power,elite,8840,3.9717
+PA,Newton,regular,non_elite,90,3.7778
+PA,Lansdale,power,elite,240,3.375
+PA,West Point,power,elite,330,4.0
+PA,Media,regular,elite,1500,4.0733
+MO,Rock Hill,power,non_elite,790,3.5063
+NJ,Washington Township,regular,non_elite,590,3.661
+IN,Indianapolis city (balance),power,elite,40,4.75
+FL,Wesley Chapel,occasional,elite,1550,3.8839
+AB,Edmonton,occasional,elite,8580,3.8182
+PA,Perkasie,occasional,non_elite,9650,3.6197
+PA,Linfield,occasional,non_elite,1460,3.8082
+PA,Abington Township,power,elite,430,4.2093
+NJ,Penns Grove,power,non_elite,650,3.6308
+PA,Mendenhall,power,non_elite,250,2.68
+FL,Land O' Lakes,regular,elite,420,4.2857
+FL,Tarpon springs,regular,elite,180,3.7222
+IL,Fairview Hts.,regular,non_elite,80,2.625
+PA,Franconia,occasional,non_elite,180,2.6667
+PA,UPPER MORELAND,regular,non_elite,70,4.5714
+PA,Glenoldan,occasional,non_elite,270,4.4444
+TN,East Nashville,occasional,elite,90,4.3333
+NJ,Lawrenceville,occasional,non_elite,1550,3.6839
+NJ,Blackwood,occasional,elite,110,3.8182
+LA,Bywater,occasional,non_elite,380,4.3947
+NJ,Oldmans Township,power,non_elite,10,5.0
+NJ,Haddon,power,elite,90,4.8889
+NJ,Titusville,regular,elite,120,3.5
+PA,Worcester,regular,non_elite,500,3.76
+LA,Meraux,power,non_elite,90,3.6667
+CA,Carpinteria,occasional,non_elite,80,5.0
+PA,MEDIA,power,non_elite,390,3.7949
+PA,LANSDALE,power,non_elite,80,3.125
+IN,Whiteland,regular,non_elite,550,3.5273
+PA,West Rockhill,occasional,non_elite,40,5.0
+PA,Solebury,regular,non_elite,80,3.5
+PA,Stowe,power,elite,130,3.6923
+FL,Bayonet Point,power,elite,80,3.75
+PA,Primos-Secane,regular,non_elite,120,2.25
+PA,Phonixville,occasional,non_elite,30,3.6667
+PA,Blooming Glen,power,non_elite,80,4.5
+FL,ST. PETERSBURG,regular,elite,20,3.5
+TN,Green Hills,power,elite,60,4.3333
+LA,NEW ORLEANS AP,regular,elite,20,2.0
+IN,Castleton,occasional,elite,40,2.75
+LA,Saint Rose,regular,elite,60,3.5
+PA,NORTH WALES,occasional,non_elite,170,3.9412
+NJ,Winslow,occasional,non_elite,120,2.5
+LA,Mandeville,occasional,non_elite,30,2.0
+PA,Bryn Mawr,occasional,non_elite,35540,3.5416
+MO,Saint Louis,occasional,non_elite,881280,3.6521
+PA,Levittown,power,non_elite,12160,3.4194
+NJ,Swedesboro,regular,non_elite,7290,3.5898
+NJ,Blackwood,regular,non_elite,6160,3.6526
+PA,Levittown,power,elite,7070,3.9165
+NJ,Hamilton,power,elite,3440,4.1163
+PA,Philadephia,power,elite,610,2.8361
+LA,Harvey,power,elite,16510,3.7462
+PA,Glen Mills,power,elite,12340,3.9279
+PA,Royersford,power,elite,5710,3.8389
+DE,Claymont,power,elite,2210,3.8914
+NJ,Clementon,power,non_elite,3620,3.6796
+NJ,Merchantville,power,non_elite,2990,4.0033
+TN,Hermitage,power,elite,13180,3.7891
+MO,St.Louis,power,non_elite,370,3.1081
+FL,Safety  Harbor,power,elite,170,4.4118
+MO,Town And Country,regular,non_elite,600,3.2333
+FL,S.Pasadena,power,elite,50,2.2
+FL,Largo,occasional,non_elite,110440,3.5488
+IL,Maryville,power,elite,1290,4.0
+FL,Saint Pete Beach,occasional,non_elite,22140,3.8771
+PA,Schwenksville,regular,non_elite,3120,3.9263
+NJ,Brooklawn,power,non_elite,1090,3.2752
+CA,Carpinteria,regular,non_elite,31220,3.9513
+FL,Land O Lakes,power,non_elite,4750,3.52
+PA,Langhorne,regular,elite,2440,3.6721
+PA,Eagleville,power,non_elite,1920,3.6302
+FL,Gibsonton,occasional,non_elite,4850,3.7072
+MO,Oakville,regular,non_elite,600,3.8
+PA,Dresher,regular,non_elite,3900,3.5564
+FL,Clearwater Beach,occasional,elite,7790,3.9923
+PA,Skippack,occasional,non_elite,6800,3.5956
+PA,Ridley Park,occasional,non_elite,5910,3.4856
+FL,Citrus Park,regular,non_elite,1030,3.1553
+NJ,Westville,power,elite,1140,4.0
+FL,North Redington Beach,occasional,non_elite,8520,4.0223
+IN,Greenwood,regular,elite,3100,4.0129
+NJ,Swedesboro,occasional,non_elite,13600,3.2044
+MO,Creve Coeur,regular,elite,1620,3.8272
+NJ,Hainesport,occasional,non_elite,4380,3.2397
+MO,South County,occasional,non_elite,90,4.3333
+PA,Sanatoga,occasional,non_elite,330,2.9091
+NJ,Monroe,occasional,non_elite,30,2.3333
+FL,Kenneth City,power,elite,1540,4.0325
+MO,Sappington,occasional,non_elite,1920,3.6823
+NJ,Magnolia,power,elite,1000,3.57
+NJ,W Cherry Hill,power,elite,290,3.1724
+MO,Berkeley,power,non_elite,220,2.5455
+MO,Ferguson,power,non_elite,1280,3.8906
+PA,Earlington,power,non_elite,130,4.0
+PA,Saint Peters,regular,non_elite,430,3.4419
+PA,Bucks,regular,non_elite,220,3.9545
+PA,Lionville,regular,non_elite,330,2.9697
+PA,Chester Springs,regular,elite,240,4.3333
+NJ,Glassboro,regular,elite,660,3.8333
+LA,Violet,power,non_elite,100,4.8
+NJ,Monroe Township,power,elite,190,4.1053
+PA,Middletown,regular,non_elite,330,3.2424
+PA,Saint Peters,power,elite,120,4.0
+TN,"Old Hickory, TN",regular,non_elite,30,3.6667
+LA,Luling,power,elite,310,3.7742
+NJ,Pemberton,regular,non_elite,290,3.5172
+NJ,Woodbury,regular,elite,400,3.95
+IL,East St Louis,power,non_elite,90,3.2222
+PA,Worcester,occasional,non_elite,490,3.2857
+FL,Gulfport,occasional,elite,410,4.1463
+NJ,Pennsville Township,occasional,elite,10,5.0
+TN,Old Hickory,occasional,elite,120,3.75
+AZ,Oro Valley,regular,elite,2220,4.0856
+PA,philadelphia,regular,elite,160,3.75
+FL,Valrico,occasional,elite,260,4.2692
+IN,Clermont,power,non_elite,90,3.8889
+FL,Zephryhills,power,elite,10,4.0
+NJ,Mt Ephraim,power,non_elite,60,3.0
+NJ,Haddon Heights,regular,elite,190,4.3158
+NJ,maple shade nj,regular,non_elite,10,1.0
+NV,Spark,occasional,non_elite,40,5.0
+TN,goodlettsville,occasional,non_elite,220,2.5455
+TN,Mt. Juliet,regular,elite,480,3.7708
+PA,Ridley Park,regular,elite,220,3.5455
+PA,Lenni,occasional,non_elite,110,4.7273
+TN,Ashland City,power,non_elite,810,3.6296
+PA,Unionville,occasional,non_elite,760,3.4474
+NJ,Shade,occasional,non_elite,180,4.0
+NJ,Tabernacle,occasional,elite,50,3.2
+NJ,Monroeville,regular,elite,20,4.0
+NJ,Paulsboro,regular,elite,40,4.25
+MO,Town And Country,occasional,elite,20,5.0
+IN,Monrovia,occasional,non_elite,60,5.0
+PA,Charlotte,power,elite,40,4.0
+CA,Ventura,occasional,non_elite,50,1.8
+PA,Chestnut Hill,occasional,elite,10,5.0
+IN,Mccordsville,power,elite,510,4.1961
+LA,Metairie,regular,non_elite,148720,3.5865
+PA,Blue Bell,regular,non_elite,17090,3.4792
+NV,Spanish Springs,regular,non_elite,2440,3.373
+TN,Springfield,power,non_elite,910,3.3077
+PA,Yardley,power,elite,8260,3.9504
+PA,Chadds Ford,power,elite,5260,3.9297
+AZ,TUCSON,power,elite,370,4.2703
+IL,Fairview Heights,regular,non_elite,15450,3.4608
+MO,Kirkwood,regular,elite,1230,3.935
+PA,Aston,regular,non_elite,6620,3.6344
+ID,Garden City,regular,non_elite,10160,3.7805
+IN,Noblesville,power,non_elite,1240,3.4839
+PA,Aston,power,non_elite,4300,3.6116
+PA,Glenside,occasional,non_elite,21260,3.4699
+MO,Maplewood,regular,non_elite,19330,3.8484
+NJ,Westampton Township,regular,non_elite,40,3.25
+MO,Chesterfield,power,non_elite,8890,3.7435
+FL,Lithia,regular,non_elite,4380,3.5822
+MO,Kimmswick,regular,non_elite,1140,3.7895
+NJ,Haddon Township,regular,non_elite,8620,3.8411
+PA,Feasterville,occasional,non_elite,9370,3.1206
+PA,Bucks,regular,elite,10,4.0
+FL,Redington Shores,occasional,non_elite,14220,4.2187
+PA,Sumneytown,regular,non_elite,160,4.6875
+AZ,Oro Valley,power,non_elite,18810,3.4556
+IN,Zionsville,occasional,non_elite,26480,3.6288
+PA,Telford,regular,non_elite,2400,3.8333
+NJ,Pennington,occasional,elite,140,4.1429
+PA,Wyncote,power,elite,2220,3.1351
+NJ,Deptford,power,elite,6840,3.5965
+PA,Elkins Park,occasional,non_elite,12700,3.8197
+PA,Yardley,occasional,non_elite,25900,3.7985
+NJ,Glendora,occasional,non_elite,3480,4.1897
+IL,Granite City,occasional,non_elite,5390,3.3729
+DE,Talleyville,regular,non_elite,530,3.434
+AZ,"Tucson, Arizona",occasional,non_elite,20,5.0
+PA,Tinicum Township,occasional,non_elite,1210,2.4545
+NJ,Eastampton Township,regular,non_elite,680,3.7206
+NJ,Gibbsboro,power,elite,850,3.9529
+NJ,Mount Ephraim,power,elite,550,3.6727
+MO,Fenton,regular,elite,660,3.8485
+FL,Pinellas Park,occasional,elite,1170,4.1368
+MO,ST LOUIS,power,elite,1060,3.566
+PA,Erdenheim,power,non_elite,490,3.5102
+TN,Belle Meade,occasional,non_elite,690,3.9275
+NJ,Fieldsboro,power,elite,10,2.0
+PA,Cheltenham Township,occasional,non_elite,270,4.3704
+MO,Maplewood,occasional,elite,510,3.902
+FL,ST. PETERSBURG,occasional,non_elite,350,1.6571
+DE,Centreville,regular,non_elite,20,5.0
+NJ,Florence,occasional,non_elite,970,3.4227
+FL,N Redington Bch,occasional,non_elite,130,3.1538
+IN,Pleasant Township,occasional,non_elite,160,4.125
+MO,St Ann,power,elite,140,3.9286
+PA,Rutledge,regular,non_elite,20,5.0
+NJ,Mercerville,power,non_elite,50,4.2
+NJ,Monroe Township,power,non_elite,250,3.44
+PA,Feasterville,regular,elite,290,3.8276
+NJ,Turnersville,regular,elite,280,4.0714
+FL,Lakeland,occasional,non_elite,440,2.8409
+PA,Toughkenamon,power,non_elite,330,3.6364
+FL,New Prt Rchy,regular,non_elite,30,5.0
+PA,Fairless Hills,regular,elite,520,3.5577
+PA,Feasterville Trevose,occasional,elite,170,3.4118
+PA,Royford,regular,non_elite,30,4.0
+PA,Upper Southampton Township,regular,non_elite,40,4.75
+MO,Pagedale,power,non_elite,30,3.6667
+FL,NEW PRT RCHY,occasional,non_elite,30,5.0
+PA,Wilmington,power,elite,20,4.0
+PA,Earlington,power,elite,70,4.0
+FL,Sun City,occasional,non_elite,590,2.3559
+PA,Jenkintown,occasional,elite,190,3.8947
+PA,LANSDALE,occasional,non_elite,110,3.4545
+IL,Scott Afb,occasional,non_elite,20,3.0
+IN,Oaklandon,power,elite,50,4.6
+MO,"Saint Louis,",power,elite,80,3.375
+AB,Edmonton City Centre,power,elite,80,3.625
+AZ,Green Valle,occasional,non_elite,80,3.125
+FL,Odessa,occasional,elite,100,4.2
+PA,Solebury,occasional,non_elite,170,3.1765
+PA,Richboro,occasional,elite,30,5.0
+NV,Mount Laurel,occasional,non_elite,60,2.0
+PA,Stroudsburg,occasional,non_elite,50,1.0
+NV,Sparks,regular,elite,11870,3.9427
+MO,Maplewood,power,elite,22110,3.9607
+IL,Belleville,power,elite,12010,3.7893
+LA,Gretna,power,non_elite,12830,3.675
+LA,Bucktown,power,non_elite,500,4.16
+PA,Kennett Square,power,elite,10000,4.237
+NJ,Mt. Laurel,regular,non_elite,3080,3.0455
+PA,Holland,power,non_elite,1150,3.7913
+NJ,Bellmawr,power,non_elite,1830,3.6612
+NV,Sparks,power,elite,124600,3.9808
+LA,Marrero,regular,non_elite,8470,3.6623
+FL,Gibsonton,power,non_elite,2000,3.755
+NJ,Clarksboro,regular,non_elite,1500,4.02
+PA,Sumneytown,power,non_elite,70,4.4286
+NJ,Swedesboro,power,non_elite,3850,3.7325
+ID,Meridian,regular,non_elite,98240,3.6469
+AB,St. Albert,regular,non_elite,2340,3.7179
+FL,Ozona,power,elite,680,3.9853
+LA,Saint Bernard,regular,non_elite,130,4.4615
+PA,Jamison,regular,elite,50,4.0
+PA,Wyncote,power,non_elite,2550,2.8863
+PA,Frazer,power,non_elite,2480,3.3992
+NJ,Mullica Hill,regular,non_elite,5340,3.6367
+CA,Montecito,power,elite,4100,4.261
+NJ,Westmont,regular,elite,350,3.7429
+MO,Richmond Heights,occasional,elite,200,3.65
+FL,Belleair,power,non_elite,90,4.1111
+NJ,Hamilton,power,non_elite,2230,3.87
+AZ,Marana,occasional,non_elite,16680,3.4862
+PA,Pipersville,regular,non_elite,2000,3.63
+IL,Godfrey,regular,elite,140,3.3571
+PA,Colmar,regular,non_elite,3610,3.6898
+NV,Virginia City,occasional,elite,600,4.4
+NC,Boone,occasional,non_elite,270,1.8148
+TN,Mount Juliet,regular,elite,1280,3.9766
+DE,Wilmington,occasional,elite,5470,3.9835
+NJ,Southampton,occasional,non_elite,2260,3.6504
+PA,West Chester,occasional,elite,1430,3.8112
+PA,Glenmoore,occasional,non_elite,1290,3.6047
+PA,Parkside,regular,non_elite,120,2.6667
+PA,RADNOR,regular,non_elite,140,3.9286
+PA,kop,occasional,non_elite,500,2.04
+PA,Harleysville,occasional,elite,130,4.0769
+PA,Thornton,occasional,non_elite,540,3.7037
+FL,Saint Pete Beach,occasional,elite,840,3.9405
+IL,Waterloo,power,non_elite,1160,4.0431
+PA,Pipersville,power,non_elite,1130,3.9292
+IL,Caseyville,power,non_elite,750,3.6533
+IL,East St. Louis,occasional,elite,40,4.75
+PA,Pineville,power,non_elite,710,3.0141
+MO,Sappington,regular,elite,90,4.4444
+NJ,Burlington Township,power,non_elite,280,2.2857
+PA,Conshohocken,regular,elite,1770,3.7571
+PA,Stowe,regular,non_elite,420,2.2143
+PA,Upland,power,elite,140,4.1429
+DE,Bear,power,non_elite,40,2.75
+FL,St. Leo,regular,non_elite,380,3.8947
+TN,Cane Ridge,regular,non_elite,200,3.35
+AB,Fort Saskatchewan,occasional,non_elite,30,1.0
+PA,Gwynedd Valley,power,non_elite,270,4.1852
+FL,New Orleans,power,elite,130,2.6154
+PA,West Bradford Township,regular,non_elite,40,2.0
+NJ,Philadelphia,regular,non_elite,30,2.6667
+PA,Swedeland,power,elite,10,3.0
+FL,Ybor City,power,non_elite,100,4.2
+FL,N Redngtn Bch,regular,non_elite,40,3.75
+FL,Zephyrhills,occasional,elite,300,4.4
+AB,East Edmonton,occasional,non_elite,30,3.0
+FL,Greater Northdale,occasional,non_elite,150,4.0667
+NJ,DELRAN,occasional,elite,20,5.0
+PA,phoenixville,occasional,non_elite,40,5.0
+LA,Bywater,power,elite,170,3.9412
+LA,Belle Chasse,power,elite,2670,4.0262
+NV,Virginia City,regular,non_elite,1850,4.1405
+PA,Bala Cynwyd,regular,non_elite,16200,3.4222
+PA,Limerick,power,non_elite,3590,3.2284
+NJ,Moorestown,power,elite,13160,3.9005
+AZ,Oro Valley,power,elite,23920,3.9879
+IL,O'fallon,regular,non_elite,1440,3.6806
+FL,Lutz,occasional,non_elite,74080,3.5354
+LA,New Orleans,occasional,elite,233580,4.1158
+NV,Stead,power,elite,100,4.0
+PA,Skippack Village,occasional,non_elite,790,3.6203
+MO,Florissant,power,elite,11450,3.8961
+PA,Manayunk,regular,non_elite,3780,3.9312
+MO,Berkeley,power,elite,250,3.8
+FL,Pinellas Park,power,non_elite,27480,3.6139
+NJ,Somerdale,regular,non_elite,3400,3.5765
+CA,Isla Vista,regular,elite,4680,3.9209
+IN,Plainfield,regular,non_elite,17360,3.4741
+TN,Antioch,regular,non_elite,17910,3.5505
+PA,Wyncote,regular,non_elite,3280,2.811
+FL,Tampa,occasional,elite,63190,3.9915
+MO,saint ann,occasional,non_elite,20,5.0
+ID,Boise,regular,elite,28920,4.0972
+NJ,Barrington,regular,non_elite,1860,3.8011
+LA,Saint Rose,power,elite,510,3.8824
+PA,Telford,power,elite,60,4.5
+TN,Whites Creek,regular,non_elite,520,3.7308
+IN,Fishers,occasional,elite,1580,4.1709
+FL,St. Pete Beach,occasional,elite,4090,3.9511
+PA,Secane,occasional,non_elite,1020,3.5
+FL,Masaryktown,occasional,non_elite,650,4.3077
+LA,Bridge City,occasional,non_elite,140,3.0714
+NJ,Franklin,regular,non_elite,210,3.4762
+MO,Kimmswick,occasional,non_elite,1230,3.748
+FL,Hillsborough County,regular,non_elite,550,3.4182
+FL,San Antonio,occasional,non_elite,2070,3.8937
+FL,Indian Shores,occasional,elite,560,4.1607
+NJ,Cedar Brook,power,elite,70,4.0
+PA,Bensalem Township,power,elite,160,4.0625
+PA,Crum Lynne,power,non_elite,100,2.3
+PA,Gulph Mills,regular,non_elite,590,3.4915
+PA,Horsham,regular,elite,720,3.5972
+PA,Linfield,power,non_elite,720,3.7917
+FL,Southwest Tampa,power,non_elite,140,3.4286
+FL,Masaryktown,regular,non_elite,490,4.2449
+FL,Spring Hill,regular,elite,1410,3.8865
+CA,Truckee,occasional,non_elite,1600,4.5063
+MO,St. Ann,occasional,non_elite,1100,2.3818
+PA,Linfield,occasional,elite,30,4.3333
+LA,Elmwood,power,non_elite,650,4.0
+PA,Radnor Township,regular,non_elite,200,3.65
+PA,Ridley Park,occasional,elite,100,3.2
+NV,South Reno,power,elite,190,4.4737
+CA,Santa Barbara,power,elite,30,5.0
+CA,Santa Barbra,occasional,non_elite,260,3.5
+FL,St Pete,regular,elite,20,4.5
+PA,Wallingford,regular,non_elite,540,4.4815
+MO,Saint Louis,occasional,non_elite,30,1.0
+NJ,Franklinville,occasional,elite,30,4.6667
+LA,St. Rose,occasional,elite,70,4.5714
+IN,Indianpolis,power,non_elite,60,3.6667
+NJ,Deptford Township,occasional,elite,40,3.5
+FL,New Port Richey,occasional,elite,550,4.2727
+PA,Holicong,power,elite,360,4.3611
+TN,Joelton,power,non_elite,390,3.5897
+PA,Sharon Hill,regular,non_elite,550,3.5091
+AZ,Tuson,regular,non_elite,20,3.0
+DE,Talleyville,regular,elite,50,3.8
+PA,Merion Park,occasional,non_elite,40,3.75
+FL,ST. PETE BEACH,power,elite,30,3.6667
+PA,Brookhaven,regular,elite,110,4.0
+FL,Balm,power,non_elite,170,4.7059
+NJ,Somerdale,occasional,elite,80,4.25
+NJ,W Cherry Hill,occasional,non_elite,320,2.7188
+NJ,Pedricktown,regular,non_elite,90,4.7778
+AZ,Maran,occasional,non_elite,260,2.8077
+NJ,Westampton Township,power,non_elite,10,5.0
+FL,St.Petersburg,occasional,elite,40,5.0
+FL,Lakeland,regular,non_elite,130,2.8462
+NV,New Washoe City,power,elite,180,4.7222
+FL,saint petersburg,power,elite,30,4.0
+PA,CONSHOHOCKEN,occasional,non_elite,40,4.75
+FL,Treasure Island,regular,non_elite,20870,3.862
+PA,Exton,regular,non_elite,37990,3.3801
+PA,Glen Mills,occasional,non_elite,34560,3.478
+PA,Conshohocken,power,elite,27260,3.7605
+PA,Glenside,power,non_elite,12450,3.6787
+TN,Gallatin,power,elite,3510,3.8946
+FL,Dunedin,regular,non_elite,60880,4.0199
+FL,Oldsmar,power,elite,27130,3.9661
+FL,South Pasadena,power,elite,3870,4.0129
+MO,Fenton,power,non_elite,9290,3.4381
+PA,Malvern,regular,non_elite,30140,3.847
+LA,River Ridge,power,non_elite,1000,3.64
+NJ,Sewell,power,non_elite,10110,3.5638
+FL,Tierra Verde,occasional,non_elite,9320,3.9356
+PA,Wallingford,power,non_elite,310,4.129
+MO,Frontenac,occasional,non_elite,5290,3.5822
+PA,Glenside,regular,non_elite,18680,3.7794
+TN,La Vergne,regular,non_elite,3530,3.5382
+PA,Bryn Athyn,power,elite,200,4.45
+FL,Sun City Center,power,non_elite,1340,3.5597
+PA,Thorndale,regular,non_elite,3580,3.3547
+FL,Saint Petersburg Beach,power,non_elite,40,3.25
+PA,Chester Springs,regular,non_elite,6730,3.7727
+FL,Tierra Verde,regular,non_elite,4920,3.9614
+PA,Oaks,occasional,non_elite,6860,2.7303
+PA,Stowe,occasional,non_elite,1240,2.3065
+FL,Pass-a-Grille Beach,power,non_elite,250,4.92
+AB,Saint Albert,occasional,non_elite,1210,3.6942
+FL,Balm,regular,non_elite,360,4.6667
+IL,Millstadt,power,elite,290,4.2414
+PA,Dublin,regular,non_elite,1660,3.7831
+PA,Havertown,occasional,non_elite,28840,3.5718
+NJ,Lawnside,occasional,non_elite,1870,3.1176
+PA,UPPER MORELAND,power,non_elite,50,4.4
+NJ,Haddon Township,power,elite,6550,3.9634
+NJ,Trenton,occasional,elite,980,4.2143
+PA,Furlong,occasional,non_elite,980,3.7041
+AZ,TUCSON,regular,non_elite,400,3.375
+NJ,Woodstown,occasional,non_elite,1320,3.4394
+PA,Langhorne,occasional,elite,1530,3.634
+DE,Newport,occasional,non_elite,1290,3.7674
+PA,Zieglersville,occasional,non_elite,100,3.7
+FL,Westchase,occasional,non_elite,1360,3.5735
+PA,Newtown Sqaure,power,elite,40,3.25
+NJ,Eastampton,power,non_elite,670,3.9104
+PA,Franconia,power,non_elite,100,2.4
+MO,Shrewsbury,power,elite,820,3.878
+PA,Washington,regular,non_elite,20,5.0
+PA,Ambler,occasional,elite,310,4.129
+MO,Town & Country,occasional,non_elite,560,3.8214
+NJ,Deptford Twp,occasional,non_elite,20,1.0
+FL,Clearwater/ Countryside,power,elite,920,4.2174
+FL,Land o lakes,regular,non_elite,130,2.9231
+MO,Lemay Ferry,occasional,non_elite,140,1.7857
+FL,Port Richey,occasional,elite,390,3.8718
+CA,Sparks,occasional,non_elite,140,4.9286
+MO,CREVE COEUR,occasional,non_elite,20,5.0
+PA,LOWER PROVIDENCE,occasional,non_elite,90,5.0
+PA,Bala Cynwyd,occasional,elite,270,3.7037
+PA,Glenside,occasional,elite,180,4.0
+NJ,Turnersville,occasional,elite,90,3.8889
+NJ,Upper Pittsgrove,occasional,non_elite,100,3.1
+FL,St. Pete,power,elite,60,4.6667
+AB,Southeast Edmonton,regular,non_elite,60,4.1667
+FL,Tampa - North,regular,non_elite,10,1.0
+TN,Pleasant View,regular,elite,230,3.8696
+NJ,Gibbstown,regular,non_elite,490,3.7755
+IN,Martinsville,power,elite,210,3.2857
+PA,Lima,regular,non_elite,140,2.5
+DE,Elsmere,regular,non_elite,120,3.9167
+LA,Bridge City,power,elite,100,4.5
+PA,WEST CHESTER,power,elite,50,4.2
+DE,Christiana,power,elite,410,3.4634
+NJ,Pilesgrove,power,elite,510,3.9608
+TN,Knoxville,occasional,non_elite,170,3.0588
+AZ,Arizona,occasional,non_elite,60,5.0
+FL,Kenneth,power,elite,30,3.6667
+MO,Saint John,regular,non_elite,130,2.5385
+PA,Philadephia,regular,elite,90,2.2222
+PA,Andalusia,power,elite,80,4.625
+TN,Nixa,power,elite,50,3.0
+FL,CLEARWATER BEACH,power,non_elite,20,2.0
+NJ,Cinnaminson,occasional,elite,180,4.0556
+IN,Nashville,regular,elite,30,3.6667
+PA,Chester Heights,occasional,non_elite,190,4.1579
+FL,Redington Shores,occasional,elite,260,4.3462
+TN,Lebanon,occasional,elite,60,2.6667
+IN,New Palestine,regular,elite,100,4.4
+LA,Chalmette,occasional,elite,230,4.0
+NJ,Berlin,power,non_elite,3810,3.8556
+MO,St Louis,regular,elite,7160,4.088
+LA,Chalmette,power,elite,4820,3.8278
+FL,Port Richey,occasional,non_elite,31620,3.3884
+DE,Pike Creek,power,non_elite,490,3.551
+FL,Land O' Lakes,power,elite,6720,4.0476
+MO,Clayton,power,non_elite,20990,3.8747
+PA,Horsham,power,elite,9460,3.8235
+NJ,Cherry Hill,occasional,non_elite,145880,3.3357
+FL,Dover,occasional,non_elite,3610,2.3435
+NJ,Delran,power,non_elite,3860,3.4611
+PA,Ambler,power,non_elite,17570,3.8184
+FL,Belleair Blf,power,non_elite,460,2.8478
+PA,Chalfont,power,elite,3790,3.8786
+IN,Greenwood,regular,non_elite,39590,3.6075
+PA,East Norristown,regular,non_elite,70,1.1429
+PA,Clifton Heights,power,non_elite,3920,3.5153
+PA,Rosemont,power,elite,590,3.9153
+FL,Tarpon springs,regular,non_elite,910,3.5714
+AZ,Marana,power,elite,7740,3.8863
+IL,Fairmont City,regular,non_elite,400,4.1
+TN,White House,regular,non_elite,3840,3.7422
+TN,Franklin,occasional,elite,6180,4.0906
+PA,Colmar,occasional,non_elite,4800,3.2771
+PA,Furlong,power,elite,410,4.2683
+LA,NEW ORLEANS,occasional,non_elite,990,4.4242
+TN,Goodlettsville,occasional,non_elite,23560,3.3489
+NJ,Pitman,occasional,non_elite,7260,3.6309
+PA,Merion Station,regular,non_elite,2070,3.9662
+NJ,Blackwood,occasional,non_elite,10970,3.1696
+NJ,Trenton,power,elite,8830,3.8335
+MO,St.Ann,occasional,non_elite,430,4.3256
+LA,Jefferson,occasional,non_elite,8950,3.438
+NJ,Eastampton,regular,non_elite,1400,3.9643
+FL,South Tampa,occasional,non_elite,1010,3.8416
+PA,Chesterbrook,regular,non_elite,690,3.7681
+MO,St.  Charles,regular,non_elite,130,5.0
+FL,S.Pasadena,occasional,non_elite,160,1.0625
+FL,North Redington Beach,power,non_elite,1590,3.7547
+PA,Gwynedd Valley,power,elite,190,4.3158
+IL,Swansea,power,non_elite,1750,3.4743
+IL,Ofallon,power,non_elite,10,2.0
+IL,Swansea,power,elite,1340,3.7537
+DE,New Castle,regular,elite,1260,3.9841
+IN,New Palestine,power,non_elite,420,3.8095
+IN,Camby,regular,elite,140,3.7857
+NJ,Pilesgrove,regular,elite,90,3.7778
+NJ,Penns Grove,regular,non_elite,760,3.8289
+PA,Merion Station,power,elite,1460,4.0753
+NJ,South Cinnaminson,power,elite,90,3.5556
+PA,Merion,power,non_elite,20,2.5
+MO,Creve Couer,power,elite,60,4.6667
+PA,Thorndale,power,elite,620,3.5161
+PA,Crum Lynne,regular,non_elite,180,3.4444
+PA,Philadelphia (Northeast Philly),regular,non_elite,70,3.0
+PA,Perkasie,occasional,elite,30,2.3333
+NJ,Haddon Twp,occasional,non_elite,390,1.641
+PA,Pineville,regular,elite,30,3.6667
+NJ,Lawrence Township,power,elite,360,3.9722
+PA,Holicong,occasional,elite,30,4.6667
+TN,Clarksville,power,non_elite,10,4.0
+MT,Kalispell,occasional,non_elite,20,5.0
+PA,Center Square,power,non_elite,60,2.8333
+NV,reno,regular,non_elite,440,4.3864
+IN,Mccordsville,power,non_elite,130,4.1538
+PA,West Philadelphia,power,elite,20,5.0
+TN,DONELSON,occasional,non_elite,120,1.5833
+PA,Darby,occasional,elite,30,3.6667
+LA,Kenner,power,non_elite,18890,3.4209
+PA,King Of Prussia,regular,non_elite,19960,3.1212
+PA,West Chester,power,non_elite,43820,3.7049
+IN,Whitestown,power,non_elite,1190,3.5798
+FL,Valrico,power,elite,9650,3.8964
+NJ,Grenloch,regular,non_elite,30,3.6667
+NJ,Haddonfield,power,elite,12430,4.0362
+IL,Shiloh,power,elite,2820,3.5993
+PA,Worcester,power,elite,140,3.2143
+FL,Valrico,power,non_elite,11560,3.8166
+FL,Holiday,power,elite,3520,3.8551
+PA,Prospect Park,power,non_elite,2360,3.8771
+NJ,National Park,regular,non_elite,210,3.8095
+MO,Bellefontaine,power,elite,60,3.6667
+NJ,Voorhees Township,power,non_elite,3970,3.4761
+FL,Belleair Bluffs,regular,non_elite,5630,3.7726
+PA,Royersford,power,non_elite,11420,3.5709
+PA,Thorndale,occasional,non_elite,4560,3.0329
+MO,Bridgeton,regular,non_elite,9360,3.0908
+PA,Brookhaven,power,non_elite,2520,3.1548
+PA,Blue Bell,occasional,non_elite,23910,3.3375
+NJ,Evesham Township,power,non_elite,1780,3.6011
+MO,High Ridge,regular,non_elite,2820,3.8404
+PA,Festerville,regular,elite,10,5.0
+FL,South Pasadena,regular,non_elite,5720,3.7867
+FL,Ruskin,occasional,non_elite,21210,3.5846
+NJ,Hamilton Township,regular,non_elite,1360,4.0221
+TN,Nolensville,power,elite,5940,3.9108
+PA,Bryn Mawr,regular,elite,1240,3.871
+NJ,Westampton,occasional,non_elite,4280,2.8154
+IN,Southport,power,elite,760,3.9211
+DE,Wilmington Manor,power,non_elite,70,5.0
+FL,Zephyrhills,regular,non_elite,9190,3.9336
+CA,Summerland,occasional,elite,1160,4.0776
+LA,Marrero,regular,elite,1470,4.3197
+NJ,Marlton,regular,elite,1920,3.9479
+NJ,Mantua,occasional,non_elite,2350,3.3404
+TN,Goodlettsville,occasional,elite,480,3.8333
+PA,philadelphia,occasional,non_elite,1160,3.8793
+TN,Goodletsville,regular,non_elite,560,4.0714
+PA,Collingdale,occasional,non_elite,1980,3.3081
+FL,Plant City,occasional,elite,1170,4.0855
+IL,Troy,occasional,non_elite,4710,3.5138
+PA,Eddystone,occasional,non_elite,1060,3.5
+PA,Mont Clare,power,non_elite,180,4.1111
+DE,Montchanin,power,non_elite,390,4.1795
+DE,Winterthur,power,elite,250,3.8
+NJ,DELRAN,power,non_elite,160,4.1875
+PA,Oakford,occasional,non_elite,100,2.7
+PA,Bucks,power,non_elite,160,3.375
+AZ,Mount Lemmon,regular,elite,350,3.4571
+MO,St Louis Downtown,regular,elite,10,5.0
+NJ,Pennsauken Township,regular,elite,110,4.0909
+IL,Washington Park,occasional,non_elite,480,3.6667
+FL,St. Leo,power,non_elite,190,3.5789
+IL,Godfrey,power,elite,900,4.0556
+FL,HUdson,occasional,non_elite,110,3.4545
+PA,WILLOW GROVE,occasional,non_elite,220,2.1364
+FL,Palmetto,power,non_elite,320,3.3438
+FL,Mango,power,non_elite,80,2.625
+PA,quakertown,occasional,non_elite,200,1.35
+PA,Trevose,regular,elite,180,4.2222
+PA,Chester Township,regular,non_elite,20,3.5
+PA,West Point,occasional,non_elite,650,3.8615
+MO,SAINT LOUIS,occasional,non_elite,220,2.3182
+PA,Westtown,occasional,non_elite,160,5.0
+NJ,Clarksboro,power,elite,790,3.9367
+PA,Fairmount Park,occasional,non_elite,40,1.0
+IN,"Beech Grove,",occasional,non_elite,80,4.5
+MO,Peerless Park,occasional,non_elite,50,1.0
+FL,Saint Petersburg Beach,occasional,non_elite,90,4.2222
+FL,PINELLAS PARK,power,non_elite,80,3.375
+ID,Horseshoe Bend,occasional,non_elite,30,4.6667
+FL,CLEARWATER,regular,elite,10,3.0
+DE,Wilmington,occasional,non_elite,193160,3.3348
+PA,North Wales,regular,non_elite,29810,3.5287
+CA,Goleta,power,non_elite,49540,3.6056
+AB,Edmonton,power,elite,369740,3.826
+IN,Zionsville,regular,non_elite,17910,3.7616
+FL,Tarpon Springs,occasional,non_elite,67680,3.8237
+FL,St Petersburg,power,non_elite,35560,3.7604
+NJ,Mount Laurel,power,elite,18890,3.7814
+PA,Ardmore,occasional,non_elite,54020,3.5835
+IL,O'Fallon,power,elite,8330,3.6783
+PA,Bensalem,regular,non_elite,34410,3.2967
+PA,Lafayette Hill,power,elite,3870,3.9483
+NJ,Glassboro,occasional,non_elite,18410,3.2194
+PA,Doylestown,regular,non_elite,45470,3.7851
+NJ,Cinnaminson,power,non_elite,7250,3.5517
+NJ,Pennsauken,power,non_elite,6130,3.5188
+FL,Brandon,power,non_elite,68800,3.5946
+FL,Treasure Island,power,elite,11170,3.9266
+IL,Fairview Heights,occasional,non_elite,27210,3.2029
+PA,Frazer,regular,non_elite,3240,3.4722
+FL,Gulfport,power,non_elite,6280,3.8248
+DE,New Castle,occasional,non_elite,25880,3.2264
+NJ,Lambertville,occasional,non_elite,34320,3.8435
+NJ,Evesham Township,regular,non_elite,2860,3.8147
+PA,Collegeville,occasional,non_elite,35300,3.4683
+IN,Castleton,power,non_elite,460,3.0435
+FL,North Redington Bch,power,elite,1360,4.0956
+PA,Dublin,power,elite,510,4.098
+PA,Gwynedd,power,elite,730,3.9863
+IL,Alton,occasional,non_elite,15190,3.476
+LA,Downtown,power,elite,40,4.75
+PA,Croydon,power,non_elite,2380,3.8992
+IL,Collinsville,occasional,non_elite,18260,3.1632
+PA,Holland,occasional,non_elite,3160,3.3924
+NJ,West Deptford,occasional,non_elite,5170,3.0329
+PA,Lionville,occasional,non_elite,560,2.8571
+FL,Tampa Bay,occasional,non_elite,12970,3.9275
+PA,Wrightstown,occasional,non_elite,600,4.2
+TN,Springfield,occasional,non_elite,4210,3.0618
+PA,DOWNINGTOWN,occasional,non_elite,70,4.4286
+IL,Lebanon,occasional,non_elite,1610,3.6398
+IL,Columbia,occasional,elite,100,3.9
+NJ,Bordentown,regular,elite,1410,3.9716
+PA,Gladwyne,power,elite,370,4.2973
+PA,Bristol,regular,elite,370,4.3514
+LA,Meraux,occasional,non_elite,540,3.8704
+PA,Upper Chichester,power,non_elite,190,3.9474
+NJ,Chesterfield,power,non_elite,20,5.0
+PA,Pottstown,regular,elite,730,3.9452
+FL,CLEARWATER,occasional,non_elite,210,1.8571
+PA,Collingdale,power,elite,710,3.8592
+TN,Lebanon,power,elite,430,3.2558
+FL,Carrollwood,regular,non_elite,580,3.2069
+FL,Thonotosassa,regular,elite,110,4.6364
+PA,Fairview Village,power,elite,170,4.0
+NJ,Lawrence Township,power,non_elite,250,3.84
+NJ,Riverton,power,elite,670,3.9851
+NJ,Wenonah,power,non_elite,520,3.5192
+PA,Merion Station,regular,elite,110,4.0909
+FL,Tampa Bay,occasional,elite,260,4.7308
+IN,INDIANAPOLIS,power,elite,60,4.5
+PA,LANGHORNE,regular,elite,40,4.0
+IL,Shiloh,occasional,elite,100,3.0
+NV,Reno City,occasional,non_elite,250,2.08
+IN,Whiteland,power,non_elite,240,3.6667
+FL,N Redngtn Bch,power,elite,30,3.3333
+NJ,South Burlington,power,elite,60,1.6667
+PA,Morrisville,regular,elite,450,4.2222
+PA,Boothwyn,power,elite,1360,4.0221
+PA,Telford,power,non_elite,80,4.125
+PA,Bryn Athyn,regular,non_elite,130,4.1538
+NJ,Woodstown,power,elite,310,3.7419
+FL,Indian Rocks Beach.,power,non_elite,10,5.0
+PA,Montgomery,power,elite,70,4.1429
+PA,Conshohoeken,regular,non_elite,290,3.7931
+IL,East St Louis,occasional,non_elite,190,4.2105
+FL,Claerwater,power,elite,50,3.0
+PA,East Falls,regular,elite,110,4.0909
+NV,RENO,regular,non_elite,110,2.3636
+PA,Warminster,occasional,non_elite,140,4.6429
+NJ,Jobstown,power,elite,100,4.3
+MO,Imperial,regular,elite,70,4.4286
+IN,Camby,occasional,elite,30,4.6667
+LA,Downtown,regular,non_elite,60,4.6667
+FL,Pinecrest West Park,power,elite,20,4.0
+DE,New castle,regular,non_elite,10,3.0
+NJ,Woolwich Township,occasional,elite,30,3.6667
+CA,Santa  Barbara,power,non_elite,200,4.1
+LA,metairie,power,elite,10,5.0
+FL,Belleair,regular,elite,30,4.3333
+PA,Morton,occasional,elite,30,4.0
+ID,Nampa,power,elite,30,3.6667
+IL,East Alton,power,non_elite,220,3.6364
+PA,"Downingtown,",power,non_elite,10,1.0
+TN,Springfield,occasional,elite,90,4.1111
+NJ,Pennsville Township,power,elite,100,4.5
+MO,Green Park,power,elite,80,3.375
+FL,saint petersburg,power,non_elite,20,4.5
+PA,King of Prussi,power,non_elite,40,5.0
+PA,Williamsport,regular,non_elite,10,5.0
+NJ,Clarksboro,occasional,elite,60,3.6667
+FL,Sun City,regular,elite,10,3.0
+PA,Stowe,regular,elite,40,3.0
+PA,Norritown,regular,non_elite,60,3.5
+LA,Violet,occasional,elite,10,5.0
+TN,Chattanooga,occasional,non_elite,30,5.0
+NJ,West Deptford Townsh,power,non_elite,40,2.75
+FL,Madiera Beach,occasional,non_elite,50,4.2
+LA,Covington,regular,non_elite,30,5.0
+FL,TWN N CNTRY,power,elite,30,4.0
+ID,"Eagle,",regular,elite,10,4.0
+IL,St. Louis,regular,non_elite,20,5.0
+PA,Huntington Valley,regular,non_elite,30,4.6667
+PA,Boyertown,regular,elite,140,4.2857
+NJ,National Park,power,elite,170,3.8824
+PA,Erdenheim Pa,power,non_elite,10,2.0
+PA,kop,regular,non_elite,100,1.7
+CA,Ventura,regular,non_elite,20,1.0
+WA,Spokane,occasional,non_elite,60,2.3333
+MO,St Ann,power,non_elite,130,2.8462
+FL,Sarasota,power,elite,10,5.0
+LA,St Rose,regular,non_elite,20,5.0
+CA,Santa Ynez,power,elite,20,5.0
+CA,Cerritos,occasional,elite,20,4.0
+PA,Bethel Township,regular,non_elite,100,2.9
+FL,Dade City,occasional,elite,60,3.8333
+IN,Speedway,occasional,elite,100,4.3
+PA,Center City Philadelphia,power,elite,10,5.0
+NJ,Hi Nella,occasional,non_elite,50,1.4
+NJ,North Marlton,power,elite,30,4.0
+FL,New Orleans,power,non_elite,20,4.0
+LA,Metairie,power,non_elite,30,4.3333
+PA,Ridley Township,power,non_elite,40,4.75
+PA,Devon-Berwyn,power,elite,20,3.0
+NJ,South Harrison Township,occasional,non_elite,40,1.25
+NJ,Stone Harbor,occasional,non_elite,50,1.8
+TN,NASHVILLE AP,occasional,non_elite,60,1.0
+FL,St. Pete,regular,non_elite,180,4.0
+CO,Vail,regular,elite,30,3.6667
+AB,Beaumont,regular,elite,30,4.6667
+PA,Phonixville,power,non_elite,10,1.0
+NV,South Reno,regular,non_elite,120,2.5
+NJ,Riverside,regular,elite,40,3.75
+IN,Johnson,regular,non_elite,60,4.5
+PA,Haverton,power,non_elite,60,2.8333
+MO,Maryland Height,power,elite,50,3.0
+PA,Glenn Mills,regular,non_elite,20,3.0
+IL,East St. Louis,regular,elite,10,5.0
+PA,Upper Darby,occasional,elite,130,4.3077
+CA,Sparks,regular,non_elite,70,4.8571
+FL,Boulevard,power,elite,30,5.0
+FL,Saint Leo,power,elite,60,4.6667
+NJ,Haddon township,power,non_elite,30,1.0
+TN,Inglewood,occasional,non_elite,20,1.5
+PA,Feasterville Trev,regular,non_elite,20,3.0
+PA,Sassamansville,occasional,non_elite,150,2.8667
+IN,Greenfield,power,non_elite,280,2.9286
+NJ,Delanco,regular,non_elite,120,4.0833
+PA,POTTSTOWN,occasional,non_elite,30,5.0
+PA,Philiadelphia,power,elite,10,1.0
+NJ,Oldmans Township,regular,elite,10,3.0
+NJ,Bridgeport,occasional,non_elite,60,2.6667
+PA,Rockledge,regular,elite,30,5.0
+PA,Bristol Twp,occasional,non_elite,120,3.75
+PA,LANSDALE,power,elite,40,4.25
+PA,Lester,occasional,elite,50,2.8
+PA,Royersford,power,elite,90,4.3333
+MO,Saint louis,power,elite,60,4.3333
+FL,Lutz fl,power,elite,30,4.6667
+NV,Cold Springs,power,elite,130,3.6154
+PA,Warwick,regular,non_elite,30,4.6667
+LA,Algiers,power,non_elite,30,2.3333
+NJ,Mt. Ephraim,power,non_elite,20,3.0
+FL,"Land o' Lakes,",regular,non_elite,10,3.0
+FL,N Redngtn Bch,power,non_elite,20,2.0
+NJ,Woolwich Twp.,power,non_elite,10,4.0
+FL,​Lithia,occasional,non_elite,30,1.0
+FL,Tampla,power,elite,100,3.5
+PA,CHESTER HEIGHTS,regular,non_elite,40,1.0
+TN,goodlettsville,regular,elite,30,3.3333
+PA,Overbrook,regular,non_elite,20,5.0
+PA,Franconia,power,elite,30,3.3333
+PA,Gulph Mills,regular,elite,40,3.75
+FL,Wesley Chapel  FL,power,non_elite,20,4.5
+NV,Sparks,regular,non_elite,20,5.0
+FL,Spring HIll,occasional,non_elite,60,5.0
+NJ,Wenonah,regular,elite,20,4.5
+NV,New Washoe City,power,non_elite,30,5.0
+PA,Secane,regular,non_elite,10,5.0
+FL,St. Petersberg,power,non_elite,20,5.0
+IN,"Beech Grove,",regular,non_elite,10,5.0
+NJ,Crosswicks,power,elite,10,2.0
+NJ,Alloway,regular,non_elite,60,3.1667
+IL,Scott AFB,power,non_elite,60,4.0
+AZ,Picture Rocks,power,non_elite,10,5.0
+PA,Belmont Hills,power,elite,20,4.0
+ID,meridian,regular,non_elite,30,5.0
+PA,Fallsington,occasional,elite,30,4.6667
+CA,Santa Barbara,regular,non_elite,60,4.3333
+FL,Tampa Florida,power,elite,20,1.5
+MO,Saint louis,regular,non_elite,10,3.0
+TN,Kingston Springs,regular,elite,90,3.7778
+PA,Eagleville,occasional,elite,60,4.6667
+NJ,National Park,regular,elite,50,4.0
+FL,St.Pete Beach,regular,elite,10,4.0
+PA,Bryn Athyn,occasional,elite,20,3.0
+FL,St. Leo,regular,elite,10,5.0
+NV,RENO,power,non_elite,60,3.0
+FL,Tampa - North,power,non_elite,40,4.0
+MO,Blvd,regular,non_elite,30,4.6667
+LA,NEW ORLEANS,power,non_elite,30,2.3333
+FL,Saintt Petersburg,regular,non_elite,40,4.25
+PA,Buckingham,regular,elite,190,4.0
+NJ,Audubon,regular,elite,20,4.5
+NJ,Folsom,occasional,non_elite,10,5.0
+NJ,Rancocas,regular,non_elite,30,5.0
+ID,meridian,regular,elite,20,5.0
+PA,Wallingford,occasional,elite,10,4.0
+NV,Spark,regular,non_elite,10,5.0
+FL,St.Pete Beach,regular,non_elite,40,4.25
+MO,Mehlville,power,elite,130,3.5385
+FL,LITHIA,power,elite,40,4.5
+NJ,Deptford Township,regular,elite,50,4.2
+AB,AB Edmonton,occasional,non_elite,30,3.6667
+NJ,Monroeville,occasional,elite,40,3.5
+PA,Lester,power,elite,100,3.3
+IN,INpolis,occasional,non_elite,30,2.0
+PA,AMBLER,regular,non_elite,20,5.0
+PA,Eddington,regular,non_elite,10,5.0
+PA,Rushland,power,non_elite,20,5.0
+PA,East Norristown,power,elite,30,3.0
+LA,French Quarter,occasional,elite,20,3.5
+XMS,Liverpool,occasional,non_elite,50,3.8
+IL,Sauget,occasional,elite,50,3.0
+PA,Holmes,occasional,elite,30,4.6667
+FL,Indian Rocks Beach.,occasional,elite,10,5.0
+PA,Valley Forge,power,non_elite,10,5.0
+LA,new orleans,regular,non_elite,70,3.2857
+PA,Chichester,occasional,elite,10,3.0
+TN,Nolenville,power,non_elite,10,5.0
+AZ,South Tucson,regular,non_elite,50,2.6
+PA,Plymouth Township,power,elite,20,4.0
+PA,Mechanicsville,occasional,elite,20,4.5
+FL,Thonosassa,occasional,non_elite,20,3.0
+IL,Scott Afb,regular,non_elite,30,3.0
+PA,Upper Southampton,power,elite,20,4.0
+NJ,Mansfield,occasional,elite,30,4.0
+NJ,Mount Ephraim,occasional,elite,30,5.0
+PA,Red Hill,power,elite,90,4.2222
+FL,Kenneth,power,non_elite,20,5.0
+PA,gilbertsville,occasional,non_elite,30,5.0
+TN,Clarksville,power,elite,10,4.0
+NJ,Cherry Hill Mall,power,non_elite,20,4.5
+PA,Boothwyn,occasional,elite,40,3.25
+MO,​Clayton,occasional,non_elite,20,3.5
+CA,Reno,power,non_elite,20,5.0
+FL,Apollo beach,regular,non_elite,30,3.6667
+PA,Perkiomenville,regular,elite,10,5.0
+TN,DONELSON,regular,elite,20,3.0
+NJ,Washington,power,non_elite,10,5.0
+NJ,Hadden,regular,non_elite,20,5.0
+PA,Pine Forge,power,non_elite,30,4.0
+ID,Horseshoe Bend,power,non_elite,10,5.0
+NJ,Had Twp,power,elite,40,4.25
+PA,Collingdale,occasional,elite,30,4.6667
+MO,St. Louis County,regular,elite,20,2.5
+PA,"Havertown, PA",regular,non_elite,10,1.0
+CA,SANTA BARBARA AP,regular,elite,10,5.0
+PA,Bethel,power,non_elite,20,4.5
+PA,Philadelphila,power,elite,10,5.0
+IN,Boone,occasional,elite,20,2.5
+PA,Landsdale,power,elite,10,5.0
+IN,Noblesville,occasional,elite,20,4.5
+NV,Cold Springs,regular,elite,10,1.0
+FL,Safety Hatbor,regular,non_elite,50,2.8
+NJ,Ewing Twp,power,elite,10,3.0
+IN,Indiana,power,elite,60,3.3333
+PA,Pilgrim Gardens,occasional,non_elite,40,4.25
+MO,St.louis,regular,non_elite,20,5.0
+TN,nashville,regular,non_elite,10,1.0
+IN,Hancock,power,elite,30,3.0
+MO,Town & Country,regular,elite,10,4.0
+FL,lutz,power,non_elite,30,5.0
+PA,Caln,occasional,non_elite,20,4.5
+LA,Meraux,regular,elite,40,5.0
+NJ,Westville,occasional,elite,10,5.0
+LA,metairie,regular,non_elite,10,5.0
+NJ,Westampton Township,power,elite,10,3.0
+PA,Danboro,power,non_elite,20,4.5
+TN,South Madison,occasional,non_elite,10,1.0
+PA,Saint Davids,regular,elite,10,4.0
+TN,Brentwood - Cool Springs,power,non_elite,20,3.0
+FL,"Safety Harbor,",power,non_elite,20,5.0
+NJ,Delran Twp,occasional,elite,10,4.0
+NJ,Woodstown,occasional,elite,10,3.0
+PA,Philiidelphia,regular,non_elite,10,5.0
+PA,West Chester PA,regular,elite,10,3.0
+DE,Monchanin,power,elite,10,4.0
+PA,Eddington,power,elite,20,3.5
+NJ,Stone Harbor,power,elite,10,1.0
+PA,Warwick,power,non_elite,10,5.0
+NJ,South Cherry Hill,regular,non_elite,30,2.6667
+IL,Fairview Hts.,regular,elite,20,2.0
+TN,Knoxville,regular,non_elite,20,1.0
+MO,SAINT LOUIS,power,non_elite,30,2.3333
+IN,Fairland,power,non_elite,10,5.0
+MO,Bellefontaine,occasional,non_elite,10,1.0
+LA,Belle Chase,occasional,elite,10,3.0
+NJ,Woolwich Township,regular,elite,30,4.0
+FL,land o lakes,power,non_elite,10,4.0
+PA,Edgemont,power,elite,10,5.0
+FL,Temple Terr,regular,non_elite,30,4.3333
+FL,Dunnellon,power,non_elite,10,5.0
+MO,Saint Louis,regular,non_elite,10,5.0
+NJ,Stone Harbor,regular,non_elite,10,5.0
+CO,Vail,occasional,non_elite,10,4.0
+PA,Falls,occasional,non_elite,40,1.0
+AZ,Tucson,occasional,elite,10,5.0
+PA,Delaware County,power,elite,10,5.0
+IL,Bellville,power,non_elite,10,1.0
+IL,Cahokia,regular,elite,50,3.2
+TN,Franklin,regular,non_elite,10,5.0
+UT,Eagle,regular,non_elite,10,5.0
+PA,Ridley,occasional,elite,10,1.0
+PA,West Norriton,power,non_elite,10,5.0
+AZ,Los Ranchitos,regular,non_elite,10,1.0
+NJ,Lawnside,occasional,elite,10,4.0
+PA,Glenoldan,occasional,elite,10,5.0
+AB,Sturgeon Couny,regular,non_elite,10,1.0
+PA,Sassamansville,regular,elite,10,5.0
+PA,Hulmeville,occasional,elite,10,3.0
+MO,Dellwood,occasional,non_elite,10,4.0
+PA,Buckingham Township,power,non_elite,10,5.0
+IL,Scott Afb,regular,elite,10,5.0
+PA,Williamsport,power,non_elite,10,2.0
+NJ,Cedarbrook,power,elite,10,3.0
+PA,Chesterbrook,occasional,elite,10,5.0
+FL,Town 'N' Country,regular,elite,20,4.0
+IN,Nashville,power,non_elite,20,4.5
+NJ,Folsom,power,elite,10,4.0
+DE,NEWARK,power,non_elite,10,5.0
+NJ,Pittsgrove Township,occasional,non_elite,20,5.0
+MO,Bellefontaine,regular,elite,10,5.0
+NV,Nevada,power,elite,10,5.0
+NJ,South Burlington,power,non_elite,10,1.0
+AZ,Summerhaven,power,non_elite,20,3.0
+IL,Cottage Hills,power,elite,20,3.0
+DE,Smyrna,power,elite,10,5.0
+FL,Carrollwood,regular,elite,10,1.0
+PA,LOWER MERION,power,elite,10,4.0
+IN,Nashville,occasional,elite,10,5.0
+NJ,Grenloch,power,non_elite,10,5.0
+CA,Santa Maria,regular,non_elite,10,1.0
+PA,Ridley Township,occasional,non_elite,20,5.0
+PA,Royersford,regular,non_elite,20,5.0
+IL,Washington Park,regular,elite,10,2.0
+NJ,Stratford,occasional,elite,10,5.0
+PA,Pottsgrove,occasional,elite,10,5.0
+NV,Reno Nevada,regular,non_elite,10,5.0
+NJ,Mantua,occasional,elite,10,5.0
+DE,Marshallton,regular,elite,10,5.0
+PA,Overbrook,power,non_elite,10,5.0
+DE,Aston,power,non_elite,10,4.0
+ID,BOISE AP,occasional,elite,10,4.0
+ID,East Boise,regular,non_elite,20,3.0
+LA,Boutte,power,non_elite,10,1.0
+AZ,Picture Rocks,regular,non_elite,10,4.0
+MO,Charles,power,non_elite,10,5.0
+DE,Newcastle,regular,non_elite,10,5.0
+PA,Yeadon,regular,elite,10,4.0
+NJ,Carney's Point,power,elite,10,5.0
+IN,Lawrence Township,regular,elite,10,5.0
+PA,Upper Pottsgrove,regular,elite,10,5.0
+IL,Hartford,regular,elite,20,4.0
+MO,West Alton,power,non_elite,10,4.0
+PA,CLIFTON HEIGHTS,regular,elite,10,1.0
+IL,Madison,regular,elite,10,5.0
+PA,Philly,occasional,non_elite,10,2.0
+NJ,Delran Twp,regular,non_elite,10,1.0
+PA,erdenheim,power,elite,10,5.0
+CA,"Santa Barbara,",regular,non_elite,10,5.0
+NJ,Lawrence Township,occasional,elite,10,4.0
+PA,West Philadelphia,regular,elite,10,3.0
